@@ -38,6 +38,19 @@ assert(candidates.filter(c=>c.firstPassRecommendation!=='regional_record_or_merg
 const additional = [...fs.readFileSync('docs/ehime-expansion/priority-drafts.md','utf8').matchAll(/^## P\d+ .*? \(([a-z-]+)\)$/gm)].map(m=>m[1]);
 assert.equal(additional.length,14);
 assert.deepEqual(new Set(additional),new Set(priority.priority.slice(5).map(x=>x.candidateId)));
+const extra=read('priority-draft-ledger.json');
+validateLedger(extra);
+assert.equal(extra.publication.length,14);
+assert.deepEqual(new Set(extra.publication.map(x=>x.candidateId)),new Set(additional));
+assert(extra.rights.every(x=>x.state==='pending' && !x.reviewed));
+assert(extra.claims.every(x=>x.verificationStatus==='pending'));
+for (const row of extra.publication) {
+  assert(row.status==='draft' && !row.approvalRef);
+  const copy=structuredClone(extra);
+  copy.publication.find(x=>x.articleId===row.articleId).status='published';
+  assert.throws(()=>validateLedger(copy));
+}
+console.log('PASS 14 additional draft ledger records and publication rejection 14/14');
 const images = read('pilot-image-manifest.json');
 assert.equal(images.status,'draft_only');
 assert.deepEqual(new Set(images.assets.map(x=>x.articleId)),new Set(draft.publication.map(x=>x.articleId)));
