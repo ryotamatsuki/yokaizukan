@@ -1,0 +1,6 @@
+for (const [name,change] of Object.entries({
+ 'image with text-only rights':x=>Object.assign(x.ledger.rights.find(r=>r.elementId==='image'),{state:'facts_only',useKind:'original_text'}),
+ 'reviewed statement changed':x=>x.ledger.claims[0].statement='REPLACED',
+ 'changed historical locality':x=>x.ledger.locations[0].municipalityCodes=['38442'],
+ 'same producer approves':x=>x.ledger.publication[0].approval.approver=x.ledger.publication[0].selectionReview.producer
+})){const x=synthetic();change(x);const r=previewMerge(x);console.log(name,r.ok,r.data?.legends.length,r.error)}
