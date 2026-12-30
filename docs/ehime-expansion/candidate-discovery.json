@@ -546,13 +546,17 @@
         "38206"
       ],
       "municipality": "西条市",
-      "historicalPlace": "丹原地域",
+      "historicalPlace": "丹原・四尾山麓 生木山正善寺",
       "traditionType": "信仰",
       "discoveryUrls": [
-        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html"
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+        "https://j-folklore.com/ronko/theme/oni/zenkoku"
       ],
       "sourceHints": [
-        "日本伝説大系 第12巻"
+        "日本伝説大系 第12巻",
+        "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+        "福田晃編『日本伝説大系 第12巻 四国編』みずうみ書房1982.9、NDL書誌ID 000001580464／請求記号 KG745-137。原文未読、論考が引く今井の事例は独立閲覧待ち。",
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I000001580464"
       ],
       "duplicateStatus": "possible_overlap",
       "relatedId": "kobodaishi_legend",
@@ -578,6 +582,14 @@
           "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
           "locator": "生木のお地蔵さん",
           "observation": "丹原の地蔵と天邪鬼に関する民話。衛門三郎とは筋・対象地が異なる候補。現物確認待ち。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "locator": "PDF 5頁「10 おしぶの森（生木地蔵）」",
+          "observation": "正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。市民話ページと木の種類の記載が相違するので樹種を断定しない。情報の共通原資料は未調査。",
           "checkedAt": "2026-12-30",
           "scope": "individual source section checked",
           "rights": "pending"
@@ -963,7 +975,8 @@
         "https://www.city.shikokuchuo.ehime.jp/soshiki/2/55086.html"
       ],
       "sourceHints": [
-        "郷土資料・神社縁起"
+        "郷土資料・神社縁起",
+        "https://www.kaminomachi.or.jp/news/2026/05/%E4%BB%8A%E8%A9%B1%E9%A1%8C%E3%81%AE%E3%80%81%E9%AF%9B%E5%AF%84%E3%81%9B%E7%9F%B3%E3%81%B8%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F/"
       ],
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
@@ -984,6 +997,14 @@
           "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/2/55086.html",
           "locator": "鯛寄せ石の物件説明・汐汲み道",
           "observation": "三島神社の現存石と道の説明を確認。2026年公開のアニメは利用しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.kaminomachi.or.jp/news/2026/05/%E4%BB%8A%E8%A9%B1%E9%A1%8C%E3%81%AE%E3%80%81%E9%AF%9B%E5%AF%84%E3%81%9B%E7%9F%B3%E3%81%B8%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F/",
+          "locator": "歴史考古博物館－高原ミュージアム－2026年5月1日",
+          "observation": "現地取材の物件確認。三島神社境内の石と水を供えたと伝わる窪み。現代アニメや現代再話には依拠しない。",
           "checkedAt": "2026-12-30",
           "scope": "individual source section checked",
           "rights": "pending"
@@ -1049,7 +1070,8 @@
         "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html"
       ],
       "sourceHints": [
-        "https://i-rekihaku.jp/research/monogatari/article/168.html"
+        "https://i-rekihaku.jp/research/monogatari/article/168.html",
+        "https://online.bunka.go.jp/heritages/detail/288693"
       ],
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
@@ -1070,6 +1092,14 @@
           "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
           "locator": "市指定 河童の狛犬",
           "observation": "若宮神社の石像・指定日。P01参照。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "locator": "解説・原資料（若宮神社蔵）",
+          "observation": "所蔵館の複製と原資料を区別。原資料の製作・寄進年を1881年と記載、鯛を持つ造形と恩返しの伝承。市解説の全国唯一という説明とは事例数が異なる。どちらの全国件数も断定しない。",
           "checkedAt": "2026-12-30",
           "scope": "individual source section checked",
           "rights": "pending"
@@ -1116,13 +1146,14 @@
         "38214"
       ],
       "municipality": "西予市",
-      "historicalPlace": "永長（旧地名確認）",
+      "historicalPlace": "西予市宇和町永長（常居寺・永長橋）",
       "traditionType": "祭礼",
       "discoveryUrls": [
         "https://online.bunka.go.jp/heritages/detail/245921/1"
       ],
       "sourceHints": [
-        "文化遺産データ・現地民俗記録"
+        "文化遺産データ・現地民俗記録",
+        "https://online.bunka.go.jp/heritages/detail/245921"
       ],
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
@@ -1138,7 +1169,16 @@
         "otherCandidateIdsOfConcern": [],
         "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
       },
-      "observations": [],
+      "observations": [
+        {
+          "url": "https://online.bunka.go.jp/heritages/detail/245921",
+          "locator": "解説・永長の大草履",
+          "observation": "宇和町永長の大草履の習俗・正月16日・常居寺と永長橋、名称と複数の伝承を確認。既存の神の火や鬼北の鬼と同一視しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
       "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
@@ -1392,13 +1432,14 @@
         "38402"
       ],
       "municipality": "砥部町",
-      "historicalPlace": "具体神社/峠は未確認",
+      "historicalPlace": "砥部町重地地区・魔住ヶ窪（地蔵堂：重光465）",
       "traditionType": "古典",
       "discoveryUrls": [
         "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6629"
       ],
       "sourceHints": [
-        "太平記・地域採集記録"
+        "太平記・地域採集記録",
+        "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1"
       ],
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
@@ -1423,6 +1464,14 @@
           "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
           "locator": "三 大森彦七",
           "observation": "太平記巻23と芸能の関係。原典未確認、鬼北の鬼とは別系統。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "locator": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内",
+          "observation": "重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。",
           "checkedAt": "2026-12-30",
           "scope": "individual source section checked",
           "rights": "pending"
@@ -1570,13 +1619,14 @@
         "38442"
       ],
       "municipality": "伊方町",
-      "historicalPlace": "三崎地域",
+      "historicalPlace": "伊方町井野浦・阿弥陀池",
       "traditionType": "信仰",
       "discoveryUrls": [
         "https://www.town.ikata.ehime.jp/map/rekishibunka/3889.html"
       ],
       "sourceHints": [
-        "三崎町誌・町解説"
+        "三崎町誌・町解説",
+        "https://www.town.ikata.ehime.jp/uploaded/life/12605_66462_misc.pdf#page=13"
       ],
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
@@ -1597,6 +1647,14 @@
           "url": "https://www.town.ikata.ehime.jp/map/rekishibunka/3889.html",
           "locator": "阿弥陀池",
           "observation": "池と龍王・阿弥陀信仰の伝承の存在。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.town.ikata.ehime.jp/uploaded/life/12605_66462_misc.pdf#page=13",
+          "locator": "第1章 伊方町の景観特性・大切な文化財",
+          "observation": "一覧で井野浦の阿弥陀池を確認。伝承の独立根拠は町個別ページのみ、景観資料は所在地補助。",
           "checkedAt": "2026-12-30",
           "scope": "individual source section checked",
           "rights": "pending"

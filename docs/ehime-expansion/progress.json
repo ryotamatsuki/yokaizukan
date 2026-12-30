@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "checkedAt": "2026-12-30",
   "baselineCommit": "77e19739f68951e6914e18bc76ac3cf141b2129c",
-  "lastVerifiedCICommit": "60466b2b1ed0fa51fcbdedf7b122df376242d247",
+  "lastVerifiedCICommit": "58262d1d1dcc189424fc32a7f008fa4f5fb75a1f",
   "milestones": [
     {
       "id": "M0.1",
@@ -75,7 +75,8 @@
         "pilot-drafts.md",
         "pilot-ledger.json",
         "pilot-ledger-check.log",
-        "pilot-image-manifest.json"
+        "pilot-image-manifest.json",
+        "review-preflight.md"
       ],
       "next": "画像5件制作・デコード済み。原資料・画像・地理・権利・全主張独立確認、独立編集採点"
     },

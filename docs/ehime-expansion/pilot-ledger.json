@@ -13,7 +13,8 @@
         "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html"
       ],
       "sourceHints": [
-        "https://i-rekihaku.jp/research/monogatari/article/168.html"
+        "https://i-rekihaku.jp/research/monogatari/article/168.html",
+        "https://online.bunka.go.jp/heritages/detail/288693"
       ],
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
@@ -34,6 +35,14 @@
           "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
           "locator": "市指定 河童の狛犬",
           "observation": "若宮神社の石像・指定日。P01参照。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "locator": "解説・原資料（若宮神社蔵）",
+          "observation": "所蔵館の複製と原資料を区別。原資料の製作・寄進年を1881年と記載、鯛を持つ造形と恩返しの伝承。市解説の全国唯一という説明とは事例数が異なる。どちらの全国件数も断定しない。",
           "checkedAt": "2026-12-30",
           "scope": "individual source section checked",
           "rights": "pending"
@@ -283,6 +292,20 @@
       "accessedAt": "2026-12-30",
       "verified": true,
       "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+    },
+    {
+      "id": "source-seiyo-enko-komainu-cultural-heritage",
+      "role": "evidence",
+      "sourceType": "institutional_collection_explanation",
+      "title": "河童（エンコ）の狛犬（複製）",
+      "authorOrEditor": "愛媛県歴史文化博物館（所蔵館）／文化遺産オンライン",
+      "year": null,
+      "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+      "locator": "解説・原資料（若宮神社蔵）",
+      "url": "https://online.bunka.go.jp/heritages/detail/288693",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。所蔵館の複製と原資料を区別。原資料の製作・寄進年を1881年と記載、鯛を持つ造形と恩返しの伝承。市解説の全国唯一という説明とは事例数が異なる。どちらの全国件数も断定しない。"
     }
   ],
   "claims": [
@@ -506,6 +529,45 @@
       },
       "verificationStatus": "pending",
       "reviewNote": "制作担当事前抽出。独立確認待ち。"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-5",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "文化遺産オンラインの所蔵品解説は、若宮神社の原資料が1881年に製作・寄進されたと伝える。",
+      "sourceIds": [
+        "source-seiyo-enko-komainu-cultural-heritage"
+      ],
+      "locatorBySource": {
+        "source-seiyo-enko-komainu-cultural-heritage": "解説・原資料（若宮神社蔵）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-6",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "同解説では鯛を抱える河童形の石像を紹介している。",
+      "sourceIds": [
+        "source-seiyo-enko-komainu-cultural-heritage"
+      ],
+      "locatorBySource": {
+        "source-seiyo-enko-komainu-cultural-heritage": "解説・原資料（若宮神社蔵）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-7",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "文化遺産オンラインの展示資料は若宮神社の石像そのものではなく複製である。",
+      "sourceIds": [
+        "source-seiyo-enko-komainu-cultural-heritage"
+      ],
+      "locatorBySource": {
+        "source-seiyo-enko-komainu-cultural-heritage": "解説・原資料（若宮神社蔵）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
     }
   ],
   "rights": [
@@ -937,13 +999,14 @@
       "municipalityCodes": [
         "38214"
       ],
-      "historicalPlace": "若宮神社・明浜町高山",
+      "historicalPlace": "明浜町高山・若宮神社",
       "precision": "site",
       "sourceIds": [
-        "source-seiyo-enko-komainu"
+        "source-seiyo-enko-komainu",
+        "source-seiyo-enko-komainu-cultural-heritage"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "市文化財・西予市観光物産協会の住所が対応。座標未取得。制作担当による事前確認。独立審査未実施。",
+      "reviewNote": "市文化財・西予市観光物産協会の住所が対応。座標未取得。制作担当による事前確認。独立審査未実施。 所蔵館の複製と原資料を区別。原資料の製作・寄進年を1881年と記載、鯛を持つ造形と恩返しの伝承。市解説の全国唯一という説明とは事例数が異なる。どちらの全国件数も断定しない。 座標未確定。",
       "reviewed": false
     },
     {
@@ -1014,13 +1077,17 @@
       "status": "draft",
       "approvalRef": null,
       "evidenceSourceIds": [
-        "source-seiyo-enko-komainu"
+        "source-seiyo-enko-komainu",
+        "source-seiyo-enko-komainu-cultural-heritage"
       ],
       "claimIds": [
         "pilot-seiyo-enko-komainu-claim-1",
         "pilot-seiyo-enko-komainu-claim-2",
         "pilot-seiyo-enko-komainu-claim-3",
-        "pilot-seiyo-enko-komainu-claim-4"
+        "pilot-seiyo-enko-komainu-claim-4",
+        "pilot-seiyo-enko-komainu-claim-5",
+        "pilot-seiyo-enko-komainu-claim-6",
+        "pilot-seiyo-enko-komainu-claim-7"
       ],
       "rightsIds": [
         "pilot-seiyo-enko-komainu-rights-body",

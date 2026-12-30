@@ -208,13 +208,17 @@
         "38206"
       ],
       "municipality": "西条市",
-      "historicalPlace": "丹原地域",
+      "historicalPlace": "丹原・四尾山麓 生木山正善寺",
       "traditionType": "信仰",
       "discoveryUrls": [
-        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html"
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+        "https://j-folklore.com/ronko/theme/oni/zenkoku"
       ],
       "sourceHints": [
-        "日本伝説大系 第12巻"
+        "日本伝説大系 第12巻",
+        "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+        "福田晃編『日本伝説大系 第12巻 四国編』みずうみ書房1982.9、NDL書誌ID 000001580464／請求記号 KG745-137。原文未読、論考が引く今井の事例は独立閲覧待ち。",
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I000001580464"
       ],
       "duplicateStatus": "possible_overlap",
       "relatedId": "kobodaishi_legend",
@@ -240,6 +244,14 @@
           "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
           "locator": "生木のお地蔵さん",
           "observation": "丹原の地蔵と天邪鬼に関する民話。衛門三郎とは筋・対象地が異なる候補。現物確認待ち。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "locator": "PDF 5頁「10 おしぶの森（生木地蔵）」",
+          "observation": "正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。市民話ページと木の種類の記載が相違するので樹種を断定しない。情報の共通原資料は未調査。",
           "checkedAt": "2026-12-30",
           "scope": "individual source section checked",
           "rights": "pending"
@@ -426,13 +438,14 @@
         "38402"
       ],
       "municipality": "砥部町",
-      "historicalPlace": "具体神社/峠は未確認",
+      "historicalPlace": "砥部町重地地区・魔住ヶ窪（地蔵堂：重光465）",
       "traditionType": "古典",
       "discoveryUrls": [
         "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6629"
       ],
       "sourceHints": [
-        "太平記・地域採集記録"
+        "太平記・地域採集記録",
+        "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1"
       ],
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
@@ -457,6 +470,14 @@
           "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
           "locator": "三 大森彦七",
           "observation": "太平記巻23と芸能の関係。原典未確認、鬼北の鬼とは別系統。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "locator": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内",
+          "observation": "重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。",
           "checkedAt": "2026-12-30",
           "scope": "individual source section checked",
           "rights": "pending"
@@ -896,6 +917,34 @@
       "accessedAt": "2026-12-30",
       "verified": true,
       "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-saijo-ikigi-2",
+      "role": "evidence",
+      "sourceType": "official_local_education_pdf",
+      "title": "丹原東中学校区 地域資料",
+      "authorOrEditor": "西条市",
+      "year": null,
+      "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+      "locator": "PDF 5頁「10 おしぶの森（生木地蔵）」",
+      "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。市民話ページと木の種類の記載が相違するので樹種を断定しない。情報の共通原資料は未調査。"
+    },
+    {
+      "id": "source-tobe-omori-oni-2",
+      "role": "evidence",
+      "sourceType": "official_local_guide_pdf",
+      "title": "陶街道 五十三次 第4番 大森彦七伝説の魔住ヶ窪",
+      "authorOrEditor": "砥部町",
+      "year": null,
+      "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+      "locator": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内",
+      "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。"
     }
   ],
   "claims": [
@@ -1301,6 +1350,71 @@
       },
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-3",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "西条市の地域資料では、四尾山の麓にある正善寺の本尊として生木地蔵を紹介している。",
+      "sourceIds": [
+        "source-saijo-ikigi-2"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-2": "PDF 5頁「10 おしぶの森（生木地蔵）」"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-4",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "耳欠け地蔵という別称が西条市の地域資料に記載される。",
+      "sourceIds": [
+        "source-saijo-ikigi-2"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-2": "PDF 5頁「10 おしぶの森（生木地蔵）」"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-3",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "砥部町の案内資料は重地地区の鬼女伝承と魔住ヶ窪の地蔵堂を紹介する。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-4",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "同案内資料には所在地として砥部町重光465が記される。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-5",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "同案内資料では鬼女をめぐる複数の伝承が紹介される。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
     }
   ],
   "rights": [
@@ -2551,13 +2665,14 @@
       "municipalityCodes": [
         "38206"
       ],
-      "historicalPlace": "丹原地域",
-      "precision": "regional",
+      "historicalPlace": "丹原・四尾山麓 生木山正善寺",
+      "precision": "site",
       "sourceIds": [
-        "source-saijo-ikigi-1"
+        "source-saijo-ikigi-1",
+        "source-saijo-ikigi-2"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。市民話ページと木の種類の記載が相違するので樹種を断定しない。情報の共通原資料は未調査。 座標未確定。",
       "reviewed": false
     },
     {
@@ -2627,13 +2742,14 @@
       "municipalityCodes": [
         "38402"
       ],
-      "historicalPlace": "具体神社/峠は未確認",
-      "precision": "unknown",
+      "historicalPlace": "砥部町重地地区・魔住ヶ窪（地蔵堂：重光465）",
+      "precision": "site",
       "sourceIds": [
-        "source-tobe-omori-oni-1"
+        "source-tobe-omori-oni-1",
+        "source-tobe-omori-oni-2"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。 座標未確定。",
       "reviewed": false
     },
     {
@@ -2839,11 +2955,14 @@
       "status": "draft",
       "approvalRef": null,
       "evidenceSourceIds": [
-        "source-saijo-ikigi-1"
+        "source-saijo-ikigi-1",
+        "source-saijo-ikigi-2"
       ],
       "claimIds": [
         "draft-saijo-ikigi-claim-1",
-        "draft-saijo-ikigi-claim-2"
+        "draft-saijo-ikigi-claim-2",
+        "draft-saijo-ikigi-claim-3",
+        "draft-saijo-ikigi-claim-4"
       ],
       "rightsIds": [
         "draft-saijo-ikigi-rights-body",
@@ -3002,11 +3121,15 @@
       "status": "draft",
       "approvalRef": null,
       "evidenceSourceIds": [
-        "source-tobe-omori-oni-1"
+        "source-tobe-omori-oni-1",
+        "source-tobe-omori-oni-2"
       ],
       "claimIds": [
         "draft-tobe-omori-oni-claim-1",
-        "draft-tobe-omori-oni-claim-2"
+        "draft-tobe-omori-oni-claim-2",
+        "draft-tobe-omori-oni-claim-3",
+        "draft-tobe-omori-oni-claim-4",
+        "draft-tobe-omori-oni-claim-5"
       ],
       "rightsIds": [
         "draft-tobe-omori-oni-rights-body",
