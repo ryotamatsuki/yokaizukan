@@ -1,0 +1,1132 @@
+{
+  "candidates": [
+    {
+      "id": "seiyo-enko-komainu",
+      "title": "河童の狛犬",
+      "municipalityCodes": [
+        "38214"
+      ],
+      "municipality": "西予市",
+      "historicalPlace": "明浜町高山・若宮神社",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html"
+      ],
+      "sourceHints": [
+        "https://i-rekihaku.jp/research/monogatari/article/168.html"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "locator": "市指定 河童の狛犬",
+          "observation": "若宮神社の石像・指定日。P01参照。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "kumakogen-yamanba",
+      "title": "餅なし正月と山姥",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "municipality": "久万高原町",
+      "historicalPlace": "上浮穴郡",
+      "traditionType": "祭礼",
+      "discoveryUrls": [
+        "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C3820135-000"
+      ],
+      "sourceHints": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6456"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "山姥と雪婆を同一とは断定しない。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "locator": "正月と餅の民俗・事例15",
+          "observation": "旧美川村高山の山姥と餅断ち。県史オンライン本文確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "tobe-donko",
+      "title": "田ノ浦のドンコ",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "municipality": "砥部町",
+      "historicalPlace": "田ノ浦",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C3820158-000"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗下 p593"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "ドンコの伝説",
+          "observation": "田ノ浦ほかの話す魚。県史オンライン本文確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "kihoku-tanukiiwa",
+      "title": "日吉のたぬき岩",
+      "municipalityCodes": [
+        "38488"
+      ],
+      "municipality": "鬼北町",
+      "historicalPlace": "父野川・板巻橋付近",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072"
+      ],
+      "sourceHints": [
+        "松岡正志 日吉の昔ばなし p31"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "tanuki_bayashi",
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "別地域・採集媒体だが狸怪異の比較が必要。"
+      },
+      "observations": [
+        {
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "locator": "日吉の昔ばなし p31 個別カード",
+          "observation": "P04参照。原誌は未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "masaki-takihime",
+      "title": "瀧姫伝説",
+      "municipalityCodes": [
+        "38401"
+      ],
+      "municipality": "松前町",
+      "historicalPlace": "四ツ黒大権現",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html"
+      ],
+      "sourceHints": [
+        "松前町郷土資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "locator": "四ツ黒大権現・瀧姫伝説",
+          "observation": "P05参照、由来は伝承として扱う。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-seiyo-enko-komainu",
+      "role": "evidence",
+      "sourceType": "official_cultural_property",
+      "title": "市指定 河童の狛犬",
+      "authorOrEditor": "西予市",
+      "year": "2018",
+      "edition": "オンライン版（原誌・紙版の現物未確認）",
+      "locator": "市指定・所在地・石像・指定年月日",
+      "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+    },
+    {
+      "id": "source-kumakogen-yamanba",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史 民俗 下・正月と餅の民俗",
+      "authorOrEditor": "森正史",
+      "year": "1984",
+      "edition": "オンライン版（原誌・紙版の現物未確認）",
+      "locator": "正月と餅の民俗・事例15（個別カード掲載頁p442、オンライン本文の頁境界は未確認）",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+    },
+    {
+      "id": "source-tobe-donko",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史 民俗 下・愛媛の伝説",
+      "authorOrEditor": "秋田忠俊",
+      "year": "1984",
+      "edition": "オンライン版（原誌・紙版の現物未確認）",
+      "locator": "愛媛の伝説・ドンコ（個別カード掲載頁p593、オンライン本文の頁境界は未確認）",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+    },
+    {
+      "id": "source-kihoku-tanukiiwa",
+      "role": "evidence",
+      "sourceType": "academic_database_card",
+      "title": "伊予の民俗 第16号 日吉の昔ばなし",
+      "authorOrEditor": "松岡正志",
+      "year": "1976",
+      "edition": "オンライン版（原誌・紙版の現物未確認）",
+      "locator": "日文研0200072（原誌p31の要約）",
+      "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+    },
+    {
+      "id": "source-masaki-takihime",
+      "role": "evidence",
+      "sourceType": "official_local_explanation",
+      "title": "四ツ黒大権現",
+      "authorOrEditor": "松前町",
+      "year": null,
+      "edition": "オンライン版（原誌・紙版の現物未確認）",
+      "locator": "瀧姫伝説・瀧姫からおたたへ",
+      "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+    }
+  ],
+  "claims": [
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-1",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "若宮神社に河童形の石像があると市文化財解説が記録する。",
+      "sourceIds": [
+        "source-seiyo-enko-komainu"
+      ],
+      "locatorBySource": {
+        "source-seiyo-enko-komainu": "市指定・所在地・石像・指定年月日"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-2",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "市指定日は1974年10月1日。",
+      "sourceIds": [
+        "source-seiyo-enko-komainu"
+      ],
+      "locatorBySource": {
+        "source-seiyo-enko-komainu": "市指定・所在地・石像・指定年月日"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-3",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "河童と祭神の恩返しに結びつけて市文化財解説は紹介する。",
+      "sourceIds": [
+        "source-seiyo-enko-komainu"
+      ],
+      "locatorBySource": {
+        "source-seiyo-enko-komainu": "市指定・所在地・石像・指定年月日"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-claim-1",
+      "articleId": "pilot-kumakogen-yamanba",
+      "statement": "旧美川村高山の山姥と正月の餅の風習を県史が記録する。",
+      "sourceIds": [
+        "source-kumakogen-yamanba"
+      ],
+      "locatorBySource": {
+        "source-kumakogen-yamanba": "正月と餅の民俗・事例15（個別カード掲載頁p442、オンライン本文の頁境界は未確認）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-claim-2",
+      "articleId": "pilot-kumakogen-yamanba",
+      "statement": "県史事例15は旧美川村高山の正月三日間の餅断ちに触れている。",
+      "sourceIds": [
+        "source-kumakogen-yamanba"
+      ],
+      "locatorBySource": {
+        "source-kumakogen-yamanba": "正月と餅の民俗・事例15（個別カード掲載頁p442、オンライン本文の頁境界は未確認）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-tobe-donko-claim-1",
+      "articleId": "pilot-tobe-donko",
+      "statement": "県史は砥部町田ノ浦の池に関するドンコの伝承を収録する。",
+      "sourceIds": [
+        "source-tobe-donko"
+      ],
+      "locatorBySource": {
+        "source-tobe-donko": "愛媛の伝説・ドンコ（個別カード掲載頁p593、オンライン本文の頁境界は未確認）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-tobe-donko-claim-2",
+      "articleId": "pilot-tobe-donko",
+      "statement": "伝承でドンコが人の言葉を発する。",
+      "sourceIds": [
+        "source-tobe-donko"
+      ],
+      "locatorBySource": {
+        "source-tobe-donko": "愛媛の伝説・ドンコ（個別カード掲載頁p593、オンライン本文の頁境界は未確認）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-tobe-donko-claim-3",
+      "articleId": "pilot-tobe-donko",
+      "statement": "伝承の池の現代名称や現況・生物種の同定は未完了。",
+      "sourceIds": [
+        "source-tobe-donko"
+      ],
+      "locatorBySource": {
+        "source-tobe-donko": "愛媛の伝説・ドンコ（個別カード掲載頁p593、オンライン本文の頁境界は未確認）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-1",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "日文研の個別カードは旧日吉地域の川辺の岩と狸の伝承を収録する。",
+      "sourceIds": [
+        "source-kihoku-tanukiiwa"
+      ],
+      "locatorBySource": {
+        "source-kihoku-tanukiiwa": "日文研0200072（原誌p31の要約）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-2",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "日文研カードは地元の小学生からの聞き取りを記す。",
+      "sourceIds": [
+        "source-kihoku-tanukiiwa"
+      ],
+      "locatorBySource": {
+        "source-kihoku-tanukiiwa": "日文研0200072（原誌p31の要約）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-3",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "岩の現在位置と原誌本文は未確認。",
+      "sourceIds": [
+        "source-kihoku-tanukiiwa"
+      ],
+      "locatorBySource": {
+        "source-kihoku-tanukiiwa": "日文研0200072（原誌p31の要約）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-1",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "松前町は四ツ黒大権現と瀧姫の伝説を結びつけて紹介する。",
+      "sourceIds": [
+        "source-masaki-takihime"
+      ],
+      "locatorBySource": {
+        "source-masaki-takihime": "瀧姫伝説・瀧姫からおたたへ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-2",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "町の解説はおたたの名称・生活文化との由来伝承を紹介する。",
+      "sourceIds": [
+        "source-masaki-takihime"
+      ],
+      "locatorBySource": {
+        "source-masaki-takihime": "瀧姫伝説・瀧姫からおたたへ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-3",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "姫の実在や語源が独立の史料で確認されたわけではない。",
+      "sourceIds": [
+        "source-masaki-takihime"
+      ],
+      "locatorBySource": {
+        "source-masaki-takihime": "瀧姫伝説・瀧姫からおたたへ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    }
+  ],
+  "rights": [
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-body",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-lead",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-quiz",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-mission",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-location",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "location",
+      "useKind": "map",
+      "state": "pending",
+      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-image",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "図版未制作、独立生成時に由来・構成・表示を審査。",
+      "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-image-caption",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-body",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-lead",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-quiz",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-mission",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-location",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "location",
+      "useKind": "map",
+      "state": "pending",
+      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-image",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "図版未制作、独立生成時に由来・構成・表示を審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-image-caption",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-tobe-donko-rights-body",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-tobe-donko-rights-lead",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-tobe-donko-rights-quiz",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-tobe-donko-rights-mission",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-tobe-donko-rights-location",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "location",
+      "useKind": "map",
+      "state": "pending",
+      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-tobe-donko-rights-image",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "図版未制作、独立生成時に由来・構成・表示を審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-tobe-donko-rights-image-caption",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-body",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-lead",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-quiz",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-mission",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-location",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "location",
+      "useKind": "map",
+      "state": "pending",
+      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-image",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "図版未制作、独立生成時に由来・構成・表示を審査。",
+      "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-image-caption",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-body",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-lead",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-quiz",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-mission",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-location",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "location",
+      "useKind": "map",
+      "state": "pending",
+      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-image",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "図版未制作、独立生成時に由来・構成・表示を審査。",
+      "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-image-caption",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
+      "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "pilot-seiyo-enko-komainu-location",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "municipalityCodes": [
+        "38214"
+      ],
+      "historicalPlace": "若宮神社・明浜町高山",
+      "precision": "site",
+      "sourceIds": [
+        "source-seiyo-enko-komainu"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-location",
+      "articleId": "pilot-kumakogen-yamanba",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "historicalPlace": "旧美川村高山",
+      "precision": "locality",
+      "sourceIds": [
+        "source-kumakogen-yamanba"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+    },
+    {
+      "id": "pilot-tobe-donko-location",
+      "articleId": "pilot-tobe-donko",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "historicalPlace": "田ノ浦",
+      "precision": "locality",
+      "sourceIds": [
+        "source-tobe-donko"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-location",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "municipalityCodes": [
+        "38488"
+      ],
+      "historicalPlace": "父野川・板巻橋付近",
+      "precision": "locality",
+      "sourceIds": [
+        "source-kihoku-tanukiiwa"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+    },
+    {
+      "id": "pilot-masaki-takihime-location",
+      "articleId": "pilot-masaki-takihime",
+      "municipalityCodes": [
+        "38401"
+      ],
+      "historicalPlace": "四ツ黒大権現",
+      "precision": "site",
+      "sourceIds": [
+        "source-masaki-takihime"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+    }
+  ],
+  "publication": [
+    {
+      "articleId": "pilot-seiyo-enko-komainu",
+      "candidateId": "seiyo-enko-komainu",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-seiyo-enko-komainu"
+      ],
+      "claimIds": [
+        "pilot-seiyo-enko-komainu-claim-1",
+        "pilot-seiyo-enko-komainu-claim-2",
+        "pilot-seiyo-enko-komainu-claim-3"
+      ],
+      "rightsIds": [
+        "pilot-seiyo-enko-komainu-rights-body",
+        "pilot-seiyo-enko-komainu-rights-lead",
+        "pilot-seiyo-enko-komainu-rights-quiz",
+        "pilot-seiyo-enko-komainu-rights-mission",
+        "pilot-seiyo-enko-komainu-rights-location",
+        "pilot-seiyo-enko-komainu-rights-image",
+        "pilot-seiyo-enko-komainu-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "pilot-seiyo-enko-komainu-location"
+    },
+    {
+      "articleId": "pilot-kumakogen-yamanba",
+      "candidateId": "kumakogen-yamanba",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-kumakogen-yamanba"
+      ],
+      "claimIds": [
+        "pilot-kumakogen-yamanba-claim-1",
+        "pilot-kumakogen-yamanba-claim-2"
+      ],
+      "rightsIds": [
+        "pilot-kumakogen-yamanba-rights-body",
+        "pilot-kumakogen-yamanba-rights-lead",
+        "pilot-kumakogen-yamanba-rights-quiz",
+        "pilot-kumakogen-yamanba-rights-mission",
+        "pilot-kumakogen-yamanba-rights-location",
+        "pilot-kumakogen-yamanba-rights-image",
+        "pilot-kumakogen-yamanba-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "pilot-kumakogen-yamanba-location"
+    },
+    {
+      "articleId": "pilot-tobe-donko",
+      "candidateId": "tobe-donko",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-tobe-donko"
+      ],
+      "claimIds": [
+        "pilot-tobe-donko-claim-1",
+        "pilot-tobe-donko-claim-2",
+        "pilot-tobe-donko-claim-3"
+      ],
+      "rightsIds": [
+        "pilot-tobe-donko-rights-body",
+        "pilot-tobe-donko-rights-lead",
+        "pilot-tobe-donko-rights-quiz",
+        "pilot-tobe-donko-rights-mission",
+        "pilot-tobe-donko-rights-location",
+        "pilot-tobe-donko-rights-image",
+        "pilot-tobe-donko-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "pilot-tobe-donko-location"
+    },
+    {
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "candidateId": "kihoku-tanukiiwa",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-kihoku-tanukiiwa"
+      ],
+      "claimIds": [
+        "pilot-kihoku-tanukiiwa-claim-1",
+        "pilot-kihoku-tanukiiwa-claim-2",
+        "pilot-kihoku-tanukiiwa-claim-3"
+      ],
+      "rightsIds": [
+        "pilot-kihoku-tanukiiwa-rights-body",
+        "pilot-kihoku-tanukiiwa-rights-lead",
+        "pilot-kihoku-tanukiiwa-rights-quiz",
+        "pilot-kihoku-tanukiiwa-rights-mission",
+        "pilot-kihoku-tanukiiwa-rights-location",
+        "pilot-kihoku-tanukiiwa-rights-image",
+        "pilot-kihoku-tanukiiwa-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "pilot-kihoku-tanukiiwa-location"
+    },
+    {
+      "articleId": "pilot-masaki-takihime",
+      "candidateId": "masaki-takihime",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-masaki-takihime"
+      ],
+      "claimIds": [
+        "pilot-masaki-takihime-claim-1",
+        "pilot-masaki-takihime-claim-2",
+        "pilot-masaki-takihime-claim-3"
+      ],
+      "rightsIds": [
+        "pilot-masaki-takihime-rights-body",
+        "pilot-masaki-takihime-rights-lead",
+        "pilot-masaki-takihime-rights-quiz",
+        "pilot-masaki-takihime-rights-mission",
+        "pilot-masaki-takihime-rights-location",
+        "pilot-masaki-takihime-rights-image",
+        "pilot-masaki-takihime-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "pilot-masaki-takihime-location"
+    }
+  ]
+}

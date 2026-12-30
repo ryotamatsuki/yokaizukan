@@ -2,24 +2,25 @@
   "schemaVersion": 1,
   "checkedAt": "2026-12-30",
   "baselineCommit": "77e19739f68951e6914e18bc76ac3cf141b2129c",
-  "lastVerifiedCICommit": "d42a4c822b78c0517f9eb22097a95431eb3c9b4e",
+  "lastVerifiedCICommit": "398110f84f4a6da6b2eb12a12834e5f711b2fefb",
   "milestones": [
     {
       "id": "M0.1",
       "stage": 0,
-      "status": "incomplete",
+      "status": "complete",
       "owner": "implementation",
       "dependsOn": [],
       "startedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "decisionAt": null,
+      "decisionAt": "2026-12-30",
       "evidence": [
         "baseline.md",
         "baseline.json",
         "baseline-validate-data.log",
-        "baseline-validate-research.log"
+        "baseline-validate-research.log",
+        "baseline-performance.json"
       ],
-      "next": "回帰性能CI実測の確認、Phase B互換性確認"
+      "next": "Phase B統合・採否はM0.5以降に判断"
     },
     {
       "id": "M0.2",
@@ -35,9 +36,11 @@
       "evidence": [
         "ledger-contract.md",
         "ledger.schema.json",
-        "ledger-self-test.log"
+        "ledger-self-test.log",
+        "pilot-ledger.json",
+        "pilot-ledger-check.log"
       ],
-      "next": "実データschema適用、全利用要素台帳、独立権利確認"
+      "next": "追加CIで構造・草案実データ拒否確認"
     },
     {
       "id": "M0.3",
@@ -52,9 +55,10 @@
       "decisionAt": null,
       "evidence": [
         "candidate-discovery.json",
-        "municipality-research.json"
+        "municipality-research.json",
+        "priority-research.json"
       ],
-      "next": "全候補の独立性・典拠調査、20市町経路精査"
+      "next": "市町ごと2経路の確認・資料単位の独立性判定を完了"
     },
     {
       "id": "M0.4",
@@ -68,9 +72,11 @@
       "checkedAt": "2026-12-30",
       "decisionAt": null,
       "evidence": [
-        "pilot-drafts.md"
+        "pilot-drafts.md",
+        "pilot-ledger.json",
+        "pilot-ledger-check.log"
       ],
-      "next": "主張・権利・位置台帳および画像、独立レビュー"
+      "next": "原資料・画像・地理・権利・全主張独立確認、独立編集採点"
     },
     {
       "id": "M0.5",
@@ -84,7 +90,7 @@
       "checkedAt": "2026-12-30",
       "decisionAt": null,
       "evidence": [],
-      "next": "優先19候補確定・ユーザー承認"
+      "next": "優先調査19件を採用審査し、公開集合をユーザー承認"
     },
     {
       "id": "M1.1",
@@ -325,10 +331,11 @@
       "completeDualPathAudit": null
     },
     "K03": {
-      "status": "preliminary_only",
+      "status": "all_preliminary_review_only",
       "numerator": 0,
-      "denominator": 47,
-      "pending": 47
+      "denominator": 52,
+      "pending": 52,
+      "firstPassScreened": 52
     },
     "K04": {
       "status": "unverified",
@@ -371,9 +378,10 @@
       "denominator": null
     },
     "K12": {
-      "status": "unverified",
-      "numerator": null,
-      "denominator": null
+      "status": "baseline_regression_verified",
+      "numerator": 31,
+      "denominator": 31,
+      "note": "修正後E2Eのみの分母。拡張全体の適用検証は未完了。"
     },
     "K13": {
       "status": "unverified",
@@ -402,9 +410,11 @@
       "denominator": null
     },
     "K18": {
-      "status": "unverified",
-      "numerator": null,
-      "denominator": null
+      "status": "baseline_measured",
+      "numerator": 10,
+      "denominator": 10,
+      "note": "11件版・2画面×5回の初回計測。30件・50件の比較は未計測。",
+      "evidence": "baseline-performance.json"
     }
   },
   "publication": {
@@ -415,8 +425,21 @@
     "userApproval": null
   },
   "candidates": {
-    "preliminary": 47,
+    "preliminary": 52,
     "accepted": 0,
-    "pending": 47
+    "pending": 52,
+    "priorityForResearch": 19,
+    "regionalOrMergeReview": 6,
+    "holdForMoreEvidence": 27,
+    "withDirectSourceOrNameObservation": 28
+  },
+  "pilot": {
+    "drafts": 5,
+    "sources": 5,
+    "extractedClaimsPendingIndependentReview": 14,
+    "rightsPending": 35,
+    "locationProposals": 5,
+    "publicationDenials": 5,
+    "independentReviews": 0
   }
 }

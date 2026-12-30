@@ -21,10 +21,28 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "locator": "湧ヶ淵の個別解説",
+          "observation": "石手川上流の大蛇伝承。通行規制あり。日文研0700483は検索で見つけたが本文取得失敗。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "matsuyama-yuzuki-fox",
@@ -44,10 +62,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "ehime-headless-horse",
@@ -67,10 +94,31 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "ozu-ubagai",
+          "toon-tonosanmichi"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "首なし馬",
+          "observation": "松山と大洲を含む複数の個別伝承。ナワメ筋との関係を県史が考察。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "matsuyama-takabozu",
@@ -90,10 +138,32 @@
       "duplicateStatus": "possible_overlap",
       "relatedId": "nobiagari",
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。 関連候補 nobiagari と統合/地域差の可能性を精査。",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "nobiagari"
+        ],
+        "legacyIdsOfConcern": [
+          "nobiagari"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "地域差として扱う方針。県史同節。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ノビアガリ・タカタカ坊主",
+          "observation": "旧北条市横谷の伸長する怪異。既存伸上りの地域差候補。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "regional_record_or_merge_review"
     },
     {
       "id": "imabari-narabarayama",
@@ -113,10 +183,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "imabari-taizakihana",
@@ -136,10 +215,36 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "鯨の礼参り記録",
+          "observation": "旧宮窪町の鯨と地蔵の伝承。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "locator": "文化振興課・鯛崎島の地蔵",
+          "observation": "現代アニメとは権利を分離。地蔵と民話の場所を確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "uwajima-seibei",
@@ -159,10 +264,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "uwajima-hakutaku",
@@ -182,10 +296,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "yawatahama-ryutanji",
@@ -205,10 +328,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "yawatahama-heike",
@@ -228,10 +360,28 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.yawatahama.ehime.jp/doc/2014091600023/",
+          "locator": "平家谷の由来",
+          "observation": "落人の地名由来と祭礼の記録。子ども向け編集・歴史と伝承の峻別が必要。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "niihama-kojoro",
@@ -251,10 +401,43 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki",
+          "inugami_gyobu"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "saijo-kizaemon"
+        ],
+        "note": "松山の講談とは別の新居浜の祭祀・個別伝承。ただし狸テーマ関連。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説",
+          "observation": "一宮神社の小女郎狸の個別説明。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "locator": "一宮神社",
+          "observation": "一番楠と祠、所在地の裏付け。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "niihama-yohei",
@@ -274,10 +457,32 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "個別記録がないため独立性保留。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説・列挙",
+          "observation": "名前のみ確認。個別話・所在地・背景は未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "saijo-kizaemon",
@@ -297,10 +502,42 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "niihama-kojoro"
+        ],
+        "note": "西条の固有祭祀・個別記録、松山騒動とは別記事候補。小女郎との関係を統合判断。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説",
+          "observation": "旧東予市の祠と長福寺に結びつく記録。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "locator": "喜左衛門狸",
+          "observation": "西条市による個別伝承の現代再話。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "saijo-ikigi",
@@ -320,10 +557,33 @@
       "duplicateStatus": "possible_overlap",
       "relatedId": "kobodaishi_legend",
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。 関連候補 kobodaishi_legend と統合/地域差の可能性を精査。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishiteji_emon_saburo_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "kobodaishi_legend",
+          "emon_saburo"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "同じ弘法大師を主題とするが地蔵・天邪鬼の別伝承。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "locator": "生木のお地蔵さん",
+          "observation": "丹原の地蔵と天邪鬼に関する民話。衛門三郎とは筋・対象地が異なる候補。現物確認待ち。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "saijo-yagedani",
@@ -343,10 +603,28 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "locator": "ヤゲ谷の化猫退治",
+          "observation": "峯と千原の間の猫伝承。現代再話の全文は使用しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "saijo-enko",
@@ -366,10 +644,31 @@
       "duplicateStatus": "possible_overlap",
       "relatedId": "seiyo-enko-komainu",
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。 関連候補 seiyo-enko-komainu と統合/地域差の可能性を精査。",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "seiyo-enko-komainu",
+          "matsuno-enko"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0016.html",
+          "locator": "えんこの話",
+          "observation": "過行橋に結びつく猿猴の伝承。危険な民間療法・家庭の特定につながる記述は掲載対象外。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "regional_record_or_merge_review"
     },
     {
       "id": "saijo-hyotan",
@@ -389,10 +688,28 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "locator": "ひょうたん池の伝説",
+          "observation": "国安の池と大蛙・大蛇、水の重要性に関する伝承。現代の位置・塚の現存は未検証。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "saijo-ema",
@@ -412,10 +729,28 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "locator": "手綱を付けられた絵馬",
+          "observation": "桑村の絵馬と馬に関する伝承。原物・所在地・年代を未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "saijo-kaigura",
@@ -435,10 +770,32 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishizuchi_tengu_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "horagai_sound"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "音の怪異の類似はあるが同一とは判断しない。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0013.html",
+          "locator": "不思議な神かぐら",
+          "observation": "祭日に聞こえる音の伝承。音の方角・神社の同定不明。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "ozu-tarui-jizo",
@@ -458,10 +815,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "ozu-ubagai",
@@ -481,10 +847,30 @@
       "duplicateStatus": "possible_overlap",
       "relatedId": "ehime-headless-horse",
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。 関連候補 ehime-headless-horse と統合/地域差の可能性を精査。",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "ehime-headless-horse"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "首なし馬",
+          "observation": "春賀・祖母井城と東門寺の記録。伊予の首なし馬の地域記録として検討。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "regional_record_or_merge_review"
     },
     {
       "id": "iyo-goshikihama",
@@ -504,10 +890,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "iyo-sarei-tengu",
@@ -527,10 +922,24 @@
       "duplicateStatus": "possible_overlap",
       "relatedId": "ishizuchi_tengu_cluster",
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。 関連候補 ishizuchi_tengu_cluster と統合/地域差の可能性を精査。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishizuchi_tengu_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "ishizuchi_tengu",
+          "ishizuchi_shugen"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "石鎚系統かどうか保留。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "shikokuchuo-taise",
@@ -550,10 +959,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "shikokuchuo-nennen",
@@ -573,10 +991,32 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "個別記録がないため独立性保留。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説・列挙",
+          "observation": "旧伊予三島市の名のみ確認。個別話は未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "seiyo-enko-komainu",
@@ -596,10 +1036,28 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "locator": "市指定 河童の狛犬",
+          "observation": "若宮神社の石像・指定日。P01参照。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "seiyo-edobuchi",
@@ -619,10 +1077,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "seiyo-giant-waraji",
@@ -642,10 +1109,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "toon-tonosanmichi",
@@ -665,10 +1141,21 @@
       "duplicateStatus": "possible_overlap",
       "relatedId": "ehime-headless-horse",
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。 関連候補 ehime-headless-horse と統合/地域差の可能性を精査。",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "ehime-headless-horse"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "regional_record_or_merge_review"
     },
     {
       "id": "toon-tengu",
@@ -688,10 +1175,23 @@
       "duplicateStatus": "possible_overlap",
       "relatedId": "ishizuchi_tengu_cluster",
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。 関連候補 ishizuchi_tengu_cluster と統合/地域差の可能性を精査。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishizuchi_tengu_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "ishizuchi_tengu"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "石鎚系統かどうか保留。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "kumakogen-nue",
@@ -711,10 +1211,36 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "locator": "赤蔵ヶ池",
+          "observation": "鵺伝承と沢渡の池。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://kuma-kanko.com/spot/spot451/",
+          "locator": "赤蔵ヶ池",
+          "observation": "物理的地理を補足、鵺については記載なし。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "kumakogen-yamanba",
@@ -734,10 +1260,30 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "山姥と雪婆を同一とは断定しない。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "locator": "正月と餅の民俗・事例15",
+          "observation": "旧美川村高山の山姥と餅断ち。県史オンライン本文確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "masaki-takihime",
@@ -757,10 +1303,28 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "locator": "四ツ黒大権現・瀧姫伝説",
+          "observation": "P05参照、由来は伝承として扱う。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "tobe-donko",
@@ -780,10 +1344,28 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "ドンコの伝説",
+          "observation": "田ノ浦ほかの話す魚。県史オンライン本文確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "tobe-omori-oni",
@@ -803,10 +1385,32 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "kihoku_oni_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "kihoku_oni"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "太平記を起点とする別系統。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "locator": "三 大森彦七",
+          "observation": "太平記巻23と芸能の関係。原典未確認、鬼北の鬼とは別系統。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "uchiko-onigakudo",
@@ -826,10 +1430,24 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "kihoku_oni_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "kihoku_oni",
+          "onigajo_oni"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "鬼の名称のみで独立を確定しない。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "uchiko-omonoishi",
@@ -849,10 +1467,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "uchiko-sunamaki",
@@ -872,10 +1499,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "uchiko-tokihime",
@@ -895,10 +1531,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "ikata-amidaike",
@@ -918,10 +1563,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "matsuno-enko",
@@ -941,10 +1595,22 @@
       "duplicateStatus": "possible_overlap",
       "relatedId": "seiyo-enko-komainu",
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。 関連候補 seiyo-enko-komainu と統合/地域差の可能性を精査。",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "seiyo-enko-komainu",
+          "saijo-enko"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "regional_record_or_merge_review"
     },
     {
       "id": "matsuno-tenjin",
@@ -964,10 +1630,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "kihoku-tanukiiwa",
@@ -987,10 +1662,33 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "tanuki_bayashi",
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "別地域・採集媒体だが狸怪異の比較が必要。"
+      },
+      "observations": [
+        {
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "locator": "日吉の昔ばなし p31 個別カード",
+          "observation": "P04参照。原誌は未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     },
     {
       "id": "kihoku-tangotajima",
@@ -1010,10 +1708,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "kihoku-ryuonosaki",
@@ -1033,10 +1740,19 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "ainan-sasayama",
@@ -1056,10 +1772,24 @@
       "duplicateStatus": "possible_overlap",
       "relatedId": "ishizuchi_tengu_cluster",
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。 関連候補 ishizuchi_tengu_cluster と統合/地域差の可能性を精査。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishizuchi_tengu_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "ishizuchi_tengu",
+          "ishizuchi_shugen"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "篠山の別系統かどうか保留。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
       "id": "ainan-kura-nouyama",
@@ -1079,10 +1809,254 @@
       "duplicateStatus": "pending_full_review",
       "relatedId": null,
       "disposition": "pending",
-      "dispositionReason": "原資料該当箇所・権利・独立性の確認前。",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
       "rights": "pending",
       "checkedAt": "2026-12-30",
-      "publication": "not_approved"
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "kamijima-ikina-yamanba",
+      "title": "生名島の山姥",
+      "municipalityCodes": [
+        "38356"
+      ],
+      "municipality": "上島町",
+      "historicalPlace": "旧生名村",
+      "traditionType": "山の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "kumakogen-yamanba",
+      "disposition": "pending",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "kumakogen-yamanba"
+        ],
+        "note": "県史の山姥・雪姥の区分と久万高原の山姥を比較。地域記録候補。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ヤマンバ",
+          "observation": "旧生名村の山姥。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A1/72/view/4131",
+          "locator": "上島町・旧生名村の地域概要",
+          "observation": "合併対応確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "regional_record_or_merge_review"
+    },
+    {
+      "id": "ehime-nureonago",
+      "title": "南予の濡れ女子",
+      "municipalityCodes": [
+        "38214",
+        "38207",
+        "38506",
+        "38442"
+      ],
+      "municipality": "西予市・大洲市・愛南町・鬼北町",
+      "historicalPlace": "野村町冨野川、旧御荘町・旧城辺町ほか",
+      "traditionType": "夜道の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "女性怪異だが個別の記録で区別。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ヌレオナゴ",
+          "observation": "南予複数地域の記録。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "ehime-azukiarai",
+      "title": "小豆を洗う音の伝承",
+      "municipalityCodes": [
+        "38442",
+        "38206"
+      ],
+      "municipality": "鬼北町・西条市",
+      "historicalPlace": "旧広見町・丹原町",
+      "traditionType": "音の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "小豆洗い・小坊主",
+          "observation": "広見・丹原の音の怪異。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "ehime-akashaguma",
+      "title": "家に現れる小坊主と赤シャグマ",
+      "municipalityCodes": [
+        "38442",
+        "38203",
+        "38206"
+      ],
+      "municipality": "鬼北町・宇和島市・西条市",
+      "historicalPlace": "旧広見町内深田・三間町音地・西条市付近",
+      "traditionType": "家の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "nobiagari"
+        ],
+        "legacyIdsOfConcern": [
+          "nobiagari"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "同じ小坊主という形容があっても伸長怪異と同一としない。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "小豆洗い・小坊主",
+          "observation": "広見・三間の小坊主と西条の赤シャグマを別記録として扱う。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "ainan-notsugo",
+      "title": "南宇和のノツゴ伝承",
+      "municipalityCodes": [
+        "38506"
+      ],
+      "municipality": "愛南町",
+      "historicalPlace": "旧内海村油袋・平碆",
+      "traditionType": "山道・海の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "yosuzume",
+          "nobiagari"
+        ],
+        "legacyIdsOfConcern": [
+          "yosuzume",
+          "nobiagari"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "夜道の怪異・地域の共通性のみ。別記録を維持。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ノツゴ",
+          "observation": "旧内海村油袋・平碆の怪異。祭礼名の同名事例とは別に扱う。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
     }
   ]
 }

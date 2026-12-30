@@ -24,3 +24,14 @@
 確認先: [日本伝承マップ](https://j-folklore.com/about)、[えひめの記憶](https://www.i-manabi.jp/system/regionals/)、[NDL転載案内](https://www.ndl.go.jp/use/reproduction/)、[文化庁の考え方](https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/chosakukensha_fumei/)、[県立図書館利用規定](https://adeac.jp/ehime-pref-lib/kikan_fix_html/top_files/terms-of-use/index.html?m=tou)。資料閲覧の可否は転載の可否と異なる。サイト固有の文章・画像・配列を複製しない。
 
 `scripts/validate_ehime_expansion_ledger.mjs` は機械整合と明白な拒否条件のみを検証する。個別資料の読解・独立審査・権利判断を自動化したものではない。負のテストは合成データだけを使い、本番公開データには混入させない。
+
+## 利用規約の個別確認記録（2026-12-30）
+- [西予市サイトポリシー](https://www.city.seiyo.ehime.jp/about_site/1932.html)：許諾なしの転載・法定範囲を超える利用を認めていない。写真や再話は使わない。
+- [西条市リンク・著作権・免責事項](https://www.city.saijo.ehime.jp/site/userguide/link-policy.html)：引用等法定範囲外の文章・写真・イラスト・編集物の無断利用を禁止。リンクは独立ページとして扱う。
+- [えひめの記憶](https://www.i-manabi.jp/system/regionals/)：掲載情報の無断転載を禁止。県史オンラインの閲覧許可と再配布許可は異なる。
+- [日文研DBの概要](https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html)：研究・検索目的の説明は包括的二次利用許諾ではない。原資料や要約の転載をしない。
+- [松前町リンク方針](https://www.town.masaki.ehime.jp/soshiki/3/web.html)：原則自由、トップリンクを推奨し深いリンクの変更可能性を告知。再配布ライセンスとは扱わない。
+- 全資料の利用要素別の独立審査は未実施。現代の表現・画像・座標をコピーせず、資料に何が記録されているかの独自説明に限定する。全文再話が必要なら権利者に照会するか見送る。
+
+## 実データに対する構造確認
+`ledger.schema.json` は構造、`validate_ehime_expansion_ledger.mjs` は公開判定の参照と拒否条件、`pilot-ledger.json` は未公開の実例。5件とも権利pendingであり公開候補への昇格を拒否する。Python構造検証およびJS草案整合チェックをCIで実行する。独立レビューによる権利の実質判定はM0.4以降の必須作業。

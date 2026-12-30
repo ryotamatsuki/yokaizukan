@@ -1,0 +1,7 @@
+PASS pilot ledger structure: {'candidates': 5, 'sources': 5, 'claims': 14, 'rights': 35, 'locations': 5, 'publication': 5}
+PASS reject premature publishing: pilot-seiyo-enko-komainu
+PASS reject premature publishing: pilot-kumakogen-yamanba
+PASS reject premature publishing: pilot-tobe-donko
+PASS reject premature publishing: pilot-kihoku-tanukiiwa
+PASS reject premature publishing: pilot-masaki-takihime
+PASS draft integrity: 52 candidates, 20 municipal records, 19 research priorities, 5 pilot drafts; no public candidates

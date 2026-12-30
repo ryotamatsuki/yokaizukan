@@ -96,6 +96,12 @@ jobs:
         if: always()
         run: node scripts/validate_ehime_expansion_ledger.mjs --self-test
 
+      - name: Validate expansion pilot schema and reject premature publication
+        run: |
+          python -m pip install --disable-pip-version-check jsonschema==4.26.0
+          python scripts/validate_ehime_expansion_schema.py
+          node scripts/validate_ehime_expansion_drafts.mjs
+
       - name: Measure Ehime expansion performance baseline
         if: always()
         run: npx playwright test tests/e2e/ehime-expansion-performance.spec.mjs --workers=1 --retries=0
