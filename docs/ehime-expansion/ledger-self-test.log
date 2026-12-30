@@ -1,3 +1,4 @@
+PASS: rights state/use matrix 54 cases
 PASS reject: pending rights
 PASS reject: blocked rights
 PASS reject: facts_only cannot copy image
@@ -12,4 +13,7 @@ PASS reject: unregistered rights
 PASS reject: duplicate claim id
 PASS reject: office as site
 PASS reject: location without evidence
-PASS: positive synthetic fixture and 14 rejection tests
+PASS reject: unrecognized publication status
+PASS reject: duplicate manifest claim
+PASS reject: unlisted rights record
+PASS: positive synthetic fixture and 17 rejection tests

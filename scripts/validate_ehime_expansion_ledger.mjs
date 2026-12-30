@@ -33,9 +33,13 @@ export function validateLedger(data) {
   const articles = unique(data.publication.map(x => ({...x,id:x.articleId})), 'publication');
   for (const p of articles.values()) {
     const c = lookup(candidates, p.candidateId, 'candidate');
-    if (!['approved','published'].includes(p.status)) continue;
+    assert(['draft','approved','published'].includes(p.status), p.id + ': invalid publication status');
+    if (p.status === 'draft') continue;
     assert(c.disposition === 'accepted', p.id + ': not accepted');
     assert(text(p.approvalRef), p.id + ': approval required');
+    for (const key of ['evidenceSourceIds','claimIds','elementIds','rightsIds']) {
+      assert(Array.isArray(p[key]) && p[key].every(text) && new Set(p[key]).size === p[key].length, p.id + ': invalid or duplicate ' + key);
+    }
     assert(Array.isArray(p.evidenceSourceIds) && p.evidenceSourceIds.length, 'evidence required');
     const evidence = new Set(p.evidenceSourceIds);
     for (const sid of evidence) {
@@ -61,6 +65,7 @@ export function validateLedger(data) {
       assert(!elements.has(r.elementId), 'duplicate rights element');
       elements.add(r.elementId);
     }
+    assert.deepEqual(new Set(p.rightsIds), new Set(data.rights.filter(x=>x.articleId===p.id).map(x=>x.id)), 'rights manifest must cover all registered elements');
     assert.deepEqual(elements, new Set(p.elementIds), 'rights coverage incomplete');
     const loc = lookup(locations,p.locationId,'location');
     assert(loc.articleId === p.id && text(loc.reviewNote) && text(loc.checkedAt) && ['exact','site','locality','municipality','regional','broad_historical_area','marine','multiple_locations','unknown'].includes(loc.precision), 'location precision invalid');
@@ -80,7 +85,18 @@ function fixture() {
 }
 if (process.argv.includes('--self-test')) {
   validateLedger(fixture());
-  for (const [label, mutate] of [
+  const matrix = {facts_only:['facts','original_text'], original_verified:['original_text','original_image'], public_domain_verified:['facts','quotation','image','map'], licensed_verified:['facts','quotation','image','map'], permission_verified:['facts','quotation','image','map'], quotation_reviewed:['quotation'], pending:[], blocked:[], unknown:[]};
+  const kinds = ['facts','quotation','image','map','original_text','original_image'];
+  let matrixCases = 0;
+  for (const [state, valid] of Object.entries(matrix)) {
+    for (const useKind of kinds) {
+      const x = fixture(); Object.assign(x.rights[0], {state,useKind});
+      if (valid.includes(useKind)) validateLedger(x); else assert.throws(()=>validateLedger(x),state + '/' + useKind);
+      matrixCases++;
+    }
+  }
+  console.log('PASS: rights state/use matrix ' + matrixCases + ' cases');
+  const rejectionTests = [
     ['pending rights',x=>x.rights[0].state='pending'],
     ['blocked rights',x=>x.rights[0].state='blocked'],
     ['facts_only cannot copy image',x=>x.rights[0].useKind='image'],
@@ -95,8 +111,12 @@ if (process.argv.includes('--self-test')) {
     ['duplicate claim id',x=>x.claims.push(x.claims[0])],
     ['office as site',x=>x.locations[0].coordinateRole='municipal_office_as_legend'],
     ['location without evidence',x=>x.locations[0].sourceIds=[]],
-  ]) {
+    ['unrecognized publication status',x=>x.publication[0].status='public'],
+    ['duplicate manifest claim',x=>x.publication[0].claimIds.push('c')],
+    ['unlisted rights record',x=>x.rights.push({...x.rights[0],id:'r2',elementId:'hidden'})],
+  ];
+  for (const [label, mutate] of rejectionTests) {
     const x=fixture(); mutate(x); assert.throws(()=>validateLedger(x),label); console.log('PASS reject: '+label);
   }
-  console.log('PASS: positive synthetic fixture and 14 rejection tests');
+  console.log('PASS: positive synthetic fixture and ' + rejectionTests.length + ' rejection tests');
 }
