@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "checkedAt": "2026-12-30",
   "baselineCommit": "77e19739f68951e6914e18bc76ac3cf141b2129c",
-  "lastVerifiedCICommit": "58262d1d1dcc189424fc32a7f008fa4f5fb75a1f",
+  "lastVerifiedCICommit": "6ad3f3bd5276c2e77311ecfb8e99e9f90affd2b2",
   "milestones": [
     {
       "id": "M0.1",
@@ -448,5 +448,18 @@
     "locationProposals": 5,
     "publicationDenials": 5,
     "independentReviews": 0
+  },
+  "corePreflight": {
+    "record": "core-preflight.json",
+    "summary": "core-preflight.md",
+    "status": "preflight_only",
+    "articles": 11,
+    "registeredSources": 22,
+    "directRetrieved": 15,
+    "directRetrievalFailed": 7,
+    "failedWithIndexedRecordMatch": 5,
+    "imagesDecoded": 11,
+    "imagesBytes": 29892639,
+    "independentApprovalsCreated": 0
   }
 }
