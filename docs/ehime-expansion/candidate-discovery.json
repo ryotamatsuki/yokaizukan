@@ -901,7 +901,16 @@
         "otherCandidateIdsOfConcern": [],
         "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
       },
-      "observations": [],
+      "observations": [
+        {
+          "url": "https://www.city.iyo.lg.jp/machizukuri/kanko/guidemap/goshiki.html",
+          "locator": "五色浜",
+          "observation": "平家の姫と地名由来の関連。伝承と歴史を区別。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
       "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
@@ -970,7 +979,16 @@
         "otherCandidateIdsOfConcern": [],
         "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
       },
-      "observations": [],
+      "observations": [
+        {
+          "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/2/55086.html",
+          "locator": "鯛寄せ石の物件説明・汐汲み道",
+          "observation": "三島神社の現存石と道の説明を確認。2026年公開のアニメは利用しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
       "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
@@ -1574,7 +1592,16 @@
         "otherCandidateIdsOfConcern": [],
         "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
       },
-      "observations": [],
+      "observations": [
+        {
+          "url": "https://www.town.ikata.ehime.jp/map/rekishibunka/3889.html",
+          "locator": "阿弥陀池",
+          "observation": "池と龍王・阿弥陀信仰の伝承の存在。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
       "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
@@ -1820,7 +1847,16 @@
         "otherCandidateIdsOfConcern": [],
         "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
       },
-      "observations": [],
+      "observations": [
+        {
+          "url": "https://www.pref.ehime.jp/ehimenotakara/367.html",
+          "locator": "指定無形民俗文化財の詳細",
+          "observation": "能山踊りの指定・所在地確認。怪異伝承の背景は未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
       "firstPassRecommendation": "hold_for_more_evidence"
     },
     {
@@ -2057,6 +2093,96 @@
         }
       ],
       "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "matsuno-amagataki",
+      "title": "天ヶ滝の蛇伝承",
+      "municipalityCodes": [
+        "38484"
+      ],
+      "municipality": "松野町",
+      "historicalPlace": "奥野川・天ヶ滝",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://www.town.matsuno.ehime.jp/soshiki/3/1253.html"
+      ],
+      "sourceHints": [
+        "町史・県史の原記録と採録年代を調査"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別節確認済みの追加候補。独立性・原資料・権利・地理・編集審査が不足。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "matsuno-tenjin",
+          "matsuyama-yugafuchi"
+        ],
+        "note": "既存11・旧46と仮題・場所を照合。類型や地域差は別途精査。"
+      },
+      "observations": [
+        {
+          "url": "https://www.town.matsuno.ehime.jp/soshiki/3/1253.html",
+          "locator": "天ヶ滝の蛇伝説",
+          "observation": "町公式に蛇が人に姿を変える伝承が記録される。現代再話の表現を転用しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "uwajima-onji-yamanba",
+      "title": "音地の山姥と山の神",
+      "municipalityCodes": [
+        "38203"
+      ],
+      "municipality": "宇和島市",
+      "historicalPlace": "三間町音地",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "町史・県史の原記録と採録年代を調査"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別節確認済みの追加候補。独立性・原資料・権利・地理・編集審査が不足。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "kumakogen-yamanba",
+          "kamijima-ikina-yamanba"
+        ],
+        "note": "既存11・旧46と仮題・場所を照合。類型や地域差は別途精査。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ヤマンバ",
+          "observation": "作神と畑の石を結びつける記録。久万高原の正月習俗と異なるが類型統合は要検討。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
     }
   ]
 }

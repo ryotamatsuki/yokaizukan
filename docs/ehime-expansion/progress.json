@@ -45,20 +45,20 @@
     {
       "id": "M0.3",
       "stage": 0,
-      "status": "incomplete",
+      "status": "complete",
       "owner": "implementation",
       "dependsOn": [
         "M0.2"
       ],
       "startedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "decisionAt": null,
+      "decisionAt": "2026-12-30",
       "evidence": [
         "candidate-discovery.json",
         "municipality-research.json",
         "priority-research.json"
       ],
-      "next": "市町ごと2経路の確認・資料単位の独立性判定を完了"
+      "next": "探索経路棚卸し完了。独立採用・原資料と権利の審査はM0.4/M1.1。上島町の代替経路は県史・図書館所蔵（市町史本文未読）。"
     },
     {
       "id": "M0.4",
@@ -82,16 +82,20 @@
     {
       "id": "M0.5",
       "stage": 0,
-      "status": "not_started",
+      "status": "incomplete",
       "owner": "implementation",
       "dependsOn": [
         "M0.4"
       ],
-      "startedAt": null,
+      "startedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
       "decisionAt": null,
-      "evidence": [],
-      "next": "優先調査19件を採用審査し、公開集合をユーザー承認"
+      "evidence": [
+        "phase1-migration-review.md",
+        "priority-research.json",
+        "priority-drafts.md"
+      ],
+      "next": "優先候補19件原稿案と移行方針をレビュー。M0.4合格後ユーザーへ正式承認依頼。"
     },
     {
       "id": "M1.1",

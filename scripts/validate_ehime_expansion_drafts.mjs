@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { validateLedger } from './validate_ehime_expansion_ledger.mjs';
 
 const read = name => JSON.parse(fs.readFileSync('docs/ehime-expansion/' + name, 'utf8'));
@@ -31,6 +32,27 @@ for (const row of priority.priority) {
   assert(c && c.firstPassRecommendation==='priority_for_research' && c.observations.length);
   assert.equal(row.disposition,'pending');
 }
+assert(municipal.every(m=>m.alternativeResultStatus==='individual_section_or_card_observed' && m.alternativeLocator && m.independentPathScope));
+assert(municipal.filter(m=>!m.indexListed).every(m=>m.indexOmission && m.fallbackPaths?.length>=2));
+assert(candidates.filter(c=>c.firstPassRecommendation!=='regional_record_or_merge_review').length>=40);
+const additional = [...fs.readFileSync('docs/ehime-expansion/priority-drafts.md','utf8').matchAll(/^## P\d+ .*? \(([a-z-]+)\)$/gm)].map(m=>m[1]);
+assert.equal(additional.length,14);
+assert.deepEqual(new Set(additional),new Set(priority.priority.slice(5).map(x=>x.candidateId)));
+const images = read('pilot-image-manifest.json');
+assert.equal(images.status,'draft_only');
+assert.deepEqual(new Set(images.assets.map(x=>x.articleId)),new Set(draft.publication.map(x=>x.articleId)));
+assert.equal(images.assets.length,5);
+for (const i of images.assets) {
+  assert(i.path.startsWith('docs/ehime-expansion/pilot-images/') && i.path.endsWith('.webp'));
+  const data=fs.readFileSync(i.path);
+  assert.equal(data.subarray(0,4).toString(),'RIFF');
+  assert.equal(data.subarray(8,12).toString(),'WEBP');
+  assert.equal(data.length,i.bytes);
+  assert.equal(createHash('sha256').update(data).digest('hex'),i.sha256);
+  assert(i.bytes<=300000 && i.width===900 && i.height===900 && i.caption && i.alt);
+  assert(i.referenceImages.length===0 && i.rights==='pending' && !i.reviewed);
+}
+console.log('PASS provisional discovery pathways 20/20, extra drafts 14/14, draft image integrity 5/5');
 validateLedger(draft);
 assert.equal(draft.publication.length, 5);
 assert(draft.publication.every(x=>x.status==='draft' && !x.approvalRef));

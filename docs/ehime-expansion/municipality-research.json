@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "search_record_not_completed_audit",
+  "status": "discovery_paths_reviewed_not_evidence_approval",
   "municipalities": [
     {
       "code": "38201",
@@ -10,15 +10,19 @@
       "indexListed": true,
       "independentSearchQuery": "松山市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://www.iyokannet.jp/spot/4249",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "matsuyama-yugafuchi",
         "matsuyama-yuzuki-fox",
         "ehime-headless-horse",
         "matsuyama-takabozu"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県観光・湧ヶ淵個別解説",
+      "alternativeObservation": "蛇伝承と石手川上流の記録",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38202",
@@ -28,13 +32,17 @@
       "indexListed": true,
       "independentSearchQuery": "今治市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "imabari-narabarayama",
         "imabari-taizakihana"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県史 民俗下 愛媛の伝説",
+      "alternativeObservation": "宮窪町鯛崎鼻の地蔵と鯨",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38203",
@@ -43,15 +51,20 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "宇和島市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://i-rekihaku.jp/research/monogatari/article/071.html",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "uwajima-seibei",
         "uwajima-hakutaku",
-        "ehime-akashaguma"
+        "ehime-akashaguma",
+        "uwajima-onji-yamanba"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県史 民俗上 ２ 妖怪",
+      "alternativeObservation": "三間町音地の山姥。歴博071は本文取得できず、県史に代替。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38204",
@@ -60,14 +73,18 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "八幡浜市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://www.city.yawatahama.ehime.jp/doc/2022060100030/",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://www.city.yawatahama.ehime.jp/doc/2014091600023/",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "yawatahama-ryutanji",
         "yawatahama-heike"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "市公式・平家谷",
+      "alternativeObservation": "落人伝承。先の観光ページではなく個別説明に変更。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38205",
@@ -76,14 +93,18 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "新居浜市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://life.city.niihama.ehime.jp/blog/3478/",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://www.iyokannet.jp/spot/1808",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "niihama-kojoro",
         "niihama-yohei"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県観光・一宮神社",
+      "alternativeObservation": "小女郎狸と境内の木・祠",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38206",
@@ -93,7 +114,7 @@
       "indexListed": true,
       "independentSearchQuery": "西条市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "saijo-kizaemon",
         "saijo-ikigi",
@@ -105,8 +126,12 @@
         "ehime-azukiarai",
         "ehime-akashaguma"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "市社会教育課の民話一覧・各個別ページ",
+      "alternativeObservation": "市の独立した民話調査入口。喜左衛門狸ほかを閲覧。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38207",
@@ -115,15 +140,19 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "大洲市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://www.city.ozu.ehime.jp/site/bunkazai/32214.html",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "ozu-tarui-jizo",
         "ozu-ubagai",
         "ehime-nureonago"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県史 民俗下 愛媛の伝説",
+      "alternativeObservation": "春賀の首なし馬。個別記事の重複は保留。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38210",
@@ -132,14 +161,18 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "伊予市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A3/35/view/10121",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://www.city.iyo.lg.jp/machizukuri/kanko/guidemap/goshiki.html",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "iyo-goshikihama",
         "iyo-sarei-tengu"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "市公式・五色浜",
+      "alternativeObservation": "地名と伝承の由来。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38213",
@@ -149,13 +182,17 @@
       "indexListed": true,
       "independentSearchQuery": "四国中央市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://www.city.shikokuchuo.ehime.jp/soshiki/2/55086.html",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "shikokuchuo-taise",
         "shikokuchuo-nennen"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "市公式・鯛寄せ石",
+      "alternativeObservation": "現存の祭祀対象。アニメ/現代再話は転載しない。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38214",
@@ -165,15 +202,19 @@
       "indexListed": true,
       "independentSearchQuery": "西予市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "seiyo-enko-komainu",
         "seiyo-edobuchi",
         "seiyo-giant-waraji",
         "ehime-nureonago"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "市文化財個別・河童の狛犬",
+      "alternativeObservation": "若宮神社の石像。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38215",
@@ -182,14 +223,18 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "東温市 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0190003",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "toon-tonosanmichi",
         "toon-tengu"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県史 民俗下 首なし馬",
+      "alternativeObservation": "旧重信町の記録。日文研カード0190003の本文未取得の代替。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38356",
@@ -199,15 +244,32 @@
       "indexListed": false,
       "independentSearchQuery": "上島町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
-      "alternativeResultStatus": "direct_section_read",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "kamijima-ikina-yamanba"
       ],
-      "status": "candidate_discovery",
+      "status": "index_omission_alternative_paths_recorded",
       "note": "日本伝承マップ索引に市町表示なし。県史民俗上に旧生名村の山姥記録。県の地域誌で現上島町への統合を確認。久万高原の山姥記事との独立性は保留。県立図書館の生名村誌の所蔵を確認したが内容未読。",
       "additionalUrls": [
         "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A1/72/view/4131",
         "https://www.ehimetosyokan.jp/contents/siryo/tosyo/sisi.htm"
+      ],
+      "alternativeLocator": "県史 民俗上 ２ 妖怪",
+      "alternativeObservation": "旧生名村の記録。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。",
+      "indexOmission": "県一覧に上島町の個別一覧なし。未掲載は伝承不存在を意味しない。",
+      "fallbackPaths": [
+        {
+          "url": "https://www.ehimetosyokan.jp/contents/siryo/tosyo/sisi.htm",
+          "locator": "上島町・生名村誌（2004）、岩城村誌（1986）",
+          "scope": "県史とは異なる市町史の図書館所蔵を確認。本文未読。"
+        },
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A1/72/view/4131",
+          "locator": "平成26年度ふるさと愛媛学 上島町 第3節 生名の町並み",
+          "scope": "旧村と現町の対応確認。山姥の独立根拠ではない。"
+        }
       ]
     },
     {
@@ -217,14 +279,18 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "久万高原町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C3820135-000",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "kumakogen-nue",
         "kumakogen-yamanba"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県史 民俗下 正月と餅の民俗",
+      "alternativeObservation": "旧美川村高山の記録。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38401",
@@ -234,12 +300,16 @@
       "indexListed": true,
       "independentSearchQuery": "松前町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "masaki-takihime"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "町公式・四ツ黒大権現",
+      "alternativeObservation": "瀧姫の伝承。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38402",
@@ -248,14 +318,18 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "砥部町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C3820158-000",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "tobe-donko",
         "tobe-omori-oni"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県史 民俗下 愛媛の伝説",
+      "alternativeObservation": "田ノ浦のドンコ",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38422",
@@ -264,16 +338,20 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "内子町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://www.pref.ehime.jp/uploaded/life/138678_270323_misc.pdf#page=31",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "uchiko-onigakudo",
         "uchiko-omonoishi",
         "uchiko-sunamaki",
         "uchiko-tokihime"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県史 民俗上 ２ 妖怪",
+      "alternativeObservation": "旧小田町臼杵の山姥、大瀬成留屋橋の伸上り。先のPDF本文未確認の代替。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38442",
@@ -283,15 +361,19 @@
       "indexListed": true,
       "independentSearchQuery": "伊方町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://www.town.ikata.ehime.jp/map/rekishibunka/3889.html",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "ikata-amidaike",
         "ehime-nureonago",
         "ehime-azukiarai",
         "ehime-akashaguma"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "町公式・阿弥陀池",
+      "alternativeObservation": "龍王伝承。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38484",
@@ -301,13 +383,18 @@
       "indexListed": true,
       "independentSearchQuery": "松野町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://www.town.matsuno.ehime.jp/soshiki/3/1253.html",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "matsuno-enko",
-        "matsuno-tenjin"
+        "matsuno-tenjin",
+        "matsuno-amagataki"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "町公式・天ヶ滝公園",
+      "alternativeObservation": "天ヶ滝の蛇に関する個別節。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38488",
@@ -317,14 +404,18 @@
       "indexListed": true,
       "independentSearchQuery": "鬼北町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
       "alternativeResultUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "kihoku-tanukiiwa",
         "kihoku-tangotajima",
         "kihoku-ryuonosaki"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "日文研・伊予の民俗採録カード",
+      "alternativeObservation": "日吉のたぬき岩。原誌は未読。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
     {
       "code": "38506",
@@ -333,16 +424,21 @@
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
       "independentSearchQuery": "愛南町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://www.pref.ehime.jp/ehimenotakara/367.html",
-      "alternativeResultStatus": "search_hit_not_full_audit",
+      "alternativeResultUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+      "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "ainan-sasayama",
         "ainan-kura-nouyama",
         "ehime-nureonago",
         "ainan-notsugo"
       ],
-      "status": "candidate_discovery",
-      "note": "候補の所在地・相互独立性・権利は未確定。"
+      "status": "two_discovery_paths_recorded",
+      "note": "候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "県史 民俗上 ２ 妖怪",
+      "alternativeObservation": "旧内海村のノツゴ、御荘・城辺の濡れ女子。県文化財情報で久良の能山踊りの指定を確認。",
+      "indexCheckedAt": "2026-12-30",
+      "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     }
-  ]
+  ],
+  "indexSnapshotNote": "2026-12-30 再閲覧の県索引表示612話、先の観察と件数差あり。件数やサイトの説明・画像・データを転用しない。19市町リンクを確認、上島町は独自の代替経路を記録。"
 }
