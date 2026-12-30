@@ -1,0 +1,15 @@
+PASS reject: pending rights
+PASS reject: blocked rights
+PASS reject: facts_only cannot copy image
+PASS reject: discovery not evidence
+PASS reject: unread source
+PASS reject: missing locator
+PASS reject: unknown source
+PASS reject: unapproved candidate
+PASS reject: missing approval
+PASS reject: unreviewed claim
+PASS reject: unregistered rights
+PASS reject: duplicate claim id
+PASS reject: office as site
+PASS reject: location without evidence
+PASS: positive synthetic fixture and 14 rejection tests

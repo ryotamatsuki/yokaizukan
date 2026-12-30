@@ -1,0 +1,9 @@
+# M0.1 — 現行基盤の固定記録（調査中）
+
+- 調査日: 2026-12-30。対象 main: `77e19739f68951e6914e18bc76ac3cf141b2129c`。
+- 作業ブランチ `feature/ehime-expansion-phase0` を同SHAから新設。既存ブランチ18、開いているドラフトPRは #15（愛媛地理精度モデル）と #11（全国文学編集）。どちらも変更・統合しない。
+- [mainのデータ/地理/ブラウザ回帰CI](https://github.com/ryotamatsuki/yokaizukan/actions/runs/52719899638) は成功。実行ジョブの geographic 20/20、catalog data、browser regression ステップ成功を確認。[PR #15のCI](https://github.com/ryotamatsuki/yokaizukan/actions/runs/32988259866) は失敗。当該PRをgreenとみなさず、Phase 2の地理仕様移行を行う前に互換性・統合方針を確認する。
+- mainの同一SHAの他3ワークフロー（Atomic security 52719899607, Shared-origin safety 52719899615, CodeQL 52719899690）も成功と確認。
+- `baseline.json` は既存11・全国50・旧監査46のIDと保護対象のGit blob SHAを保存。現行位置データはPhase A契約であり、Phase Bを統合済みとみなさない。
+- 同SHAローカル clone を取得し `npm run validate:data`、`npm run validate:map`、`npm run validate:research` は合格。警告：既存の雪エフェクト180KB、任意効果音100件のファイル未配置（既存警告）。
+- 現行公開記事11・地理境界20市町・包含20/20。初期表示等の性能ベースラインとローカルブラウザ実測は未計測。既存CIはブラウザテスト合格だが、性能測定の代替ではない。M0.1の完全達成は保留。
