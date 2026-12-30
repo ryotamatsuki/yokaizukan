@@ -182,6 +182,10 @@
   }
 
   function renderMap() {
+    // In geographic calibration mode ehime-map-debug.js owns both map and list.
+    // Do not replace its already rendered SVG during data load, navigation or resize.
+    if (document.documentElement.classList.contains("ehime-map-debug-mode")) return;
+
     const map = $("#ehimeMap");
     const list = $("#mapLegendList");
     if (!map || !list) return;

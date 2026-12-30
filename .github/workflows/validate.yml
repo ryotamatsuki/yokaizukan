@@ -93,9 +93,11 @@ jobs:
           if-no-files-found: ignore
 
       - name: Run expansion ledger rejection tests
+        if: always()
         run: node scripts/validate_ehime_expansion_ledger.mjs --self-test
 
       - name: Measure Ehime expansion performance baseline
+        if: always()
         run: npx playwright test tests/e2e/ehime-expansion-performance.spec.mjs --workers=1 --retries=0
 
       - name: Upload expansion performance evidence

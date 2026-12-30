@@ -154,3 +154,29 @@ test('390px smartphone: 島嶼部を含む20市町がclipping・横overflowな�
   expect(runtime.consoleErrors).toEqual([]);
   await page.screenshot({ path: 'test-results/ehime-geo-smartphone-390.png', fullPage: true });
 });
+
+test('debug map ownership survives delayed catalog initialization, view changes and resize', async ({ page }) => {
+  test.setTimeout(60_000);
+  let release;
+  const waitForRelease = new Promise(resolve => { release = resolve; });
+  await page.route('**/public/data/legends.json', async route => {
+    await waitForRelease;
+    await route.continue();
+  });
+  try {
+    await enterMap(page, '?geoDebug=1');
+    const { debug } = await assertGeographicDebug(page);
+    await debug.evaluate(node => { node.dataset.testIdentity = 'initial'; });
+    release();
+    await expect(page.locator('#legendGrid .legend-card')).toHaveCount(11);
+    await page.getByRole('button', { name: '図鑑', exact: true }).click();
+    await page.getByRole('button', { name: '地図', exact: true }).click();
+    await page.setViewportSize({ width: 390, height: 844 });
+    // Wait across the former 40 ms replacement timer and animation frames.
+    await page.evaluate(() => new Promise(resolve => setTimeout(resolve, 150)));
+    await expect(debug).toHaveAttribute('data-test-identity', 'initial');
+    await assertGeographicDebug(page);
+  } finally {
+    release();
+  }
+});

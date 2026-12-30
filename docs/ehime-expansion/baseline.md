@@ -8,3 +8,8 @@
 - 同SHAローカル clone を取得し `npm run validate:data`、`npm run validate:map`、`npm run validate:research` は合格。警告：既存の雪エフェクト180KB、任意効果音100件のファイル未配置（既存警告）。
 - 現行公開記事11・地理境界20市町・包含20/20。初期表示等の性能ベースラインとローカルブラウザ実測は未計測。既存CIはブラウザテスト合格だが、性能測定の代替ではない。M0.1の完全達成は保留。
 - ローカルE2Eの起動失敗: Chromiumラッパーは存在したが実バイナリ欠落。Playwrightによるブラウザ取得も403。製品機能の失敗と区別し、未実行として記録。CIに固定ビューポート・各5回の冷キャッシュ測定と結果JSONの保存を追加。実測成功を確認するまではK18を未計測とする。
+
+## 追加検証（2026-12-30）
+- 11件版計測: [CI 52754525617](https://github.com/ryotamatsuki/yokaizukan/actions/runs/52754525617)、SHA `84dcfdaab164b673f83ac3a25c1d20bd09d2160e`。CI 4/4成功。artifact `18241304868` のZIP SHA256 `882591dbc65014bec1df6cc5a6263e05f592f70a9c455bca5328cc0b9d71055e` の一致を確認。元JSONを `baseline-performance.json` に保存、全中央値を再計算して一致。Chromium 161.0.8219.4、Linux、Node 22.24.0、ローカルHTTP、各ビューポート5回、キャッシュ分離。
+- 後続SHA `66931c39e39d742a942aa92cc65983fc1fd59c9f` のCIは3/4成功、データ/地理は合格、E2Eは29/30（desktop geoDebugでアンカー数が20から0へ変化）。[CI 52754761266](https://github.com/ryotamatsuki/yokaizukan/actions/runs/52754761266)。地理デバッグSVGを通常のrenderMapがデータ読込・画面遷移・リサイズ時に再置換していた競合を確認。デバッグモードの描画所有権を専用スクリプトに限定する意図的な差分を `js/ehime.js` に追加し、遅延データ読込・画面切替・リサイズ後に同一SVGを保持する回帰試験を追加。通常表示と既存11データは無変更。従来のテストは削除・緩和しない。変更後のCI合格を確認するまでM0.1は未完了。
+- ベースライン保護ハッシュのうち `js/ehime.js` の差分は上記のデバッグ競合修正として独立管理する。元SHA・保護ハッシュは書き換えない。
