@@ -1,0 +1,49 @@
+{
+  "articleCount": 11,
+  "fieldOccurrenceCount": 666,
+  "sentenceOccurrenceCount": 765,
+  "byCategory": {
+    "article": 39,
+    "article_body": 121,
+    "article_heading": 47,
+    "course_review": 33,
+    "course_stop_review": 16,
+    "evidence_note": 34,
+    "legend": 99,
+    "map_location_text": 48,
+    "mission_safety_and_grounding": 22,
+    "quiz": 33,
+    "quiz_choice_check_not_assertion": 33,
+    "research_claim": 29,
+    "research_lead": 17,
+    "research_location": 47,
+    "research_record": 38,
+    "source_display_metadata": 97,
+    "visual_feature_interpretation": 12
+  },
+  "byArticle": {
+    "uwajima_ushioni_cluster": 78,
+    "matsuyama_tanuki_cluster": 66,
+    "iyo_basan_cluster": 57,
+    "ishizuchi_tengu_cluster": 120,
+    "dogo_myth_cluster": 70,
+    "ishiteji_emon_saburo_cluster": 58,
+    "uwakai_sea_mystery_cluster": 70,
+    "kihoku_oni_cluster": 62,
+    "yosuzume": 60,
+    "nobiagari": 67,
+    "kane_no_kami_no_hi": 57
+  },
+  "reviewedClaims": 0,
+  "verifiedClaims": 0,
+  "K05Denominator": null,
+  "sourceBlobSha256": {
+    "legends.json": "eaf160742b1cd7d0cef2e76c3354ce26d86649fdf7b29fdd9e30bdfa5e794766",
+    "articles.json": "ea3da11db420755ba5c65183ef108eec9b35221e223be34d9a5f21db2d507fef",
+    "locations.json": "f20992e94e267392737063b90fd22c42d8b4543105b18e88043d034f5dcf7586",
+    "ehime_research_v2.json": "2e16a0244961358f0db117d6569f3ed183d45c726213a44dbe5b92854fb3951e",
+    "evidence_check_table.json": "cb5ee9a4faec75f4954dbd5b89af7e6cf39db32313de439840e6fae0378c7a9f",
+    "courses.json": "a659e5315080d7a8e469c4677babfd9c225ac923a6dac6cb8290b905721b2069",
+    "sources.json": "53dd59022227a3184cd3a361bb7af508c258851d4a8d7a672b7bf31fb4137e7c"
+  }
+}
