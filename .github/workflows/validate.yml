@@ -102,6 +102,9 @@ jobs:
           python scripts/validate_ehime_expansion_schema.py
           node scripts/validate_ehime_expansion_drafts.mjs
 
+      - name: Validate non-runtime expansion pack prototype
+        run: node scripts/test_ehime_release_pack_prototype.mjs
+
       - name: Measure Ehime expansion performance baseline
         if: always()
         run: npx playwright test tests/e2e/ehime-expansion-performance.spec.mjs --workers=1 --retries=0

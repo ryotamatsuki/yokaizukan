@@ -1,0 +1,45 @@
+PASS synthetic positive in memory: 11 core unchanged + 19 fixture articles = 30; no file output
+PASS reject and retain 11: missing manifest
+PASS reject and retain 11: manifest short
+PASS reject and retain 11: duplicate manifest
+PASS reject and retain 11: legacy audit ID reintroduced
+PASS reject and retain 11: candidate counted twice
+PASS reject and retain 11: candidate draft
+PASS reject and retain 11: unapproved candidate
+PASS reject and retain 11: rights pending
+PASS reject and retain 11: not independently reviewed
+PASS reject and retain 11: approval not matching article
+PASS reject and retain 11: approval not matching manifest
+PASS reject and retain 11: unapproved legend inserted
+PASS reject and retain 11: core overwrite attempted
+PASS reject and retain 11: orphan article
+PASS reject and retain 11: missing research
+PASS reject and retain 11: missing evidence
+PASS reject and retain 11: missing location
+PASS reject and retain 11: orphan location
+PASS reject and retain 11: orphan source
+PASS reject and retain 11: source unapproved
+PASS reject and retain 11: source changed URL
+PASS reject and retain 11: private review metadata leak
+PASS reject and retain 11: hidden legend
+PASS reject and retain 11: child item accidentally published
+PASS reject and retain 11: new unreviewed course
+PASS reject and retain 11: quiz wrong answer
+PASS reject and retain 11: missing mission
+PASS reject and retain 11: image path escape
+PASS reject and retain 11: image missing alt
+PASS reject and retain 11: image missing data
+PASS reject and retain 11: image bytes changed
+PASS reject and retain 11: orphan image
+PASS reject and retain 11: office pin
+PASS reject and retain 11: site coordinate changed
+PASS reject and retain 11: unknown pin
+PASS reject and retain 11: regional legacy fallback
+PASS reject and retain 11: precision change
+PASS reject and retain 11: text after approval changed
+PASS reject and retain 11: review hash missing
+PASS reject and retain 11: user approval hash missing
+PASS reject and retain 11: rights element omitted
+PASS reject corrupt core: no data returned
+PASS real 19 draft records cannot activate release
+PASS synthetic rejection cases 41/41 plus corrupted core and real draft rejection

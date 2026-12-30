@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "checkedAt": "2026-12-30",
   "baselineCommit": "77e19739f68951e6914e18bc76ac3cf141b2129c",
-  "lastVerifiedCICommit": "d20cac358f06391b8511a50842b06922366dd10a",
+  "lastVerifiedCICommit": "60466b2b1ed0fa51fcbdedf7b122df376242d247",
   "milestones": [
     {
       "id": "M0.1",
@@ -93,9 +93,10 @@
       "evidence": [
         "phase1-migration-review.md",
         "priority-research.json",
-        "priority-drafts.md"
+        "priority-drafts.md",
+        "phase1-pack-prototype-test.log"
       ],
-      "next": "優先候補19件原稿案と移行方針をレビュー。M0.4合格後ユーザーへ正式承認依頼。"
+      "next": "非公開結合試作を設計レビューに追加。M0.4の独立審査、ユーザー明示承認後に本番統合を検討。"
     },
     {
       "id": "M1.1",
