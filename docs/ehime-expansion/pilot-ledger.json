@@ -268,7 +268,7 @@
       "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
       "accessedAt": "2026-12-30",
       "verified": true,
-      "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+      "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。 再閲覧で個別URLの本文取得に失敗。検索表示で概要が確認可能。県史の文献一覧に原誌の書誌あり、原誌本文・所蔵未確認。"
     },
     {
       "id": "source-masaki-takihime",
@@ -276,7 +276,7 @@
       "sourceType": "official_local_explanation",
       "title": "四ツ黒大権現",
       "authorOrEditor": "松前町",
-      "year": null,
+      "year": "2018",
       "edition": "オンライン版（原誌・紙版の現物未確認）",
       "locator": "瀧姫伝説・瀧姫からおたたへ",
       "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
@@ -467,6 +467,45 @@
       },
       "verificationStatus": "pending",
       "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-4",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "市文化財解説は高山の人々が石像をエンコ様と呼ぶと説明する。",
+      "sourceIds": [
+        "source-seiyo-enko-komainu"
+      ],
+      "locatorBySource": {
+        "source-seiyo-enko-komainu": "市指定・所在地・石像・指定年月日"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当事前抽出。独立確認待ち。"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-4",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "日文研のカードには父野川の板巻橋付近の岩が記される。",
+      "sourceIds": [
+        "source-kihoku-tanukiiwa"
+      ],
+      "locatorBySource": {
+        "source-kihoku-tanukiiwa": "日文研0200072（原誌p31の要約）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当事前抽出。独立確認待ち。"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-5",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "カードでは夜の道で進む方向を惑わす狸の話が示される。",
+      "sourceIds": [
+        "source-kihoku-tanukiiwa"
+      ],
+      "locatorBySource": {
+        "source-kihoku-tanukiiwa": "日文研0200072（原誌p31の要約）"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当事前抽出。独立確認待ち。"
     }
   ],
   "rights": [
@@ -904,7 +943,8 @@
         "source-seiyo-enko-komainu"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+      "reviewNote": "市文化財・西予市観光物産協会の住所が対応。座標未取得。制作担当による事前確認。独立審査未実施。",
+      "reviewed": false
     },
     {
       "id": "pilot-kumakogen-yamanba-location",
@@ -918,7 +958,8 @@
         "source-kumakogen-yamanba"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+      "reviewNote": "県史・町村合併・農業集落高山の名称を照合。祠の位置未確認。制作担当による事前確認。独立審査未実施。",
+      "reviewed": false
     },
     {
       "id": "pilot-tobe-donko-location",
@@ -932,7 +973,8 @@
         "source-tobe-donko"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+      "reviewNote": "県史の田ノ浦地区は確認、池の現況・地点不明。制作担当による事前確認。独立審査未実施。",
+      "reviewed": false
     },
     {
       "id": "pilot-kihoku-tanukiiwa-location",
@@ -946,7 +988,8 @@
         "source-kihoku-tanukiiwa"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+      "reviewNote": "個別カード再取得失敗（検索表示有）。原誌本文・旧橋・岩の位置未確認。制作担当による事前確認。独立審査未実施。",
+      "reviewed": false
     },
     {
       "id": "pilot-masaki-takihime-location",
@@ -960,7 +1003,8 @@
         "source-masaki-takihime"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "記載地域をもとにした精度案。位置資料と市町域検証・独立審査は未実施。座標なし。"
+      "reviewNote": "町公式の別の地域史で東古泉下組の四ツ黒小字を確認、社座標は未確認。制作担当による事前確認。独立審査未実施。",
+      "reviewed": false
     }
   ],
   "publication": [
@@ -975,7 +1019,8 @@
       "claimIds": [
         "pilot-seiyo-enko-komainu-claim-1",
         "pilot-seiyo-enko-komainu-claim-2",
-        "pilot-seiyo-enko-komainu-claim-3"
+        "pilot-seiyo-enko-komainu-claim-3",
+        "pilot-seiyo-enko-komainu-claim-4"
       ],
       "rightsIds": [
         "pilot-seiyo-enko-komainu-rights-body",
@@ -1073,7 +1118,9 @@
       "claimIds": [
         "pilot-kihoku-tanukiiwa-claim-1",
         "pilot-kihoku-tanukiiwa-claim-2",
-        "pilot-kihoku-tanukiiwa-claim-3"
+        "pilot-kihoku-tanukiiwa-claim-3",
+        "pilot-kihoku-tanukiiwa-claim-4",
+        "pilot-kihoku-tanukiiwa-claim-5"
       ],
       "rightsIds": [
         "pilot-kihoku-tanukiiwa-rights-body",

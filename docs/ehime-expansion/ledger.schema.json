@@ -217,6 +217,14 @@
           "reviewNote": {
             "type": "string",
             "minLength": 1
+          },
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewedAt": {
+            "type": "string",
+            "minLength": 1
           }
         }
       }
@@ -357,6 +365,17 @@
           "reviewNote": {
             "type": "string",
             "minLength": 1
+          },
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewedAt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed": {
+            "type": "boolean"
           }
         }
       }
@@ -431,8 +450,176 @@
               "string",
               "null"
             ]
+          },
+          "approval": {
+            "type": "object",
+            "required": [
+              "ref",
+              "date",
+              "approver",
+              "articleId"
+            ],
+            "properties": {
+              "ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date": {
+                "type": "string",
+                "minLength": 1
+              },
+              "approver": {
+                "type": "string",
+                "minLength": 1
+              },
+              "articleId": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "selectionReview": {
+            "type": "object",
+            "required": [
+              "reviewer",
+              "producer",
+              "date",
+              "recordRef",
+              "decisions",
+              "editorialScores"
+            ],
+            "properties": {
+              "reviewer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "producer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date": {
+                "type": "string",
+                "minLength": 1
+              },
+              "recordRef": {
+                "type": "string",
+                "minLength": 1
+              },
+              "decisions": {
+                "type": "object",
+                "required": [
+                  "independence",
+                  "localSpecificity",
+                  "evidence",
+                  "rights",
+                  "geography",
+                  "editorial"
+                ],
+                "properties": {
+                  "independence": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "localSpecificity": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "evidence": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "rights": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "geography": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "editorial": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  }
+                }
+              },
+              "editorialScores": {
+                "type": "object",
+                "required": [
+                  "localSpecificity",
+                  "evidence",
+                  "originality",
+                  "childReadability",
+                  "structure"
+                ],
+                "properties": {
+                  "localSpecificity": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "evidence": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "originality": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "childReadability": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "structure": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  }
+                }
+              }
+            }
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "enum": [
+                    "approved",
+                    "published"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "approval",
+                "selectionReview"
+              ]
+            }
+          }
+        ]
       }
     }
   }

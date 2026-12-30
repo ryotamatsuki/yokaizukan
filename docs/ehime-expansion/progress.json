@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "checkedAt": "2026-12-30",
   "baselineCommit": "77e19739f68951e6914e18bc76ac3cf141b2129c",
-  "lastVerifiedCICommit": "b3e7501ec425d0708e5364a9619e568b180791a9",
+  "lastVerifiedCICommit": "d20cac358f06391b8511a50842b06922366dd10a",
   "milestones": [
     {
       "id": "M0.1",

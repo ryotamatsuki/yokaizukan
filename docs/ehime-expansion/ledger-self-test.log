@@ -16,4 +16,15 @@ PASS reject: location without evidence
 PASS reject: unrecognized publication status
 PASS reject: duplicate manifest claim
 PASS reject: unlisted rights record
-PASS: positive synthetic fixture and 17 rejection tests
+PASS reject: missing selection review
+PASS reject: self selection review
+PASS reject: failed candidate decision
+PASS reject: editorial score under 8
+PASS reject: zero editorial rubric
+PASS reject: mismatched approval article
+PASS reject: self claim review
+PASS reject: self rights review
+PASS reject: unreviewed location
+PASS reject: unknown location pin
+PASS reject: draft dangling source
+PASS: positive synthetic fixture and 28 rejection tests
