@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "checkedAt": "2026-12-30",
   "baselineCommit": "77e19739f68951e6914e18bc76ac3cf141b2129c",
-  "lastVerifiedCICommit": "398110f84f4a6da6b2eb12a12834e5f711b2fefb",
+  "lastVerifiedCICommit": "b3e7501ec425d0708e5364a9619e568b180791a9",
   "milestones": [
     {
       "id": "M0.1",
@@ -25,14 +25,14 @@
     {
       "id": "M0.2",
       "stage": 0,
-      "status": "incomplete",
+      "status": "complete",
       "owner": "implementation",
       "dependsOn": [
         "M0.1"
       ],
       "startedAt": "2026-12-30",
       "checkedAt": "2026-12-30",
-      "decisionAt": null,
+      "decisionAt": "2026-12-30",
       "evidence": [
         "ledger-contract.md",
         "ledger.schema.json",
@@ -40,7 +40,7 @@
         "pilot-ledger.json",
         "pilot-ledger-check.log"
       ],
-      "next": "追加CIで構造・草案実データ拒否確認"
+      "next": "設計完了。実物の権利審査はM0.4・M1で継続。CI 4/4（b3e7501）。"
     },
     {
       "id": "M0.3",
@@ -74,9 +74,10 @@
       "evidence": [
         "pilot-drafts.md",
         "pilot-ledger.json",
-        "pilot-ledger-check.log"
+        "pilot-ledger-check.log",
+        "pilot-image-manifest.json"
       ],
-      "next": "原資料・画像・地理・権利・全主張独立確認、独立編集採点"
+      "next": "画像5件制作・デコード済み。原資料・画像・地理・権利・全主張独立確認、独立編集採点"
     },
     {
       "id": "M0.5",
