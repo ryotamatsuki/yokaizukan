@@ -47,9 +47,11 @@
         "pilot-ledger.json",
         "pilot-ledger-check.log",
         "acceptance-verification-rc2.md",
-        "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md"
+        "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md",
+        "rc2-critical-gates.md",
+        "rc2-critical-gates.log"
       ],
-      "next": "C1/C2: 利用要素・権利用途及び承認対象版の抜け穴。独立反例をCIに追加・拒否確認。",
+      "next": "C1/C2の反例4/4を制作担当ローカルで拒否。独立再査読、実運用の承認真正性・画像実質審査、CI確認が必要。",
       "previousDecision": {
         "status": "complete",
         "decisionAt": "2026-12-30",
@@ -517,5 +519,21 @@
       }
     ],
     "rule": "acceptance-verification-rc2.md"
+  },
+  "rc2CriticalGates": {
+    "status": "implementation_tested_pending_independent_review",
+    "evidence": [
+      "rc2-critical-gates.md",
+      "rc2-critical-gates.log"
+    ],
+    "reviewerProbeRejections": 4,
+    "reviewerProbeTotal": 4,
+    "rightsStateUseCases": 54,
+    "rightsElementUseCases": 66,
+    "packNegativeCases": 55,
+    "trustedRegistryAbsenceCases": 2,
+    "realDraftRejections": 19,
+    "actualApprovals": 0,
+    "combinedRightsCases": 594
   }
 }

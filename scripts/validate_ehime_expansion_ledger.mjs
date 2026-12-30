@@ -24,6 +24,16 @@ const allowed = {
   quotation_reviewed: ['quotation'],
 };
 
+// Rights state, material element, and actual use must all agree.
+// Location text is not a map asset. Map/quotation are separate elements only.
+const elementUses = {
+  body:['original_text'], lead:['original_text'], quiz:['original_text'],
+  mission:['original_text'], location:['original_text'], image:['image','original_image'],
+  'image-caption':['original_text'], map:['map'], quotation:['quotation'], 'source-fact':['facts'],
+};
+const allowedStateUse = (state,useKind) => allowed[state]?.includes(useKind) === true;
+const allowedElementUse = (elementId,useKind) => Object.hasOwn(elementUses,elementId) && elementUses[elementId].includes(useKind);
+
 export function validateLedger(data) {
   const candidates = unique(data.candidates, 'candidates');
   const sources = unique(data.sources, 'sources');
@@ -73,7 +83,9 @@ export function validateLedger(data) {
       assert(r.articleId === p.id && text(r.basis) && text(r.checkedAt) && text(r.reviewer), 'rights metadata missing');
       if (releasing) {
         assert(r.reviewed===true && r.reviewer!==p.selectionReview.producer,'independent rights review missing');
-        assert(allowed[r.state]?.includes(r.useKind), 'rights use prohibited: ' + rid);
+        assert(allowedStateUse(r.state,r.useKind), 'rights use prohibited: ' + rid);
+        assert(allowedElementUse(r.elementId,r.useKind), 'rights element/use mismatch: ' + rid);
+        if(r.elementId==='image') assert(text(r.assetPath) && /^[a-f0-9]{64}$/.test(r.assetSha256??''),'reviewed image rights missing asset identity: '+rid);
       }
       assert(p.elementIds.includes(r.elementId), 'rights element missing from manifest');
       assert(!elements.has(r.elementId), 'duplicate rights element');
@@ -108,12 +120,39 @@ if (process.argv.includes('--self-test')) {
   let matrixCases = 0;
   for (const [state, valid] of Object.entries(matrix)) {
     for (const useKind of kinds) {
-      const x = fixture(); Object.assign(x.rights[0], {state,useKind});
-      if (valid.includes(useKind)) validateLedger(x); else assert.throws(()=>validateLedger(x),state + '/' + useKind);
+      assert.equal(allowedStateUse(state,useKind),valid.includes(useKind),state + '/' + useKind);
       matrixCases++;
     }
   }
   console.log('PASS: rights state/use matrix ' + matrixCases + ' cases');
+  // Independent expectations, not generated from elementUses.
+  const expectedElementKinds = {body:['original_text'],lead:['original_text'],quiz:['original_text'],mission:['original_text'],location:['original_text'],image:['image','original_image'],'image-caption':['original_text'],map:['map'],quotation:['quotation'],'source-fact':['facts'],unknown:[]};
+  let elementCases=0;
+  const validStateForKind={facts:'facts_only',quotation:'quotation_reviewed',image:'licensed_verified',map:'licensed_verified',original_text:'facts_only',original_image:'original_verified'};
+  for (const [elementId,valid] of Object.entries(expectedElementKinds)) {
+    for (const useKind of kinds) {
+      const x=fixture();
+      x.publication[0].elementIds=[elementId];
+      Object.assign(x.rights[0],{elementId,useKind,state:validStateForKind[useKind],assetPath:'fixture.webp',assetSha256:'a'.repeat(64)});
+      if (valid.includes(useKind)) validateLedger(x);
+      else assert.throws(()=>validateLedger(x),/rights element\/use mismatch/);
+      elementCases++;
+    }
+  }
+  console.log('PASS: rights element/use matrix '+elementCases+' cases');
+  let combinedCases=0;
+  for(const [state,stateKinds] of Object.entries(matrix)) {
+    for(const [elementId,elementKinds] of Object.entries(expectedElementKinds)) {
+      for(const useKind of kinds) {
+        const x=fixture();x.publication[0].elementIds=[elementId];
+        Object.assign(x.rights[0],{elementId,useKind,state,assetPath:'fixture.webp',assetSha256:'a'.repeat(64)});
+        if(stateKinds.includes(useKind)&&elementKinds.includes(useKind)) validateLedger(x);
+        else assert.throws(()=>validateLedger(x),state+'/'+elementId+'/'+useKind);
+        combinedCases++;
+      }
+    }
+  }
+  console.log('PASS: combined rights state/element/use matrix '+combinedCases+' cases');
   const rejectionTests = [
     ['pending rights',x=>x.rights[0].state='pending'],
     ['blocked rights',x=>x.rights[0].state='blocked'],

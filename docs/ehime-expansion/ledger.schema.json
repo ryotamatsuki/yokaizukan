@@ -300,8 +300,40 @@
           },
           "reviewed": {
             "type": "boolean"
+          },
+          "assetPath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assetSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
           }
-        }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "elementId": {
+                  "const": "image"
+                },
+                "reviewed": {
+                  "const": true
+                }
+              },
+              "required": [
+                "elementId",
+                "reviewed"
+              ]
+            },
+            "then": {
+              "required": [
+                "assetPath",
+                "assetSha256"
+              ]
+            }
+          }
+        ]
       }
     },
     "locations": {

@@ -68,8 +68,39 @@ const itemSnapshot = (extra,p,asset) => ({
   asset
 });
 export const articlePayloadHash = (extra,p,asset) => payloadHash(itemSnapshot(extra,p,asset));
+// Hash every reviewed record, not only the renderable article. Exclude just the
+// self-referential hashes. Unexpected record fields are included, fail closed.
+const withoutContentHash = x => Object.fromEntries(Object.entries(x??{}).filter(([key])=>key!=='contentHash'));
+const byId = (rows,ids) => rows.filter(row=>ids.includes(row.id)).sort((a,b)=>a.id.localeCompare(b.id));
+export function reviewBundleHash(extra,ledger,p,asset) {
+  return payloadHash({
+    version:2, item:itemSnapshot(extra,p,asset),
+    publication:{...p,approval:withoutContentHash(p.approval),selectionReview:withoutContentHash(p.selectionReview)},
+    candidate:ledger.candidates.find(x=>x.id===p.candidateId),
+    sources:byId(ledger.sources,p.evidenceSourceIds),
+    claims:byId(ledger.claims,p.claimIds),
+    rights:byId(ledger.rights,p.rightsIds),
+    location:ledger.locations.find(x=>x.id===p.locationId)
+  });
+}
 
-function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyIds, extra, ledger, manifest, assetBytes}) {
+// trust is a separate argument controlled by a trusted caller, NOT part of a
+// submitted candidate/manifest/ledger. This prototype deliberately has no real
+// trust loader or release integration. Only synthetic fixture records exist.
+// A production loader must verify real reviewer and user's approval evidence
+// independently, authenticate the records and pin the trusted registry.
+function verifyTrustedRecord(trust, entry, p, hash) {
+  assert(trust instanceof Map,'independent trusted approval registry required');
+  const trusted=trust.get(p.approvalRef);
+  assert(trusted && trusted.articleId===p.articleId,'trusted approval not found or mismatched article');
+  assert.equal(trusted.bundleHash,hash,'trusted reviewed bundle mismatch');
+  assert.deepEqual(trusted.approval,p.approval,'trusted user approval record mismatch');
+  assert.deepEqual(trusted.selectionReview,p.selectionReview,'trusted independent review record mismatch');
+  assert.equal(entry.bundleHash,hash,'manifest reviewed bundle mismatch');
+}
+
+
+function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyIds, extra, ledger, manifest, assetBytes}, trust) {
   assert.equal(payloadHash(core),expectedCoreHash,'protected core changed');
   const coreMaps={}, extMaps={};
   for(const [k,id] of Object.entries(keys)) {
@@ -79,7 +110,7 @@ function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyId
   }
   exact(coreMaps.legends.keys(),expectedCoreIds,'core legend IDs mismatch');
   for(const k of ['articles','research','evidence']) exact(coreMaps[k].keys(),expectedCoreIds,'core '+k+' mismatch');
-  assert(manifest.schemaVersion===1 && manifest.coreCount===11 && manifest.targetTotal===30,'unexpected release contract');
+  assert(manifest.schemaVersion===2 && manifest.coreCount===11 && manifest.targetTotal===30,'unexpected release contract');
   const records=index(manifest.entries,'articleId','manifest');
   assert.equal(records.size,19,'phase1 requires exactly 19 additional entries');
   const releaseIds=new Set(records.keys());
@@ -91,11 +122,12 @@ function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyId
   validateLedger(ledger);
   const pubs=index(ledger.publication,'articleId','ledger publications');
   exact(ledger.publication.filter(p=>p.status!=='draft').map(p=>p.articleId),releaseIds,'approved ledger set differs from manifest');
-  const usedLocations=new Set(),usedSources=new Set(),usedAssets=new Set(),usedCandidates=new Set();
+  const usedLocations=new Set(),usedSources=new Set(),usedAssets=new Set(),usedCandidates=new Set(),usedApprovals=new Set();
   for (const id of releaseIds) {
     const p=pubs.get(id),entry=records.get(id);
     assert(p && p.status!=='draft' && entry.approvalRef===p.approvalRef,'missing matching approval');
     assert(!usedCandidates.has(p.candidateId),'candidate counted twice');usedCandidates.add(p.candidateId);
+    assert(!usedApprovals.has(p.approvalRef),'approval reused');usedApprovals.add(p.approvalRef);
     assert(owned.every(k=>p.elementIds.includes(k)),'mandatory rights coverage omitted');
     const l=extMaps.legends.get(id),a=extMaps.articles.get(id),r=extMaps.research.get(id),ev=extMaps.evidence.get(id);
     assert(l.displayInList===true && l.articleId===id && nonempty(l.name)&&nonempty(l.kana)&&nonempty(l.shortDescription)&&nonempty(l.childDescription),'legend content incomplete');
@@ -132,6 +164,9 @@ function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyId
     assert(approvedPath(l.imagePath)&&nonempty(l.imageAlt)&&nonempty(l.imageCaption),'missing image provenance display');
     const asset=entry.asset;
     assert(asset && asset.path===l.imagePath && /^[a-f0-9]{64}$/.test(asset.sha256) && asset.bytes>0 && asset.bytes<=300000,'image manifest invalid');
+    const imageRight=ledger.rights.find(x=>p.rightsIds.includes(x.id)&&x.elementId==='image');
+    assert(imageRight && imageRight.assetPath===asset.path && imageRight.assetSha256===asset.sha256,'image rights not tied to exact asset');
+
     const bytes=assetBytes.get(asset.path);
     assert(Buffer.isBuffer(bytes)&&bytes.length===asset.bytes&&sha256(bytes)===asset.sha256,'image bytes mismatch');
     assert(bytes.subarray(0,4).toString()==='RIFF'&&bytes.subarray(8,12).toString()==='WEBP','not WebP header');
@@ -139,6 +174,7 @@ function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyId
     noPrivate(itemSnapshot(extra,p,asset));
     const hash=articlePayloadHash(extra,p,asset);
     assert(entry.contentHash===hash && p.approval.contentHash===hash && p.selectionReview.contentHash===hash,'reviewed content hash mismatch');
+    verifyTrustedRecord(trust,entry,p,reviewBundleHash(extra,ledger,p,asset));
   }
   exact(extMaps.locations.keys(),usedLocations,'extra orphan location');
   exact(extMaps.sources.keys(),usedSources,'extra orphan source');
@@ -149,8 +185,8 @@ function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyId
 }
 
 // Catch every gate failure; on failure no additional row is returned.
-export function previewMerge(input) {
-  try { return {ok:true,data:checkedMerge(input),error:null}; }
+export function previewMerge(input, trust) {
+  try { return {ok:true,data:checkedMerge(input,trust),error:null}; }
   catch (err) {
     // A damaged core is not trustworthy. Return no data rather than leaking it.
     let fallback=null;

@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
-import { previewMerge, payloadHash, articlePayloadHash } from './prototype_ehime_release_pack.mjs';
+import { previewMerge, payloadHash, articlePayloadHash, reviewBundleHash } from './prototype_ehime_release_pack.mjs';
 
 const read = path=>JSON.parse(fs.readFileSync(path,'utf8'));
 const expected=read('docs/ehime-expansion/baseline.json');
@@ -19,8 +19,8 @@ const required=['body','lead','quiz','mission','location','image','image-caption
 const synthetic = () => {
   const core=loadCore(), extra=Object.fromEntries(Object.keys(paths).map(k=>[k,[]]));
   const ledger={candidates:[],sources:[],claims:[],rights:[],locations:[],publication:[]};
-  const manifest={schemaVersion:1,coreCount:11,targetTotal:30,entries:[]};
-  const assetBytes=new Map();
+  const manifest={schemaVersion:2,coreCount:11,targetTotal:30,entries:[]};
+  const assetBytes=new Map(), trusted=new Map();
   const precisions=['exact','site','locality','municipality','regional','broad_historical_area','marine','multiple_locations','unknown'];
   for(let n=1;n<=19;n++) {
     const id='synthetic-pack-test-'+n, sid=id+'-source',lid=id+'-location',cid=id+'-claim',approvalRef='SYNTHETIC-TEST-ONLY-'+n;
@@ -35,7 +35,7 @@ const synthetic = () => {
     ledger.candidates.push({id,disposition:'accepted'});
     ledger.sources.push({id:sid,role:'evidence',verified:true,locator:'synthetic p1',verifiedScope:'fixture only',url:'https://example.invalid/'+id});
     ledger.claims.push({id:cid,articleId:id,statement:'TEST ONLY',sourceIds:[sid],locatorBySource:{[sid]:'synthetic p1'},verificationStatus:'verified',reviewNote:'fixture only',reviewer:'fixture-reviewer',reviewedAt:'fixture-date'});
-    for(const k of required) ledger.rights.push({id:id+'-right-'+k,articleId:id,elementId:k,state:k==='image'?'original_verified':'facts_only',useKind:k==='image'?'original_image':'original_text',basis:'fixture only',checkedAt:'fixture-date',reviewer:'fixture-reviewer',reviewed:true});
+    for(const k of required) ledger.rights.push({id:id+'-right-'+k,articleId:id,elementId:k,state:k==='image'?'original_verified':'facts_only',useKind:k==='image'?'original_image':'original_text',...(k==='image'?{assetPath:asset.path,assetSha256:asset.sha256}:{}),basis:'fixture only',checkedAt:'fixture-date',reviewer:'fixture-reviewer',reviewed:true});
     ledger.locations.push({id:lid,articleId:id,precision,sourceIds:[sid],reviewNote:'fixture only',checkedAt:'fixture-date',reviewed:true,reviewer:'fixture-reviewer',reviewedAt:'fixture-date',...coord});
     const p={articleId:id,candidateId:id,status:'approved',approvalRef,approval:{ref:approvalRef,date:'fixture-date',approver:'fixture-user-NOT-REAL',articleId:id},selectionReview:{reviewer:'fixture-reviewer',producer:'fixture-writer',date:'fixture-date',recordRef:'SYNTHETIC-REVIEW',decisions:{independence:'pass',localSpecificity:'pass',evidence:'pass',rights:'pass',geography:'pass',editorial:'pass'},editorialScores:{localSpecificity:2,evidence:2,originality:2,childReadability:1,structure:1}},evidenceSourceIds:[sid],claimIds:[cid],elementIds:required,rightsIds:required.map(k=>id+'-right-'+k),locationId:lid};
     ledger.publication.push(p);
@@ -47,12 +47,15 @@ const synthetic = () => {
     extra.sources.push({id:sid,title:'SYNTHETIC TEST ONLY',organization:'NOT REAL',url:'https://example.invalid/'+id});
     const hash=articlePayloadHash(extra,p,asset);
     p.approval.contentHash=hash;p.selectionReview.contentHash=hash;
-    manifest.entries.push({articleId:id,approvalRef,asset,contentHash:hash});
+    const bundleHash=reviewBundleHash(extra,ledger,p,asset);
+    manifest.entries.push({articleId:id,approvalRef,asset,contentHash:hash,bundleHash});
+    // Capture the original fixture review, separately from mutable input.
+    trusted.set(approvalRef,structuredClone({articleId:id,bundleHash,approval:p.approval,selectionReview:p.selectionReview}));
   }
-  return {core,expectedCoreHash:payloadHash(core),expectedCoreIds:expected.coreIds,expectedLegacyIds:[...expected.oldAuditIds],extra,ledger,manifest,assetBytes};
+  return {input:{core,expectedCoreHash:payloadHash(core),expectedCoreIds:expected.coreIds,expectedLegacyIds:[...expected.oldAuditIds],extra,ledger,manifest,assetBytes},trusted};
 };
 
-const valid=synthetic(), result=previewMerge(valid);
+const {input:valid,trusted:validTrust}=synthetic(), result=previewMerge(valid,validTrust);
 assert(result.ok,result.error);
 assert.equal(result.data.legends.length,30);
 for(const k of Object.keys(paths)) assert.deepEqual(result.data[k].slice(0,valid.core[k].length),valid.core[k],'core mutated '+k);
@@ -102,27 +105,59 @@ const rejects=[
  ['text after approval changed',x=>x.extra.articles[0].lead='modified after review'],
  ['review hash missing',x=>delete x.ledger.publication[0].selectionReview.contentHash],
  ['user approval hash missing',x=>delete x.ledger.publication[0].approval.contentHash],
- ['rights element omitted',x=>{const p=x.ledger.publication[0];const id=p.rightsIds.pop();p.elementIds=p.elementIds.slice(0,-1);x.ledger.rights=x.ledger.rights.filter(y=>y.id!==id)}]
+ ['rights element omitted',x=>{const p=x.ledger.publication[0];const id=p.rightsIds.pop();p.elementIds=p.elementIds.slice(0,-1);x.ledger.rights=x.ledger.rights.filter(y=>y.id!==id)}],
+ ['C1 reviewer image labeled as text',x=>Object.assign(x.ledger.rights.find(r=>r.elementId==='image'),{state:'facts_only',useKind:'original_text'})],
+ ['C1 image rights path mismatch',x=>x.ledger.rights.find(r=>r.elementId==='image').assetPath='public/assets/ehime/expansion/other.webp'],
+ ['C1 image rights hash mismatch',x=>x.ledger.rights.find(r=>r.elementId==='image').assetSha256='0'.repeat(64)],
+ ['C1 image rights asset missing',x=>delete x.ledger.rights.find(r=>r.elementId==='image').assetSha256],
+ ['C2 reviewer claim statement changed',x=>x.ledger.claims[0].statement='unreviewed statement'],
+ ['C2 reviewer municipality code changed',x=>x.ledger.locations[0].municipalityCodes=['38442']],
+ ['C2 reviewer approver changed',x=>x.ledger.publication[0].approval.approver=x.ledger.publication[0].selectionReview.producer],
+ ['C2 source evidence locator changed',x=>x.ledger.sources[0].locator='unreviewed page'],
+ ['C2 rights basis changed',x=>x.ledger.rights[0].basis='unreviewed basis'],
+ ['C2 candidate municipality changed',x=>x.ledger.candidates[0].municipalityCodes=['38442']],
+ ['C2 review score changed',x=>x.ledger.publication[0].selectionReview.editorialScores.childReadability=2],
+ ['C2 manifest bundle hash altered',x=>x.manifest.entries[0].bundleHash='0'.repeat(64)],
+ ['C2 caller rehashes changed claim',x=>{
+   const p=x.ledger.publication[0],e=x.manifest.entries[0];
+   x.ledger.claims[0].statement='unreviewed statement with rehash';
+   e.bundleHash=reviewBundleHash(x.extra,x.ledger,p,e.asset);
+ }],
+ ['C2 caller rehashes both payload and approval',x=>{
+   const p=x.ledger.publication[0],e=x.manifest.entries[0];
+   x.extra.articles[0].lead='changed';p.approval.approver='fake approver';
+   e.contentHash=p.approval.contentHash=p.selectionReview.contentHash=articlePayloadHash(x.extra,p,e.asset);
+   e.bundleHash=reviewBundleHash(x.extra,x.ledger,p,e.asset);
+ }]
 ];
 for(const [label,mutate] of rejects) {
-  const x=synthetic();mutate(x);const res=previewMerge(x);
+  const {input:x,trusted}=synthetic();mutate(x);const res=previewMerge(x,trusted);
   assert(!res.ok,'incorrect pass: '+label);
   if(label==='private review metadata leak') assert.match(res.error,/private review metadata/);
   if(['text after approval changed','review hash missing','user approval hash missing'].includes(label)) assert.match(res.error,/reviewed content hash mismatch/);
   if(label==='candidate counted twice') assert.match(res.error,/candidate counted twice/);
+  if(label.startsWith('C1 reviewer')) assert.match(res.error,/rights element\/use mismatch/);
+  if(label.startsWith('C1 image rights')) assert.match(res.error,/image rights not tied to exact asset|reviewed image rights missing asset identity/);
+  if(label.startsWith('C2 ') && !label.includes('manifest bundle')) assert.match(res.error,/trusted reviewed bundle mismatch/);
+  if(label.includes('manifest bundle')) assert.match(res.error,/manifest reviewed bundle mismatch/);
   assert.deepEqual(res.data,x.core,'partial leaked: '+label);
   assert.equal(res.data.legends.length,11);
   console.log('PASS reject and retain 11: '+label);
 }
-const damaged=synthetic();damaged.core.articles[0].lead='tampered';
-assert.deepEqual(previewMerge(damaged).data,null,'tampered core must not be a fallback');
+for(const [label,trust] of [['no trusted registry',undefined],['empty registry',new Map()]]) {
+  const {input}=synthetic();const res=previewMerge(input,trust);
+  assert(!res.ok && res.data.legends.length===11,label);
+  assert.match(res.error,/trusted approval/);console.log('PASS reject and retain 11: '+label);
+}
+const {input:damaged,trusted:damagedTrust}=synthetic();damaged.core.articles[0].lead='tampered';
+assert.deepEqual(previewMerge(damaged,damagedTrust).data,null,'tampered core must not be a fallback');
 console.log('PASS reject corrupt core: no data returned');
 
 // Crucial real-data case: there is currently no approved new article.
-const real=synthetic();
+const {input:real,trusted:realTrust}=synthetic();
 const ledgers=['pilot-ledger.json','priority-draft-ledger.json'].map(f=>read('docs/ehime-expansion/'+f));
 real.ledger=Object.fromEntries(Object.keys(ledgers[0]).map(k=>[k,ledgers.flatMap(d=>d[k])]));
-const actual=previewMerge(real);assert(!actual.ok && actual.data.legends.length===11);assert.match(actual.error,/approved ledger set differs from manifest/);
+const actual=previewMerge(real,realTrust);assert(!actual.ok && actual.data.legends.length===11);assert.match(actual.error,/approved ledger set differs from manifest/);
 assert(ledgers.flatMap(d=>d.publication).every(x=>x.status==='draft'&&!x.approvalRef));
 console.log('PASS real 19 draft records cannot activate release');
-console.log('PASS synthetic rejection cases '+rejects.length+'/'+rejects.length+' plus corrupted core and real draft rejection');
+console.log('PASS synthetic rejection cases '+rejects.length+'/'+rejects.length+' plus missing/empty trusted registry 2/2, corrupted core and real draft rejection');
