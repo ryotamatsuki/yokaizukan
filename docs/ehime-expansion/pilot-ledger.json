@@ -307,6 +307,20 @@
       "accessedAt": "2026-12-30",
       "verified": true,
       "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。所蔵館の複製と原資料を区別。原資料の製作・寄進年を1881年と記載、鯛を持つ造形と恩返しの伝承。市解説の全国唯一という説明とは事例数が異なる。どちらの全国件数も断定しない。"
+    },
+    {
+      "id": "source-masaki-takihime-town-variant",
+      "role": "evidence",
+      "sourceType": "official_local_explanation",
+      "title": "瀧姫伝説",
+      "authorOrEditor": "松前町",
+      "year": "不明",
+      "edition": "オンライン版（原誌・紙版の現物未確認）",
+      "locator": "本文・流刑の記述",
+      "url": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+      "accessedAt": "2026-12-31",
+      "verified": true,
+      "verifiedScope": "町公式の個別本文に流刑の説明があることを確認。歴史的事実・異伝の成立順は未確認。"
     }
   ],
   "claims": [
@@ -326,7 +340,7 @@
     {
       "id": "pilot-seiyo-enko-komainu-claim-2",
       "articleId": "pilot-seiyo-enko-komainu",
-      "statement": "市指定日は1974年10月1日。",
+      "statement": "市文化財解説の指定年月日は1974年10月1日。指定当時の主体は未確認。",
       "sourceIds": [
         "source-seiyo-enko-komainu"
       ],
@@ -334,12 +348,12 @@
         "source-seiyo-enko-komainu": "市指定・所在地・石像・指定年月日"
       },
       "verificationStatus": "pending",
-      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+      "reviewNote": "独立査読の指摘を受けた制作側改稿。再審査未実施。"
     },
     {
       "id": "pilot-seiyo-enko-komainu-claim-3",
       "articleId": "pilot-seiyo-enko-komainu",
-      "statement": "河童と祭神の恩返しに結びつけて市文化財解説は紹介する。",
+      "statement": "市文化財解説は河童が祭神に恩を返す伝承と石像を結びつけて紹介する。",
       "sourceIds": [
         "source-seiyo-enko-komainu"
       ],
@@ -347,7 +361,7 @@
         "source-seiyo-enko-komainu": "市指定・所在地・石像・指定年月日"
       },
       "verificationStatus": "pending",
-      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+      "reviewNote": "独立査読の指摘を受けた制作側改稿。再審査未実施。"
     },
     {
       "id": "pilot-kumakogen-yamanba-claim-1",
@@ -430,7 +444,7 @@
     {
       "id": "pilot-kihoku-tanukiiwa-claim-2",
       "articleId": "pilot-kihoku-tanukiiwa",
-      "statement": "日文研カードは地元の小学生からの聞き取りを記す。",
+      "statement": "日文研カードの検索表示に日吉小学校6年生の話者情報が示される。採集方法と実体験かどうかは未確認。",
       "sourceIds": [
         "source-kihoku-tanukiiwa"
       ],
@@ -438,7 +452,7 @@
         "source-kihoku-tanukiiwa": "日文研0200072（原誌p31の要約）"
       },
       "verificationStatus": "pending",
-      "reviewNote": "制作時の一次チェックのみ。独立した意味的照合未実施。未確認事項の記載を含む。"
+      "reviewNote": "独立査読の指摘を受けた制作側改稿。再審査未実施。"
     },
     {
       "id": "pilot-kihoku-tanukiiwa-claim-3",
@@ -569,6 +583,34 @@
       },
       "verificationStatus": "pending",
       "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-4",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "松前町の瀧姫伝説の個別頁には流刑の説明がある。",
+      "sourceIds": [
+        "source-masaki-takihime-town-variant"
+      ],
+      "locatorBySource": {
+        "source-masaki-takihime-town-variant": "本文・流刑の記述"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "独立査読F1の異伝分離指摘に対応する制作側抽出。別版の再審査を要する。"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-5",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "町の四ツ黒大権現の解説に阿波への渡航の説明がある。流刑と同じ経緯を指すかは未確定。",
+      "sourceIds": [
+        "source-masaki-takihime",
+        "source-masaki-takihime-town-variant"
+      ],
+      "locatorBySource": {
+        "source-masaki-takihime": "瀧姫伝説・瀧姫からおたたへ",
+        "source-masaki-takihime-town-variant": "本文・流刑の記述"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "独立査読F1の異伝分離指摘に対応する制作側抽出。別版の再審査を要する。"
     }
   ],
   "rights": [
@@ -624,11 +666,11 @@
       "id": "pilot-seiyo-enko-komainu-rights-location",
       "articleId": "pilot-seiyo-enko-komainu",
       "elementId": "location",
-      "useKind": "map",
+      "useKind": "original_text",
       "state": "pending",
-      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
       "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -638,9 +680,9 @@
       "elementId": "image",
       "useKind": "original_image",
       "state": "pending",
-      "basis": "参照画像なし、独自の文章指示でImageGen生成。pilot-image-manifest.jsonに指示、ハッシュ、創作表示記録。第三者資料から画像取得なし。独立審査は未実施。",
-      "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
-      "checkedAt": "2026-12-30",
+      "basis": "図版現物とpilot-image-manifest.jsonの生成指示・原版ハッシュ・配信版ハッシュが対象。本文の出典・規約は図版利用根拠ではない。原版の実照合、無参照・利用条件・類似性の独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -650,9 +692,9 @@
       "elementId": "image-caption",
       "useKind": "original_text",
       "state": "pending",
-      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
-      "basisUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
-      "checkedAt": "2026-12-30",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -708,11 +750,11 @@
       "id": "pilot-kumakogen-yamanba-rights-location",
       "articleId": "pilot-kumakogen-yamanba",
       "elementId": "location",
-      "useKind": "map",
+      "useKind": "original_text",
       "state": "pending",
-      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
       "basisUrl": "https://www.i-manabi.jp/system/regionals/",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -722,9 +764,9 @@
       "elementId": "image",
       "useKind": "original_image",
       "state": "pending",
-      "basis": "参照画像なし、独自の文章指示でImageGen生成。pilot-image-manifest.jsonに指示、ハッシュ、創作表示記録。第三者資料から画像取得なし。独立審査は未実施。",
-      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
-      "checkedAt": "2026-12-30",
+      "basis": "図版現物とpilot-image-manifest.jsonの生成指示・原版ハッシュ・配信版ハッシュが対象。本文の出典・規約は図版利用根拠ではない。原版の実照合、無参照・利用条件・類似性の独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -734,9 +776,9 @@
       "elementId": "image-caption",
       "useKind": "original_text",
       "state": "pending",
-      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
-      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
-      "checkedAt": "2026-12-30",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -792,11 +834,11 @@
       "id": "pilot-tobe-donko-rights-location",
       "articleId": "pilot-tobe-donko",
       "elementId": "location",
-      "useKind": "map",
+      "useKind": "original_text",
       "state": "pending",
-      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
       "basisUrl": "https://www.i-manabi.jp/system/regionals/",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -806,9 +848,9 @@
       "elementId": "image",
       "useKind": "original_image",
       "state": "pending",
-      "basis": "参照画像なし、独自の文章指示でImageGen生成。pilot-image-manifest.jsonに指示、ハッシュ、創作表示記録。第三者資料から画像取得なし。独立審査は未実施。",
-      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
-      "checkedAt": "2026-12-30",
+      "basis": "図版現物とpilot-image-manifest.jsonの生成指示・原版ハッシュ・配信版ハッシュが対象。本文の出典・規約は図版利用根拠ではない。原版の実照合、無参照・利用条件・類似性の独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -818,9 +860,9 @@
       "elementId": "image-caption",
       "useKind": "original_text",
       "state": "pending",
-      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
-      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
-      "checkedAt": "2026-12-30",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -876,11 +918,11 @@
       "id": "pilot-kihoku-tanukiiwa-rights-location",
       "articleId": "pilot-kihoku-tanukiiwa",
       "elementId": "location",
-      "useKind": "map",
+      "useKind": "original_text",
       "state": "pending",
-      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
       "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -890,9 +932,9 @@
       "elementId": "image",
       "useKind": "original_image",
       "state": "pending",
-      "basis": "参照画像なし、独自の文章指示でImageGen生成。pilot-image-manifest.jsonに指示、ハッシュ、創作表示記録。第三者資料から画像取得なし。独立審査は未実施。",
-      "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
-      "checkedAt": "2026-12-30",
+      "basis": "図版現物とpilot-image-manifest.jsonの生成指示・原版ハッシュ・配信版ハッシュが対象。本文の出典・規約は図版利用根拠ではない。原版の実照合、無参照・利用条件・類似性の独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -902,9 +944,9 @@
       "elementId": "image-caption",
       "useKind": "original_text",
       "state": "pending",
-      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
-      "basisUrl": "https://www.nichibun.ac.jp/YoukaiDB3/gaiyou.html",
-      "checkedAt": "2026-12-30",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -960,11 +1002,11 @@
       "id": "pilot-masaki-takihime-rights-location",
       "articleId": "pilot-masaki-takihime",
       "elementId": "location",
-      "useKind": "map",
+      "useKind": "original_text",
       "state": "pending",
-      "basis": "地点・精度の出典未確定。地図本体の由来と別管理する。",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
       "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -974,9 +1016,9 @@
       "elementId": "image",
       "useKind": "original_image",
       "state": "pending",
-      "basis": "参照画像なし、独自の文章指示でImageGen生成。pilot-image-manifest.jsonに指示、ハッシュ、創作表示記録。第三者資料から画像取得なし。独立審査は未実施。",
-      "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
-      "checkedAt": "2026-12-30",
+      "basis": "図版現物とpilot-image-manifest.jsonの生成指示・原版ハッシュ・配信版ハッシュが対象。本文の出典・規約は図版利用根拠ではない。原版の実照合、無参照・利用条件・類似性の独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     },
@@ -986,9 +1028,9 @@
       "elementId": "image-caption",
       "useKind": "original_text",
       "state": "pending",
-      "basis": "自作説明案、第三者の文章や画像を転載しない。使用表現の独立性・翻案該当性は未審査。",
-      "basisUrl": "https://www.town.masaki.ehime.jp/soshiki/3/web.html",
-      "checkedAt": "2026-12-30",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
       "reviewer": "未割当・制作時仮記録",
       "reviewed": false
     }
@@ -1216,12 +1258,15 @@
       "status": "draft",
       "approvalRef": null,
       "evidenceSourceIds": [
-        "source-masaki-takihime"
+        "source-masaki-takihime",
+        "source-masaki-takihime-town-variant"
       ],
       "claimIds": [
         "pilot-masaki-takihime-claim-1",
         "pilot-masaki-takihime-claim-2",
-        "pilot-masaki-takihime-claim-3"
+        "pilot-masaki-takihime-claim-3",
+        "pilot-masaki-takihime-claim-4",
+        "pilot-masaki-takihime-claim-5"
       ],
       "rightsIds": [
         "pilot-masaki-takihime-rights-body",

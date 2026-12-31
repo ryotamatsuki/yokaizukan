@@ -65,6 +65,30 @@ for (const i of images.assets) {
   assert(i.bytes<=300000 && i.width===900 && i.height===900 && i.caption && i.alt);
   assert(i.referenceImages.length===0 && i.rights==='pending' && !i.reviewed);
 }
+// RC2: a draft's original illustration has no third-party text-policy URL
+// as its purported permission; location is only a text description, not a map.
+const validateDraftUtilization = (rights, assets) => {
+  for (const row of rights) {
+    if (row.elementId === 'location') assert.equal(row.useKind, 'original_text', 'location description is not map material');
+    if (['image','image-caption'].includes(row.elementId)) assert.equal(row.basisUrl, null, 'text source policy is not generated-image provenance');
+  }
+  const normalize = text => text.normalize('NFKC').replace(/\s+/g, '');
+  for (const image of assets) {
+    assert.notEqual(normalize(image.alt), normalize(image.caption), 'alt and caption must describe different information');
+  }
+};
+const allRights = [...draft.rights, ...extra.rights];
+validateDraftUtilization(allRights, images.assets);
+const rightsCopy = structuredClone(allRights);
+rightsCopy.find(x=>x.elementId==='image').basisUrl='https://example.invalid/text-policy';
+assert.throws(()=>validateDraftUtilization(rightsCopy, images.assets));
+const locationCopy = structuredClone(allRights);
+locationCopy.find(x=>x.elementId==='location').useKind='map';
+assert.throws(()=>validateDraftUtilization(locationCopy, images.assets));
+const imageCopy = structuredClone(images.assets);
+imageCopy[0].alt=imageCopy[0].caption;
+assert.throws(()=>validateDraftUtilization(allRights, imageCopy));
+console.log('PASS RC2 utilization separation and alt/caption, negative tests 3/3');
 console.log('PASS provisional discovery pathways 20/20, extra drafts 14/14, draft image integrity 5/5');
 validateLedger(draft);
 assert.equal(draft.publication.length, 5);

@@ -470,8 +470,8 @@
   },
   "pilot": {
     "drafts": 5,
-    "sources": 6,
-    "extractedClaimsPendingIndependentReview": 20,
+    "sources": 7,
+    "extractedClaimsPendingIndependentReview": 22,
     "rightsPending": 35,
     "locationProposals": 5,
     "publicationDenials": 5,
@@ -544,8 +544,8 @@
   },
   "allDraftCounts": {
     "drafts": 19,
-    "sources": 26,
-    "claimRows": 56,
+    "sources": 27,
+    "claimRows": 58,
     "rightsElements": 133,
     "locationProposals": 19,
     "approved": 0
