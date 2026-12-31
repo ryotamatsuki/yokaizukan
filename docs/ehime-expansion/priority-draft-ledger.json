@@ -489,10 +489,11 @@
       "id": "ehime-headless-horse",
       "title": "伊予の首なし馬",
       "municipalityCodes": [
-        "38201"
+        "38201",
+        "38207"
       ],
-      "municipality": "松山市",
-      "historicalPlace": "御幸寺山ほか（他市記録も比較）",
+      "municipality": "松山市・大洲市",
+      "historicalPlace": "松山市御幸寺山付近・大洲市春賀（その他の記録は統合検討）",
       "traditionType": "怪異",
       "discoveryUrls": [
         "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
@@ -527,7 +528,19 @@
           "rights": "pending"
         }
       ],
-      "firstPassRecommendation": "priority_for_research"
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38201"
+        ],
+        "sourceUrls": [
+          "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗下「首なし馬」御幸寺山・春賀の段落を確認。",
+        "independentRecheck": "pending"
+      }
     },
     {
       "id": "ehime-nureonago",
@@ -536,10 +549,11 @@
         "38214",
         "38207",
         "38506",
-        "38442"
+        "38488",
+        "38203"
       ],
-      "municipality": "西予市・大洲市・愛南町・鬼北町",
-      "historicalPlace": "野村町冨野川、旧御荘町・旧城辺町ほか",
+      "municipality": "西予市・大洲市・愛南町・鬼北町・宇和島市",
+      "historicalPlace": "旧野村町冨野川・大洲市菅田・旧広見町・旧三間町・旧御荘町長洲・旧城辺町桜岡",
       "traditionType": "夜道の怪異",
       "discoveryUrls": [
         "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
@@ -573,17 +587,32 @@
           "rights": "pending"
         }
       ],
-      "firstPassRecommendation": "priority_for_research"
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38214",
+          "38207",
+          "38506",
+          "38442"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「ヌレオナゴ」に旧城辺町桜岡と旧三間町を明記。城辺未確認という査読の記載と異なるため、再査読で照合する。",
+        "independentRecheck": "pending"
+      }
     },
     {
       "id": "ehime-azukiarai",
       "title": "小豆を洗う音の伝承",
       "municipalityCodes": [
-        "38442",
+        "38488",
         "38206"
       ],
       "municipality": "鬼北町・西条市",
-      "historicalPlace": "旧広見町・丹原町",
+      "historicalPlace": "旧広見町・旧丹原町",
       "traditionType": "音の怪異",
       "discoveryUrls": [
         "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
@@ -615,7 +644,20 @@
           "rights": "pending"
         }
       ],
-      "firstPassRecommendation": "priority_for_research"
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38442",
+          "38206"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「小豆洗い・小坊主」と県立図書館合併表を照合。",
+        "independentRecheck": "pending"
+      }
     },
     {
       "id": "ainan-notsugo",
@@ -2756,15 +2798,16 @@
       "id": "draft-ehime-headless-horse-location",
       "articleId": "draft-ehime-headless-horse",
       "municipalityCodes": [
-        "38201"
+        "38201",
+        "38207"
       ],
-      "historicalPlace": "御幸寺山ほか（他市記録も比較）",
+      "historicalPlace": "松山市御幸寺山付近・大洲市春賀（その他の記録は統合検討）",
       "precision": "multiple_locations",
       "sourceIds": [
         "source-ehime-headless-horse-1"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 県史 民俗下「首なし馬」御幸寺山・春賀の段落を確認。 現行市町コード訂正（独立再査読待ち、座標未付与）。",
       "reviewed": false
     },
     {
@@ -2774,31 +2817,32 @@
         "38214",
         "38207",
         "38506",
-        "38442"
+        "38488",
+        "38203"
       ],
-      "historicalPlace": "野村町冨野川、旧御荘町・旧城辺町ほか",
+      "historicalPlace": "旧野村町冨野川・大洲市菅田・旧広見町・旧三間町・旧御荘町長洲・旧城辺町桜岡",
       "precision": "regional",
       "sourceIds": [
         "source-ehime-nureonago-1"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 県史 民俗上「ヌレオナゴ」に旧城辺町桜岡と旧三間町を明記。城辺未確認という査読の記載と異なるため、再査読で照合する。 現行市町コード訂正（独立再査読待ち、座標未付与）。",
       "reviewed": false
     },
     {
       "id": "draft-ehime-azukiarai-location",
       "articleId": "draft-ehime-azukiarai",
       "municipalityCodes": [
-        "38442",
+        "38488",
         "38206"
       ],
-      "historicalPlace": "旧広見町・丹原町",
+      "historicalPlace": "旧広見町・旧丹原町",
       "precision": "multiple_locations",
       "sourceIds": [
         "source-ehime-azukiarai-1"
       ],
       "checkedAt": "2026-12-30",
-      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 県史 民俗上「小豆洗い・小坊主」と県立図書館合併表を照合。 現行市町コード訂正（独立再査読待ち、座標未付与）。",
       "reviewed": false
     },
     {

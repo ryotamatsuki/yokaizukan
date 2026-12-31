@@ -80,10 +80,11 @@
       "id": "ehime-headless-horse",
       "title": "伊予の首なし馬",
       "municipalityCodes": [
-        "38201"
+        "38201",
+        "38207"
       ],
-      "municipality": "松山市",
-      "historicalPlace": "御幸寺山ほか（他市記録も比較）",
+      "municipality": "松山市・大洲市",
+      "historicalPlace": "松山市御幸寺山付近・大洲市春賀（その他の記録は統合検討）",
       "traditionType": "怪異",
       "discoveryUrls": [
         "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
@@ -118,7 +119,19 @@
           "rights": "pending"
         }
       ],
-      "firstPassRecommendation": "priority_for_research"
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38201"
+        ],
+        "sourceUrls": [
+          "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗下「首なし馬」御幸寺山・春賀の段落を確認。",
+        "independentRecheck": "pending"
+      }
     },
     {
       "id": "matsuyama-takabozu",
@@ -1767,10 +1780,11 @@
         {
           "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
           "locator": "日吉の昔ばなし p31 個別カード",
-          "observation": "P04参照。原誌は未確認。",
+          "observation": "P04参照。原誌は未確認。 独立査読で個別カード直接取得不可。検索上の概要と書誌のみ、原誌未読。",
           "checkedAt": "2026-12-30",
-          "scope": "individual source section checked",
-          "rights": "pending"
+          "scope": "indexed record; direct retrieval unconfirmed",
+          "rights": "pending",
+          "recheckedAt": "2026-12-31"
         }
       ],
       "firstPassRecommendation": "priority_for_research"
@@ -1977,10 +1991,11 @@
         "38214",
         "38207",
         "38506",
-        "38442"
+        "38488",
+        "38203"
       ],
-      "municipality": "西予市・大洲市・愛南町・鬼北町",
-      "historicalPlace": "野村町冨野川、旧御荘町・旧城辺町ほか",
+      "municipality": "西予市・大洲市・愛南町・鬼北町・宇和島市",
+      "historicalPlace": "旧野村町冨野川・大洲市菅田・旧広見町・旧三間町・旧御荘町長洲・旧城辺町桜岡",
       "traditionType": "夜道の怪異",
       "discoveryUrls": [
         "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
@@ -2014,17 +2029,32 @@
           "rights": "pending"
         }
       ],
-      "firstPassRecommendation": "priority_for_research"
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38214",
+          "38207",
+          "38506",
+          "38442"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「ヌレオナゴ」に旧城辺町桜岡と旧三間町を明記。城辺未確認という査読の記載と異なるため、再査読で照合する。",
+        "independentRecheck": "pending"
+      }
     },
     {
       "id": "ehime-azukiarai",
       "title": "小豆を洗う音の伝承",
       "municipalityCodes": [
-        "38442",
+        "38488",
         "38206"
       ],
       "municipality": "鬼北町・西条市",
-      "historicalPlace": "旧広見町・丹原町",
+      "historicalPlace": "旧広見町・旧丹原町",
       "traditionType": "音の怪異",
       "discoveryUrls": [
         "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
@@ -2056,18 +2086,31 @@
           "rights": "pending"
         }
       ],
-      "firstPassRecommendation": "priority_for_research"
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38442",
+          "38206"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「小豆洗い・小坊主」と県立図書館合併表を照合。",
+        "independentRecheck": "pending"
+      }
     },
     {
       "id": "ehime-akashaguma",
       "title": "家に現れる小坊主と赤シャグマ",
       "municipalityCodes": [
-        "38442",
+        "38488",
         "38203",
         "38206"
       ],
       "municipality": "鬼北町・宇和島市・西条市",
-      "historicalPlace": "旧広見町内深田・三間町音地・西条市付近",
+      "historicalPlace": "旧広見町内深田・旧三間町音地・西条市付近",
       "traditionType": "家の怪異",
       "discoveryUrls": [
         "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
@@ -2103,7 +2146,21 @@
           "rights": "pending"
         }
       ],
-      "firstPassRecommendation": "hold_for_more_evidence"
+      "firstPassRecommendation": "hold_for_more_evidence",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38442",
+          "38203",
+          "38206"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「小豆洗い・小坊主」後段と県立図書館合併表を照合。",
+        "independentRecheck": "pending"
+      }
     },
     {
       "id": "ainan-notsugo",

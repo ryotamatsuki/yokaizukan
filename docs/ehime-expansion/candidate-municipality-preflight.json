@@ -1,0 +1,618 @@
+{
+  "checkedAt": "2026-12-31",
+  "reviewerRole": "implementation only; independent recheck pending",
+  "reviewReport": "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md",
+  "scope": "54件の登録自治体名を公的コード表に照合。4候補は旧地名と県史の記述も事前確認。全54件の位置の独立審査や伝承根拠の確定ではない。",
+  "rows": [
+    {
+      "candidateId": "matsuyama-yugafuchi",
+      "names": [
+        "松山市"
+      ],
+      "expectedCodes": [
+        "38201"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuyama-yuzuki-fox",
+      "names": [
+        "松山市"
+      ],
+      "expectedCodes": [
+        "38201"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ehime-headless-horse",
+      "names": [
+        "松山市",
+        "大洲市"
+      ],
+      "expectedCodes": [
+        "38201",
+        "38207"
+      ],
+      "scope": "source_and_old_place_preflight",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuyama-takabozu",
+      "names": [
+        "松山市"
+      ],
+      "expectedCodes": [
+        "38201"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "imabari-narabarayama",
+      "names": [
+        "今治市"
+      ],
+      "expectedCodes": [
+        "38202"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "imabari-taizakihana",
+      "names": [
+        "今治市"
+      ],
+      "expectedCodes": [
+        "38202"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uwajima-seibei",
+      "names": [
+        "宇和島市"
+      ],
+      "expectedCodes": [
+        "38203"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uwajima-hakutaku",
+      "names": [
+        "宇和島市"
+      ],
+      "expectedCodes": [
+        "38203"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "yawatahama-ryutanji",
+      "names": [
+        "八幡浜市"
+      ],
+      "expectedCodes": [
+        "38204"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "yawatahama-heike",
+      "names": [
+        "八幡浜市"
+      ],
+      "expectedCodes": [
+        "38204"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "niihama-kojoro",
+      "names": [
+        "新居浜市"
+      ],
+      "expectedCodes": [
+        "38205"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "niihama-yohei",
+      "names": [
+        "新居浜市"
+      ],
+      "expectedCodes": [
+        "38205"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-kizaemon",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-ikigi",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-yagedani",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-enko",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-hyotan",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-ema",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-kaigura",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ozu-tarui-jizo",
+      "names": [
+        "大洲市"
+      ],
+      "expectedCodes": [
+        "38207"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ozu-ubagai",
+      "names": [
+        "大洲市"
+      ],
+      "expectedCodes": [
+        "38207"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "iyo-goshikihama",
+      "names": [
+        "伊予市"
+      ],
+      "expectedCodes": [
+        "38210"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "iyo-sarei-tengu",
+      "names": [
+        "伊予市"
+      ],
+      "expectedCodes": [
+        "38210"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "shikokuchuo-taise",
+      "names": [
+        "四国中央市"
+      ],
+      "expectedCodes": [
+        "38213"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "shikokuchuo-nennen",
+      "names": [
+        "四国中央市"
+      ],
+      "expectedCodes": [
+        "38213"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "seiyo-enko-komainu",
+      "names": [
+        "西予市"
+      ],
+      "expectedCodes": [
+        "38214"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "seiyo-edobuchi",
+      "names": [
+        "西予市"
+      ],
+      "expectedCodes": [
+        "38214"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "seiyo-giant-waraji",
+      "names": [
+        "西予市"
+      ],
+      "expectedCodes": [
+        "38214"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "toon-tonosanmichi",
+      "names": [
+        "東温市"
+      ],
+      "expectedCodes": [
+        "38215"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "toon-tengu",
+      "names": [
+        "東温市"
+      ],
+      "expectedCodes": [
+        "38215"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kumakogen-nue",
+      "names": [
+        "久万高原町"
+      ],
+      "expectedCodes": [
+        "38386"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kumakogen-yamanba",
+      "names": [
+        "久万高原町"
+      ],
+      "expectedCodes": [
+        "38386"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "masaki-takihime",
+      "names": [
+        "松前町"
+      ],
+      "expectedCodes": [
+        "38401"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "tobe-donko",
+      "names": [
+        "砥部町"
+      ],
+      "expectedCodes": [
+        "38402"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "tobe-omori-oni",
+      "names": [
+        "砥部町"
+      ],
+      "expectedCodes": [
+        "38402"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uchiko-onigakudo",
+      "names": [
+        "内子町"
+      ],
+      "expectedCodes": [
+        "38422"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uchiko-omonoishi",
+      "names": [
+        "内子町"
+      ],
+      "expectedCodes": [
+        "38422"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uchiko-sunamaki",
+      "names": [
+        "内子町"
+      ],
+      "expectedCodes": [
+        "38422"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uchiko-tokihime",
+      "names": [
+        "内子町"
+      ],
+      "expectedCodes": [
+        "38422"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ikata-amidaike",
+      "names": [
+        "伊方町"
+      ],
+      "expectedCodes": [
+        "38442"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuno-enko",
+      "names": [
+        "松野町"
+      ],
+      "expectedCodes": [
+        "38484"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuno-tenjin",
+      "names": [
+        "松野町"
+      ],
+      "expectedCodes": [
+        "38484"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kihoku-tanukiiwa",
+      "names": [
+        "鬼北町"
+      ],
+      "expectedCodes": [
+        "38488"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kihoku-tangotajima",
+      "names": [
+        "鬼北町"
+      ],
+      "expectedCodes": [
+        "38488"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kihoku-ryuonosaki",
+      "names": [
+        "鬼北町"
+      ],
+      "expectedCodes": [
+        "38488"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ainan-sasayama",
+      "names": [
+        "愛南町"
+      ],
+      "expectedCodes": [
+        "38506"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ainan-kura-nouyama",
+      "names": [
+        "愛南町"
+      ],
+      "expectedCodes": [
+        "38506"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kamijima-ikina-yamanba",
+      "names": [
+        "上島町"
+      ],
+      "expectedCodes": [
+        "38356"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ehime-nureonago",
+      "names": [
+        "西予市",
+        "大洲市",
+        "愛南町",
+        "鬼北町",
+        "宇和島市"
+      ],
+      "expectedCodes": [
+        "38214",
+        "38207",
+        "38506",
+        "38488",
+        "38203"
+      ],
+      "scope": "source_and_old_place_preflight",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ehime-azukiarai",
+      "names": [
+        "鬼北町",
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38488",
+        "38206"
+      ],
+      "scope": "source_and_old_place_preflight",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ehime-akashaguma",
+      "names": [
+        "鬼北町",
+        "宇和島市",
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38488",
+        "38203",
+        "38206"
+      ],
+      "scope": "source_and_old_place_preflight",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ainan-notsugo",
+      "names": [
+        "愛南町"
+      ],
+      "expectedCodes": [
+        "38506"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuno-amagataki",
+      "names": [
+        "松野町"
+      ],
+      "expectedCodes": [
+        "38484"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uwajima-onji-yamanba",
+      "names": [
+        "宇和島市"
+      ],
+      "expectedCodes": [
+        "38203"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "baselineCommit": "77e19739f68951e6914e18bc76ac3cf141b2129c",
-  "lastVerifiedCICommit": "e527b563e0168f6b516c7f855a2153f1fc39c50f",
+  "lastVerifiedCICommit": "0687b9191522eae38b0b3c7317b1aad3dd309b3d",
   "milestones": [
     {
       "id": "M0.1",
@@ -67,16 +67,20 @@
         "M0.2"
       ],
       "startedAt": "2026-12-30",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "decisionAt": null,
       "evidence": [
         "candidate-discovery.json",
         "municipality-research.json",
         "priority-research.json",
         "acceptance-verification-rc2.md",
-        "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md"
+        "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md",
+        "municipality-code-reference.json",
+        "candidate-municipality-preflight.json",
+        "rc2-data-correction.md",
+        "rc2-data-correction.log"
       ],
-      "next": "G1/D1: 誤自治体コード及び進捗の不整合。外部根拠照合・自動集計。",
+      "next": "G1/D1: 制作担当の公的コード照合54件、逆引き20市町、正本集計自動化。実質地理審査・独立再査読は未完了。",
       "previousDecision": {
         "status": "complete",
         "decisionAt": "2026-12-30",
@@ -361,11 +365,11 @@
       "completeDualPathAudit": null
     },
     "K03": {
-      "status": "all_preliminary_review_only",
-      "numerator": 0,
-      "denominator": 52,
-      "pending": 52,
-      "firstPassScreened": 52
+      "status": "preliminary_records_screened_not_adoption",
+      "numerator": 54,
+      "denominator": 54,
+      "pending": 54,
+      "firstPassScreened": 54
     },
     "K04": {
       "status": "unverified",
@@ -455,22 +459,24 @@
     "userApproval": null
   },
   "candidates": {
-    "preliminary": 52,
+    "preliminary": 54,
     "accepted": 0,
-    "pending": 52,
+    "pending": 54,
     "priorityForResearch": 19,
     "regionalOrMergeReview": 6,
-    "holdForMoreEvidence": 27,
-    "withDirectSourceOrNameObservation": 28
+    "holdForMoreEvidence": 29,
+    "withRecordedObservation": 35,
+    "withDirectSourceOrNameObservation": 34
   },
   "pilot": {
     "drafts": 5,
-    "sources": 5,
-    "extractedClaimsPendingIndependentReview": 14,
+    "sources": 6,
+    "extractedClaimsPendingIndependentReview": 20,
     "rightsPending": 35,
     "locationProposals": 5,
     "publicationDenials": 5,
-    "independentReviews": 0
+    "independentReviews": 5,
+    "independentApprovals": 0
   },
   "corePreflight": {
     "record": "core-preflight.json",
@@ -535,5 +541,25 @@
     "realDraftRejections": 19,
     "actualApprovals": 0,
     "combinedRightsCases": 594
+  },
+  "allDraftCounts": {
+    "drafts": 19,
+    "sources": 26,
+    "claimRows": 56,
+    "rightsElements": 133,
+    "locationProposals": 19,
+    "approved": 0
+  },
+  "rc2DataCorrection": {
+    "status": "implementation_tested_pending_independent_review",
+    "correctedCandidates": 4,
+    "codeNameMatched": 54,
+    "municipalityRows": 20,
+    "negativeTests": 14,
+    "evidence": [
+      "rc2-data-correction.md",
+      "rc2-data-correction.log"
+    ],
+    "sourceGeographyVerification": "4 changed candidates source preflight; all underlying locations still pending"
   }
 }

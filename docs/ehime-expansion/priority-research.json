@@ -298,7 +298,7 @@
       "order": 16,
       "candidateId": "ehime-headless-horse",
       "title": "伊予の首なし馬",
-      "municipality": "松山市",
+      "municipality": "松山市・大洲市",
       "disposition": "pending",
       "sourceUrls": [
         "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
@@ -317,7 +317,7 @@
       "order": 17,
       "candidateId": "ehime-nureonago",
       "title": "南予の濡れ女子",
-      "municipality": "西予市・大洲市・愛南町・鬼北町",
+      "municipality": "西予市・大洲市・愛南町・鬼北町・宇和島市",
       "disposition": "pending",
       "sourceUrls": [
         "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"

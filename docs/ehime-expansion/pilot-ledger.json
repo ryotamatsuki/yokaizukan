@@ -172,10 +172,11 @@
         {
           "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
           "locator": "日吉の昔ばなし p31 個別カード",
-          "observation": "P04参照。原誌は未確認。",
+          "observation": "P04参照。原誌は未確認。 独立査読で個別カード直接取得不可。検索上の概要と書誌のみ、原誌未読。",
           "checkedAt": "2026-12-30",
-          "scope": "individual source section checked",
-          "rights": "pending"
+          "scope": "indexed record; direct retrieval unconfirmed",
+          "rights": "pending",
+          "recheckedAt": "2026-12-31"
         }
       ],
       "firstPassRecommendation": "priority_for_research"
@@ -276,8 +277,8 @@
       "locator": "日文研0200072（原誌p31の要約）",
       "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
       "accessedAt": "2026-12-30",
-      "verified": true,
-      "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。 再閲覧で個別URLの本文取得に失敗。検索表示で概要が確認可能。県史の文献一覧に原誌の書誌あり、原誌本文・所蔵未確認。"
+      "verified": false,
+      "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。 再閲覧で個別URLの本文取得に失敗。検索表示で概要が確認可能。県史の文献一覧に原誌の書誌あり、原誌本文・所蔵未確認。 RC2では個別カード本文の再取得・原誌未確認のため verified=false。"
     },
     {
       "id": "source-masaki-takihime",
