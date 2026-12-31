@@ -21,7 +21,7 @@ async function assertResearchPanel(page) {
 }
 
 test('図鑑カードから詳細を開き、資料パネルと出典リンクを表示できる', async ({ page }) => {
-  await page.goto('/ehime.html');
+  await page.goto('/ehime.html', { waitUntil: 'domcontentloaded' });
   await dismissOpening(page);
   const detailButton = page.locator('[data-open-detail]').first();
   await expect(detailButton).toBeVisible();
@@ -31,7 +31,7 @@ test('図鑑カードから詳細を開き、資料パネルと出典リンク�
 });
 
 test('地図マーカーから開いても同じResearch経路が動く', async ({ page }) => {
-  await page.goto('/ehime.html');
+  await page.goto('/ehime.html', { waitUntil: 'domcontentloaded' });
   await dismissOpening(page);
   await page.locator('[data-target-view="map"]').first().click();
   const marker = page.locator('#ehimeMap .map-marker').first();

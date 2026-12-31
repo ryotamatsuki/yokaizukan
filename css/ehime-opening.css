@@ -19,11 +19,24 @@
   transition: opacity 700ms ease, visibility 700ms ease;
 }
 
-.ehime-opening[hidden],
+/* Keep the fade until the JS hide timer completes; the actual hidden
+   attribute must then remove the overlay even on a slow rendering frame. */
+.ehime-opening[hidden] {
+  display: none;
+}
+
 .ehime-opening.is-finished {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
+}
+
+/* Do not spend the reveal animation while its map/figures are still loading. */
+.ehime-opening.is-waiting-assets .ehime-opening__stage,
+.ehime-opening.is-waiting-assets .ehime-opening__stage *,
+.ehime-opening.is-waiting-assets .ehime-opening__stage *::before,
+.ehime-opening.is-waiting-assets .ehime-opening__stage *::after {
+  animation-play-state: paused;
 }
 
 .ehime-opening__fog-canvas,

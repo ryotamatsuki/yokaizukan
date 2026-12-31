@@ -71,7 +71,7 @@ jobs:
         run: python scripts/validate_ehime_geographic_base.py
 
       - name: Install test dependencies
-        run: npm install --no-package-lock --ignore-scripts
+        run: npm ci --ignore-scripts
 
       - name: Validate catalog data
         run: npm run validate:data
@@ -91,3 +91,6 @@ jobs:
             test-results/ehime-geo-desktop.png
             test-results/ehime-geo-smartphone-390.png
           if-no-files-found: ignore
+
+      - name: Test publication admission on PC and mobile
+        run: npx playwright test tests/e2e/ehime-rc2-publication.spec.mjs --workers=1 --retries=0
