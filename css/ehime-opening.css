@@ -26,6 +26,14 @@
   pointer-events: none;
 }
 
+/* Do not spend the reveal animation while its map/figures are still loading. */
+.ehime-opening.is-waiting-assets .ehime-opening__stage,
+.ehime-opening.is-waiting-assets .ehime-opening__stage *,
+.ehime-opening.is-waiting-assets .ehime-opening__stage *::before,
+.ehime-opening.is-waiting-assets .ehime-opening__stage *::after {
+  animation-play-state: paused;
+}
+
 .ehime-opening__fog-canvas,
 .ehime-opening__vignette,
 .ehime-opening__mist,

@@ -23,7 +23,7 @@ function observeRuntime(page) {
 }
 
 async function enterMap(page, query = '') {
-  await page.goto(`/ehime.html${query}`);
+  await page.goto(`/ehime.html${query}`, { waitUntil: "domcontentloaded" });
   await page.getByRole('button', { name: 'スキップ' }).click();
   await page.getByRole('button', { name: '地図', exact: true }).click();
 }

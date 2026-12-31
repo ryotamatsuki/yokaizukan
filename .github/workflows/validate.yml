@@ -71,7 +71,7 @@ jobs:
         run: python scripts/validate_ehime_geographic_base.py
 
       - name: Install test dependencies
-        run: npm install --no-package-lock --ignore-scripts
+        run: npm ci --ignore-scripts
 
       - name: Validate catalog data
         run: npm run validate:data

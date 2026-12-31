@@ -2,6 +2,7 @@
   const OPENING_DURATION = 3350;
   const DIVE_DURATION = 760;
   const REDUCED_DURATION = 650;
+  const ASSET_WAIT_LIMIT = 8000;
 
   document.addEventListener('DOMContentLoaded', initEhimeOpening);
 
@@ -17,6 +18,8 @@
     let finishTimer = null;
     let diveTimer = null;
     let hideTimer = null;
+    let assetTimer = null;
+    let assetEpoch = 0;
     let fogController = null;
     let finished = false;
     let previousBodyOverflow = document.body.style.overflow;
@@ -28,6 +31,13 @@
       finishTimer = null;
       diveTimer = null;
       hideTimer = null;
+    };
+
+    const cancelAssetWait = () => {
+      assetEpoch += 1;
+      window.clearTimeout(assetTimer);
+      assetTimer = null;
+      opening.classList.remove('is-waiting-assets');
     };
 
     const stopFog = () => {
@@ -51,7 +61,28 @@
       finishTimer = window.setTimeout(() => beginDive(false), reduceMotion ? REDUCED_DURATION : OPENING_DURATION);
     };
 
+    const startReveal = () => {
+      const epoch = ++assetEpoch;
+      const ready = () => {
+        if (finished || epoch !== assetEpoch) return;
+        cancelAssetWait();
+        restartCssAnimations(opening);
+        scheduleFinish();
+      };
+      if (reduceMotion) {
+        ready();
+        return;
+      }
+      opening.classList.add('is-waiting-assets');
+      const images = [...opening.querySelectorAll('.ehime-opening__stage img')];
+      // decode() does not wait for unrelated page resources. Failed images must
+      // not trap the user, and the deadline also covers a stalled connection.
+      assetTimer = window.setTimeout(ready, ASSET_WAIT_LIMIT);
+      Promise.allSettled(images.map(image => image.decode())).then(ready);
+    };
+
     const resetOpening = () => {
+      cancelAssetWait();
       clearTimers();
       stopFog();
       finished = false;
@@ -60,15 +91,15 @@
       opening.setAttribute('aria-hidden', 'false');
       lockPage();
       hero.classList.remove('is-opening-arrival');
-      restartCssAnimations(opening);
       fogController = reduceMotion ? null : createFog(canvas);
       skipButton?.focus({ preventScroll: true });
-      scheduleFinish();
+      startReveal();
     };
 
     const complete = () => {
       if (finished) return;
       finished = true;
+      cancelAssetWait();
       clearTimers();
       stopFog();
       opening.classList.add('is-finished');
@@ -106,7 +137,7 @@
 
     lockPage();
     fogController = reduceMotion ? null : createFog(canvas);
-    scheduleFinish();
+    startReveal();
   }
 
   function restartCssAnimations(root) {
