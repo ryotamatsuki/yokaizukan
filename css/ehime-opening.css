@@ -19,7 +19,12 @@
   transition: opacity 700ms ease, visibility 700ms ease;
 }
 
-.ehime-opening[hidden],
+/* Keep the fade until the JS hide timer completes; the actual hidden
+   attribute must then remove the overlay even on a slow rendering frame. */
+.ehime-opening[hidden] {
+  display: none;
+}
+
 .ehime-opening.is-finished {
   opacity: 0;
   visibility: hidden;

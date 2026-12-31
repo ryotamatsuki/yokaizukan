@@ -141,12 +141,13 @@
   }
 
   function restartCssAnimations(root) {
-    root.querySelectorAll('*').forEach((node) => {
-      const value = node.style.animation;
-      node.style.animation = 'none';
-      void node.offsetWidth;
-      node.style.animation = value;
-    });
+    // Reset all descendants in one style/layout pass. Reading each
+    // offsetWidth after each write forces synchronous layouts while the
+    // full-screen fog and figures are also rendering.
+    const animations = Array.from(root.querySelectorAll('*'), node => [node, node.style.animation]);
+    for (const [node] of animations) node.style.animation = 'none';
+    void root.offsetWidth;
+    for (const [node, value] of animations) node.style.animation = value;
   }
 
   function createFog(canvas) {

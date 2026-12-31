@@ -65,6 +65,8 @@ test('画像準備後は自然終了して本体と再生操作が利用でき�
   await expect(opening).not.toHaveClass(/is-waiting-assets/);
   await expect(opening).toBeVisible();
   await expect(opening).toBeHidden();
+  await expect(opening).toHaveAttribute('hidden', '');
+  await expect(opening).toHaveCSS('display', 'none');
   await expect(page.locator('.ehime-hero')).toBeVisible();
   await page.getByRole('button', { name: 'もう一度オープニングを見る' }).click();
   await expect(opening).toBeVisible();

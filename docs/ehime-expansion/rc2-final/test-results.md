@@ -16,3 +16,5 @@
 |性能|11記事版5回×2画面、実測保存。30/50記事版は未承認・未計測|test-logs/performance.json|
 |GitHub Actions|新コミットのCIはpush後に確認する。初期HEAD 490cbf1 の4/4と混同しない|PR #18 checks|
 再現：npm ci --ignore-scripts; npx playwright install --with-deps chromium; npx playwright test --workers=2 --retries=0; npx playwright test tests/e2e/ehime-rc2-publication.spec.mjs --workers=1 --retries=0; static.log/agents-check.log記載コマンド。ローカルに配布Chromeがない場合はbase configのuse.launchOptionsに同版バイナリのパス・--disable-gpu・--disable-dev-shm-usageを設定。合成30件を実データにしない。
+
+2026-12-31 追加再検証：追補HEAD 20b5fa6 のPR CI 4/4。ただしローカル全回帰で自然終了のtoBeHiddenが10秒以内に成立しないケースを検出したため再修正。修正後オープニング7/7、hidden属性およびdisplay:noneの追加確認成功、retryなし。旧失敗・修正後のログは [追補証跡](../phase0-closure/README.md)。新HEADの全CIはそのHEADで別途確認する。

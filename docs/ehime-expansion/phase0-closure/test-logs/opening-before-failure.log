@@ -1,0 +1,24 @@
+HEAD 20b5fa6c96dc687d6909a2a748368598a701ef35; local full regression; retries=0
+
+
+```
+Error: expect(locator).toBeHidden() failed
+
+Locator:  locator('#ehimeOpening')
+Expected: hidden
+Received: visible
+Timeout:  10000ms
+
+Call log:
+  - Expect "toBeHidden" with timeout 10000ms
+  - waiting for locator('#ehimeOpening')
+    10 × locator resolved to <section role="dialog" id="ehimeOpening" aria-modal="true" aria-hidden="false" class="ehime-opening" aria-labelledby="ehimeOpeningTitle">…</section>
+       - unexpected value "visible"
+    - locator resolved to <section role="dialog" id="ehimeOpening" aria-modal="true" aria-hidden="false" class="ehime-opening is-diving" aria-labelledby="ehimeOpeningTitle">…</section>
+    - unexpected value "visible"
+    - locator resolved to <section role="dialog" id="ehimeOpening" aria-modal="true" aria-hidden="true" aria-labelledby="ehimeOpeningTitle" class="ehime-opening is-diving is-finished">…</section>
+    10 × unexpected value "visible"
+       - locator resolved to <section hidden="" role="dialog" id="ehimeOpening" aria-modal="true" aria-hidden="true" aria-labelledby="ehimeOpeningTitle" class="ehime-opening is-diving is-finished">…</section>
+    - unexpected value "visible"
+
+```
