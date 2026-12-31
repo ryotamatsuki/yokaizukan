@@ -78,4 +78,3 @@ const failures=[
 for(const [name,mutate] of failures){const changed=structuredClone(pack);mutate(changed);if(name!=='claim edit')for(const a of changed.articles)a.revisionSha256=hash(a);assert.throws(()=>check(changed),name);console.log('PASS reject '+name);}
 console.log('PASS 19 IDs; 133 legacy elements; 19 map dispositions; 18 draft texts; 17 pending, 2 held; 0 approvals; 13/13 negative tests');
 console.log('Scope: structural and revision checks only; not legal clearance, semantic review, or release approval.');
-
