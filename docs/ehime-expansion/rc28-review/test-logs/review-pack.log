@@ -1,0 +1,10 @@
+PASS original and delivery actual image decoding 34/34
+PASS reject release toggle
+PASS reject held injection
+PASS reject fake approval
+PASS reject altered claim
+PASS reject altered image hash
+PASS reject coordinate injection
+PASS reject missing rights
+PASS reject fake user approval
+PASS 17 article revisions, 45 claim rows, 119 rights, 17 images/locations, 2 holds, 0 approvals, 8 rejection cases. Structural only; not independent semantic/legal judgment.

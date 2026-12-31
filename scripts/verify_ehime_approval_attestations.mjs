@@ -3,7 +3,7 @@
 // outside the candidate repository. Until that exists, there is no release.
 import assert from 'node:assert/strict';
 import { createPublicKey, verify } from 'node:crypto';
-import { payloadHash, previewMerge } from './prototype_ehime_release_pack.mjs';
+import { payloadHash, previewMerge, previewPartial28 } from './prototype_ehime_release_pack.mjs';
 
 const CORE_HASH = '8545d2b2927fb587148631440fb92c666c9ab993e0ff34fa1314be5cbebccf60';
 const sha = /^[a-f0-9]{64}$/;
@@ -20,13 +20,15 @@ export const attestationMessage = record => Buffer.from('ehime-expansion-approva
 // Only a trusted release service may call this with its provisioned config.
 // A candidate-provided key or target commit MUST NOT be used. No keys are
 // enrolled in RC2, and the browser still admits only the fixed core.
-export function verifiedAdmission(input, envelopes, externalTrust) {
+function verifyAdmission(input, envelopes, externalTrust, partial28) {
   // The core digest is release-code-owned, never supplied by the candidate.
   if (payloadHash(input.core) !== CORE_HASH) return {ok:false,data:null,error:'protected core changed'};
   input = {...input, expectedCoreHash: CORE_HASH};
+  const preview=partial28?previewPartial28:previewMerge;
   let registry;
   try {
     assert(externalTrust && commit.test(externalTrust.targetCommit), 'no externally selected reviewed commit');
+    assert(partial28 ? externalTrust.releaseMode==='partial28' : externalTrust.releaseMode==null || externalTrust.releaseMode==='full30', 'wrong externally selected release mode');
     const reviewer = key(externalTrust.reviewerPublicKey);
     const owner = key(externalTrust.ownerPublicKey);
     assert.notDeepEqual(reviewer.export({type:'spki',format:'der'}), owner.export({type:'spki',format:'der'}), 'roles must have distinct keys');
@@ -48,8 +50,15 @@ export function verifiedAdmission(input, envelopes, externalTrust) {
       registry.set(r.approvalRef, {articleId:r.articleId,bundleHash:r.bundleHash,approval:p.approval,selectionReview:p.selectionReview});
     }
   } catch (error) {
-    const fallback = previewMerge(input);
+    const fallback = preview(input);
     return {...fallback,error: String(error.message)};
   }
-  return previewMerge(input, registry);
+  return preview(input, registry);
+}
+
+export function verifiedAdmission(input,envelopes,externalTrust) {
+  return verifyAdmission(input,envelopes,externalTrust,false);
+}
+export function verifiedPartial28Admission(input,envelopes,externalTrust) {
+  return verifyAdmission(input,envelopes,externalTrust,true);
 }

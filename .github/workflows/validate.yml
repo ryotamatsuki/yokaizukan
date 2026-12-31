@@ -111,6 +111,8 @@ jobs:
           python -m pip install --disable-pip-version-check Pillow==13.0.0
           python scripts/build_ehime_rc2_final_audit.py --check
           python scripts/build_ehime_phase0_closure.py --check
+          node scripts/validate_ehime_rights_ready.mjs
+          node scripts/validate_ehime_rc28_review.mjs
 
       - name: Test RC2 actual public data admission on PC and mobile
         run: npx playwright test tests/e2e/ehime-rc2-publication.spec.mjs --workers=1 --retries=0

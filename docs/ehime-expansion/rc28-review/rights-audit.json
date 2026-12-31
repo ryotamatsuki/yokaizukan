@@ -1,0 +1,4603 @@
+{
+  "schemaVersion": 1,
+  "total": 119,
+  "approved": 0,
+  "elements": [
+    {
+      "id": "P01-body",
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "type": "body",
+      "articleRevisionSha256": "18a4a1930e6e4d7bcf5d90959959efa5b9cc7dde0023e56fb1ef0c708388778b",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P01-F01",
+            "text": "西予市の文化財資料は明浜町高山の若宮神社が所蔵する河童の石像を紹介しています。"
+          },
+          {
+            "claimId": "P01-F02",
+            "text": "地元での呼び名はエンコ様です。"
+          },
+          {
+            "claimId": "P01-F03",
+            "text": "愛媛県歴史文化博物館が所蔵するものは2007年制作の複製です。"
+          },
+          {
+            "claimId": "P01-F04",
+            "text": "文化遺産オンラインの解説は、原資料が1881年に作られ奉納されたと記しています。"
+          },
+          {
+            "claimId": "P01-F05",
+            "text": "同館の解説は、河童が神社の祭神への感謝を鯛で表したという伝承を紹介しています。"
+          }
+        ],
+        "editorial": "石像そのものと、昔から伝えられる話は別のもの。資料館にある複製は原物を知る助けになりますが、制作年や原物としての資料価値は区別します。奉納（ほうのう）は神さまなどに品物をささげること。石に表された形と地域の信仰を見比べると、伝承の残り方を考えられます。"
+      },
+      "valueSha256": "be1c9a969cac488d0c9379df9eccd651da8a4af79ba996401b60cca251205ea4",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "title": "市指定 河童の狛犬",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "locator": [
+            "所在地・所有者・解説"
+          ]
+        },
+        {
+          "id": "source-seiyo-enko-komainu-cultural-heritage",
+          "title": "河童（エンコ）の狛犬（複製）",
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "locator": [
+            "概要・解説 L79,92",
+            "解説 L92"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P01-lead",
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "type": "lead",
+      "articleRevisionSha256": "18a4a1930e6e4d7bcf5d90959959efa5b9cc7dde0023e56fb1ef0c708388778b",
+      "usedFile": "articles.json",
+      "value": "狛犬（こまいぬ）と聞いて、どんな動物を思い浮かべる？　愛媛の明浜には、河童の姿をした石像の記録があるよ。",
+      "valueSha256": "cf2ad39eea7dc5e60d7cc0569d0a3adc9c1011fb7b19822c97fbf8b902876e80",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "title": "市指定 河童の狛犬",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "locator": [
+            "所在地・所有者・解説"
+          ]
+        },
+        {
+          "id": "source-seiyo-enko-komainu-cultural-heritage",
+          "title": "河童（エンコ）の狛犬（複製）",
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "locator": [
+            "概要・解説 L79,92",
+            "解説 L92"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P01-quiz",
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "type": "quiz",
+      "articleRevisionSha256": "18a4a1930e6e4d7bcf5d90959959efa5b9cc7dde0023e56fb1ef0c708388778b",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "博物館の2007年制作の資料はどれ？",
+        "choices": [
+          "神社から移した原物",
+          "原物をもとに作った複製",
+          "伝承の書かれた本"
+        ],
+        "answer": "原物をもとに作った複製",
+        "claimIds": [
+          "P01-F01",
+          "P01-F02",
+          "P01-F03",
+          "P01-F04",
+          "P01-F05"
+        ]
+      },
+      "valueSha256": "8984d5f5159f6a4824bd669a3fafd2287c845bbf7400819a9b5d3a4f4cf903a4",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "title": "市指定 河童の狛犬",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "locator": [
+            "所在地・所有者・解説"
+          ]
+        },
+        {
+          "id": "source-seiyo-enko-komainu-cultural-heritage",
+          "title": "河童（エンコ）の狛犬（複製）",
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "locator": [
+            "概要・解説 L79,92",
+            "解説 L92"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P01-mission",
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "type": "mission",
+      "articleRevisionSha256": "18a4a1930e6e4d7bcf5d90959959efa5b9cc7dde0023e56fb1ef0c708388778b",
+      "usedFile": "articles.json",
+      "value": "家や学校でエンコ様の資料を読み、原物と複製の年を別々にメモしよう。",
+      "valueSha256": "d2e9bc22ae89e60c5b1879313630b90129779a2e844cd4e1544d2f6f6e57c572",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "title": "市指定 河童の狛犬",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "locator": [
+            "所在地・所有者・解説"
+          ]
+        },
+        {
+          "id": "source-seiyo-enko-komainu-cultural-heritage",
+          "title": "河童（エンコ）の狛犬（複製）",
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "locator": [
+            "概要・解説 L79,92",
+            "解説 L92"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P01-location",
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "type": "location",
+      "articleRevisionSha256": "18a4a1930e6e4d7bcf5d90959959efa5b9cc7dde0023e56fb1ef0c708388778b",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38214"
+        ],
+        "municipalities": [
+          "西予市"
+        ],
+        "historicalPlace": "明浜町高山・若宮神社",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-seiyo-enko-komainu",
+          "source-seiyo-enko-komainu-cultural-heritage"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "4222e75ffccd67c21a1083c41d6e9db8582a1bd690f877019e229b61ad1dd867",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "title": "市指定 河童の狛犬",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "locator": [
+            "所在地・所有者・解説"
+          ]
+        },
+        {
+          "id": "source-seiyo-enko-komainu-cultural-heritage",
+          "title": "河童（エンコ）の狛犬（複製）",
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "locator": [
+            "概要・解説 L79,92",
+            "解説 L92"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P01-image",
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "type": "image",
+      "articleRevisionSha256": "18a4a1930e6e4d7bcf5d90959959efa5b9cc7dde0023e56fb1ef0c708388778b",
+      "usedFile": "images/P01.webp",
+      "value": {
+        "path": "images/P01.webp",
+        "sha256": "5c6dabde64e49449163755b02d80ac419faeb8bda1fa7f238e20443689cb6776",
+        "bytes": 242336,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "2db93c8f975b58ab3cdc952c291d31d89e0218ce146973faa36b769c299da08e",
+      "actualFileSha256": "5c6dabde64e49449163755b02d80ac419faeb8bda1fa7f238e20443689cb6776",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P01-image-caption",
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "type": "image-caption",
+      "articleRevisionSha256": "18a4a1930e6e4d7bcf5d90959959efa5b9cc7dde0023e56fb1ef0c708388778b",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "中央に緑色の水の精、両脇に丸みのある石の像があり、奥に石段と鳥居が見える。",
+        "caption": "伝承をもとにしたAI創作イラストです。原物・複製の石像や実際の神社を再現した図ではありません。"
+      },
+      "valueSha256": "a16ee30ef24bc6f37805bf31105ccd79b2f53c5950a06b0821277c35982b3c24",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P02-body",
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "type": "body",
+      "articleRevisionSha256": "b6586dbddf253dfe18ed5f857b8bcf5e4e4f1d7b2cf93e7d5ab72edc6f198a49",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P02-F01",
+            "text": "『愛媛県史』には旧美川村高山で山姥（やまんば）が餅作りに関わったとする伝承が記録されています。"
+          },
+          {
+            "claimId": "P02-F02",
+            "text": "この記録では山姥をまつる祠と、正月の三日間に餅を食べない習わしが語られています。"
+          }
+        ],
+        "editorial": "山姥は山に住むと語られてきた不思議な女性です。祠（ほこら）は神などをまつる小さな建物。伝承と食べ物のならわしが一緒に記録されているのがこの話の特徴です。ただし、今も同じ習わしが行われているかは確認できていません。"
+      },
+      "valueSha256": "b390e20566d59a1e4c3dce2339ff22d9c5eb5dab7621d34a05eca7372cd3bf4e",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-yamanba",
+          "title": "愛媛県史 民俗 下・正月と餅の民俗",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "locator": [
+            "事例15 L48"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P02-lead",
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "type": "lead",
+      "articleRevisionSha256": "b6586dbddf253dfe18ed5f857b8bcf5e4e4f1d7b2cf93e7d5ab72edc6f198a49",
+      "usedFile": "articles.json",
+      "value": "お正月のお餅を楽しみにしている人もいるね。山里には、餅を食べない日と山姥を結びつける伝承があります。",
+      "valueSha256": "059929902762e1ffa3591a8d1bbc0899f0f0d94282009e063f33e9696bdcc5aa",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-yamanba",
+          "title": "愛媛県史 民俗 下・正月と餅の民俗",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "locator": [
+            "事例15 L48"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P02-quiz",
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "type": "quiz",
+      "articleRevisionSha256": "b6586dbddf253dfe18ed5f857b8bcf5e4e4f1d7b2cf93e7d5ab72edc6f198a49",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "県史の記録で餅を食べないとされたのはいつ？",
+        "choices": [
+          "正月の三日間",
+          "夏休みの三日間",
+          "毎月の満月"
+        ],
+        "answer": "正月の三日間",
+        "claimIds": [
+          "P02-F02"
+        ]
+      },
+      "valueSha256": "1438712bf4724e8586d072ddea3121822897ff77e6d21662dc63f8e4dfa099bd",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-yamanba",
+          "title": "愛媛県史 民俗 下・正月と餅の民俗",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "locator": [
+            "事例15 L48"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P02-mission",
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "type": "mission",
+      "articleRevisionSha256": "b6586dbddf253dfe18ed5f857b8bcf5e4e4f1d7b2cf93e7d5ab72edc6f198a49",
+      "usedFile": "articles.json",
+      "value": "自分の家のお正月の食べ物と、資料に載る昔の習わしを、別の欄に書いてみよう。",
+      "valueSha256": "377d838925cd9b003924903f342b14a36acced0b506539ef8e98a6c86ffcb654",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-yamanba",
+          "title": "愛媛県史 民俗 下・正月と餅の民俗",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "locator": [
+            "事例15 L48"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P02-location",
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "type": "location",
+      "articleRevisionSha256": "b6586dbddf253dfe18ed5f857b8bcf5e4e4f1d7b2cf93e7d5ab72edc6f198a49",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38386"
+        ],
+        "municipalities": [
+          "久万高原町"
+        ],
+        "historicalPlace": "旧美川村高山",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-kumakogen-yamanba"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "56adfa33f6fac2cbe74d2121d060254f32a10d6874d7a887d0a87b43983c17b0",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-yamanba",
+          "title": "愛媛県史 民俗 下・正月と餅の民俗",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "locator": [
+            "事例15 L48"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P02-image",
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "type": "image",
+      "articleRevisionSha256": "b6586dbddf253dfe18ed5f857b8bcf5e4e4f1d7b2cf93e7d5ab72edc6f198a49",
+      "usedFile": "images/P02.webp",
+      "value": {
+        "path": "images/P02.webp",
+        "sha256": "a3887c8ad402c60386cd42ccff843e6ca74bdec8695010aec5beab6a18a3d399",
+        "bytes": 209782,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "152ce1a66caa0d329047ca8a5eca933bde46be36f942b5da18d40eccb166f829",
+      "actualFileSha256": "a3887c8ad402c60386cd42ccff843e6ca74bdec8695010aec5beab6a18a3d399",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P02-image-caption",
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "type": "image-caption",
+      "articleRevisionSha256": "b6586dbddf253dfe18ed5f857b8bcf5e4e4f1d7b2cf93e7d5ab72edc6f198a49",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "雪の積もる山里で、年配の女性が木の臼に向かう。奥には家々と雪山がある。",
+        "caption": "伝承をもとにしたAI創作イラストです。実際の正月の習俗や歴史的な場面を記録したものではありません。"
+      },
+      "valueSha256": "7f290a204d49fd375c4dc5fe4f223a102bafe475d48d9c5d6511523105853793",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P03-body",
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "type": "body",
+      "articleRevisionSha256": "deb7971d746053af701fe2fcb53981f71f0793a5e6430f082f7c9252eaaff402",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P03-F01",
+            "text": "県史は砥部町田ノ浦の池を舞台とするドンコ伝承を紹介しています。"
+          },
+          {
+            "claimId": "P03-F02",
+            "text": "この記録には人間の言葉を話すドンコが登場し、同じ節では小田町や肱川町の別の記録も紹介されています。"
+          }
+        ],
+        "editorial": "どの生物種だったかを伝承の呼び名だけで決めることはできません。池や橋、峠などの場所が、物語を思い出す手がかりになる点に注目してみよう。別の地域にも同じ呼び名が出てきますが、一つの話として混ぜずに比べます。"
+      },
+      "valueSha256": "7946d70d41effc1ccf967c741eb4f9687138e77fda7afe40e00685f1110507bb",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-donko",
+          "title": "愛媛県史 民俗 下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L108"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P03-lead",
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "type": "lead",
+      "articleRevisionSha256": "deb7971d746053af701fe2fcb53981f71f0793a5e6430f082f7c9252eaaff402",
+      "usedFile": "articles.json",
+      "value": "もし池の生き物の声が、人の言葉として聞こえたら？　砥部の伝承にはドンコが登場します。",
+      "valueSha256": "1f810fa4469b87fe336ec9f4d654c2d152f547f961448435877db1f2026e776e",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-donko",
+          "title": "愛媛県史 民俗 下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L108"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P03-quiz",
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "type": "quiz",
+      "articleRevisionSha256": "deb7971d746053af701fe2fcb53981f71f0793a5e6430f082f7c9252eaaff402",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "田ノ浦の伝承でドンコにある不思議な特徴は？",
+        "choices": [
+          "人の言葉を話す",
+          "空を飛ぶ",
+          "火を吹く"
+        ],
+        "answer": "人の言葉を話す",
+        "claimIds": [
+          "P03-F01",
+          "P03-F02"
+        ]
+      },
+      "valueSha256": "acf6d0dbd65c3acaa1b2b58e912247358fe52eaff31115b243fe5286b7b28705",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-donko",
+          "title": "愛媛県史 民俗 下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L108"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P03-mission",
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "type": "mission",
+      "articleRevisionSha256": "deb7971d746053af701fe2fcb53981f71f0793a5e6430f082f7c9252eaaff402",
+      "usedFile": "articles.json",
+      "value": "県史に出る地名をノートに並べ、同じ呼び名でも別の場所の記録だと印をつけよう。",
+      "valueSha256": "02cbb9a86f45e50998be892b5781f94fb48d2221d78d3a81dbf5fa40ad9117ed",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-donko",
+          "title": "愛媛県史 民俗 下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L108"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P03-location",
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "type": "location",
+      "articleRevisionSha256": "deb7971d746053af701fe2fcb53981f71f0793a5e6430f082f7c9252eaaff402",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38402"
+        ],
+        "municipalities": [
+          "砥部町"
+        ],
+        "historicalPlace": "田ノ浦",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-tobe-donko"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "520b1e46abbbd7a2e9751561cf4364356b97f234c47bc70d2e39e650d5629267",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-donko",
+          "title": "愛媛県史 民俗 下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L108"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P03-image",
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "type": "image",
+      "articleRevisionSha256": "deb7971d746053af701fe2fcb53981f71f0793a5e6430f082f7c9252eaaff402",
+      "usedFile": "images/P03.webp",
+      "value": {
+        "path": "images/P03.webp",
+        "sha256": "165076baa3eefb87b0ded56d641530691498c67e08be8b4b35c962acc9063eef",
+        "bytes": 226968,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "0eee7453f16a777da1140d96a0267756903800fecbe84176770616456fa6bda3",
+      "actualFileSha256": "165076baa3eefb87b0ded56d641530691498c67e08be8b4b35c962acc9063eef",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P03-image-caption",
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "type": "image-caption",
+      "articleRevisionSha256": "deb7971d746053af701fe2fcb53981f71f0793a5e6430f082f7c9252eaaff402",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "緑の池の水面から大きな二つの目がのぞき、周囲に波紋や葉が広がる。",
+        "caption": "伝承をもとにしたAI創作イラストです。特定の生物種を示すものではなく、実際の池を再現していません。"
+      },
+      "valueSha256": "3a001fda632a479435a969c4f10ad1b9b761cee082709686d22c670d04fd66b9",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P05-body",
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "type": "body",
+      "articleRevisionSha256": "e068996fec729503b107161409c2d19f61329777822fbc639b16501b37599ec4",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P05-F01",
+            "text": "松前町の四ツ黒大権現の説明には、瀧姫と、阿波を目指す船旅が記されています。"
+          },
+          {
+            "claimId": "P05-F02",
+            "text": "町の別ページ「瀧姫伝説」は伊予への流刑という異なる伝承を紹介しています。"
+          },
+          {
+            "claimId": "P05-F03",
+            "text": "両ページとも、地域の魚の行商と瀧姫を結びつけています。"
+          },
+          {
+            "claimId": "P05-F04",
+            "text": "松前町の資料では行商する女性の呼び名としておたたが登場します。"
+          },
+          {
+            "claimId": "P05-F05",
+            "text": "「瀧姫伝説」でも魚の行商とおたたが紹介されています。"
+          }
+        ],
+        "editorial": "行商（ぎょうしょう）は品物を持って売りに行く仕事。姫が旅に出た理由について、同じ町の資料にも違った説明があります。この違いを消さずに読むことが大切です。いずれも物語としての記録で、実際の渡航の理由や言葉の語源を確定するものではありません。"
+      },
+      "valueSha256": "4affe8d75ef5e41c526140dace45f3c28b5ebe46a8bb7a6707b11965c27e9a02",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-masaki-takihime",
+          "title": "四ツ黒大権現",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "locator": [
+            "本文 L49",
+            "本文 L49–53"
+          ]
+        },
+        {
+          "id": "source-masaki-takihime-town-variant",
+          "title": "瀧姫伝説",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "locator": [
+            "本文 L47"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P05-lead",
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "type": "lead",
+      "articleRevisionSha256": "e068996fec729503b107161409c2d19f61329777822fbc639b16501b37599ec4",
+      "usedFile": "articles.json",
+      "value": "魚を売り歩く仕事と、遠くから来た姫の物語。松前の資料では、その二つが結びついて語られています。",
+      "valueSha256": "f66daef69b955820e74cd2ac94c4b93f086d3e49ccce79fa71384b2637d5454e",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-masaki-takihime",
+          "title": "四ツ黒大権現",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "locator": [
+            "本文 L49",
+            "本文 L49–53"
+          ]
+        },
+        {
+          "id": "source-masaki-takihime-town-variant",
+          "title": "瀧姫伝説",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "locator": [
+            "本文 L47"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P05-quiz",
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "type": "quiz",
+      "articleRevisionSha256": "e068996fec729503b107161409c2d19f61329777822fbc639b16501b37599ec4",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "二つの町資料の共通の話題はどれ？",
+        "choices": [
+          "魚の行商",
+          "牛馬の祭り",
+          "みかんの栽培"
+        ],
+        "answer": "魚の行商",
+        "claimIds": [
+          "P05-F03",
+          "P05-F05"
+        ]
+      },
+      "valueSha256": "7f972dd28732dec8f79bd6d593b385609a99e2e68cbf259620abb01ccb0e2477",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-masaki-takihime",
+          "title": "四ツ黒大権現",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "locator": [
+            "本文 L49",
+            "本文 L49–53"
+          ]
+        },
+        {
+          "id": "source-masaki-takihime-town-variant",
+          "title": "瀧姫伝説",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "locator": [
+            "本文 L47"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P05-mission",
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "type": "mission",
+      "articleRevisionSha256": "e068996fec729503b107161409c2d19f61329777822fbc639b16501b37599ec4",
+      "usedFile": "articles.json",
+      "value": "二つの資料の旅の目的をそれぞれ書き、共通する仕事を別に整理しよう。",
+      "valueSha256": "3b4be8cca05bf21a386b07358f5199544504dc314195c4cc1a1060a40b0bf417",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-masaki-takihime",
+          "title": "四ツ黒大権現",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "locator": [
+            "本文 L49",
+            "本文 L49–53"
+          ]
+        },
+        {
+          "id": "source-masaki-takihime-town-variant",
+          "title": "瀧姫伝説",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "locator": [
+            "本文 L47"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P05-location",
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "type": "location",
+      "articleRevisionSha256": "e068996fec729503b107161409c2d19f61329777822fbc639b16501b37599ec4",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38401"
+        ],
+        "municipalities": [
+          "松前町"
+        ],
+        "historicalPlace": "四ツ黒大権現",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-masaki-takihime",
+          "source-masaki-takihime-town-variant"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "da53e5201ba936013928a5cb9af6fdde8223104764a21df04e2e09f3a4d137af",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-masaki-takihime",
+          "title": "四ツ黒大権現",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "locator": [
+            "本文 L49",
+            "本文 L49–53"
+          ]
+        },
+        {
+          "id": "source-masaki-takihime-town-variant",
+          "title": "瀧姫伝説",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "locator": [
+            "本文 L47"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P05-image",
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "type": "image",
+      "articleRevisionSha256": "e068996fec729503b107161409c2d19f61329777822fbc639b16501b37599ec4",
+      "usedFile": "images/P05.webp",
+      "value": {
+        "path": "images/P05.webp",
+        "sha256": "a903c75c181171c5d8b7fab94e686b497383c0b94410e81d4391d4a7419dff1a",
+        "bytes": 218152,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "2920517ad6c99393b7f91149bb2bd8a3a04bc4f8c8564549885087fea081d9e7",
+      "actualFileSha256": "a903c75c181171c5d8b7fab94e686b497383c0b94410e81d4391d4a7419dff1a",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P05-image-caption",
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "type": "image-caption",
+      "articleRevisionSha256": "e068996fec729503b107161409c2d19f61329777822fbc639b16501b37599ec4",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "海辺で魚を入れた籠を抱える女性。右奥には帆船と海、朝日が見える。",
+        "caption": "伝承をもとにしたAI創作イラストです。実在人物の肖像、史実の衣装や渡航理由を表すものではありません。"
+      },
+      "valueSha256": "d4cb523b63bb2d92574f3c06dd57fde0a4ecca1dccfc31197354f8819226441c",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P06-body",
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "type": "body",
+      "articleRevisionSha256": "d7f82314646bb8293f351c18debac0ab5039a850798932046e05db2f87172d28",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P06-F01",
+            "text": "県公式観光サイトは石手川上流に湧ヶ淵（ゆがふち）があると紹介しています。"
+          },
+          {
+            "claimId": "P06-F02",
+            "text": "同サイトはその渓谷に大蛇が人の姿に変わるという伝承が残ると記しています。"
+          }
+        ],
+        "editorial": "淵（ふち）は川の水が深くなるところ。伝承の舞台となる自然の地形を知ると、その話がどこに結びつけられてきたかが分かります。大蛇の実在や怪異を示す記録ではありません。安全のため、川辺や通行が制限されている場所には近づかずに調べよう。"
+      },
+      "valueSha256": "dfc0d12c778601d9c72e67d890a56e7d11e0911ce8952597ffb58c741d4fc0e2",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "title": "いよ観ネット「湧ヶ淵」",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P06-lead",
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "type": "lead",
+      "articleRevisionSha256": "d7f82314646bb8293f351c18debac0ab5039a850798932046e05db2f87172d28",
+      "usedFile": "articles.json",
+      "value": "川の流れが深いところでは、水面の下が見えないことがあるね。松山の湧ヶ淵には大蛇をめぐる伝説が伝わります。",
+      "valueSha256": "c20b256654f14cc83d56e84a524c483aa2a5f820dedf97882295e76f8c615273",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "title": "いよ観ネット「湧ヶ淵」",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P06-quiz",
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "type": "quiz",
+      "articleRevisionSha256": "d7f82314646bb8293f351c18debac0ab5039a850798932046e05db2f87172d28",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "湧ヶ淵がある川は？",
+        "choices": [
+          "石手川",
+          "肱川",
+          "重信川"
+        ],
+        "answer": "石手川",
+        "claimIds": [
+          "P06-F01"
+        ]
+      },
+      "valueSha256": "425549e0107bde9f5107fa099c6f68b7c39379435709f2c77339c80bb5d53391",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "title": "いよ観ネット「湧ヶ淵」",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P06-mission",
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "type": "mission",
+      "articleRevisionSha256": "d7f82314646bb8293f351c18debac0ab5039a850798932046e05db2f87172d28",
+      "usedFile": "articles.json",
+      "value": "地名の『淵』の意味を国語辞典で調べ、資料と一緒にノートへ書こう。",
+      "valueSha256": "6c4bb9fee74d9e63a611ca0e203808071828ca4e15faa33c6495ed9a9dce62bf",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "title": "いよ観ネット「湧ヶ淵」",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P06-location",
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "type": "location",
+      "articleRevisionSha256": "d7f82314646bb8293f351c18debac0ab5039a850798932046e05db2f87172d28",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38201"
+        ],
+        "municipalities": [
+          "松山市"
+        ],
+        "historicalPlace": "湧ヶ淵",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-matsuyama-yugafuchi-1"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "6bc96000901e55f9c9a72bfe07764c1964cdd0c9d436370300f37a8942045050",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "title": "いよ観ネット「湧ヶ淵」",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P06-image",
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "type": "image",
+      "articleRevisionSha256": "d7f82314646bb8293f351c18debac0ab5039a850798932046e05db2f87172d28",
+      "usedFile": "images/P06.webp",
+      "value": {
+        "path": "images/P06.webp",
+        "sha256": "46b323a4b36d49138279831482f7649bd1d745d209273015947082c85d7ef457",
+        "bytes": 208662,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "1c02543c492a8db1512cd81aa83c6d18cb2a368d058307e28f04f181dc69cea4",
+      "actualFileSha256": "46b323a4b36d49138279831482f7649bd1d745d209273015947082c85d7ef457",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P06-image-caption",
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "type": "image-caption",
+      "articleRevisionSha256": "d7f82314646bb8293f351c18debac0ab5039a850798932046e05db2f87172d28",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "木々に囲まれた深い緑の淵と、奥の岩の間から流れ落ちる水。水面に長く曲がる影が見える。",
+        "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。"
+      },
+      "valueSha256": "ce5d6d353419f4ecf2d8b8b1493092d891d2f706410b5409db255c04b7a3cbfd",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P07-body",
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "type": "body",
+      "articleRevisionSha256": "501478b08cfaa70da489a51a0851bf94c7bddf52d59622845f79a921ba30548c",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P07-F01",
+            "text": "『愛媛県史』には旧宮窪町の鯛崎鼻の石地蔵とクジラを結びつける伝承が記録されています。"
+          },
+          {
+            "claimId": "P07-F02",
+            "text": "県史の記録ではクジラの行動を地蔵への感謝と考えた地域の語りが紹介されています。"
+          },
+          {
+            "claimId": "P07-F03",
+            "text": "今治市は鯛崎島に地蔵が安置されていると記し、伝承を題材とした現代アニメの制作を紹介しています。"
+          }
+        ],
+        "editorial": "地蔵（じぞう）は人々を助け守る仏として親しまれてきました。海の動物に土地の信仰が結びつくところが、この記録の面白さです。現在作られたアニメと昔の伝承は同じものではないので、出典を見分けよう。海辺の調査は資料で行い、島への立入は求めません。"
+      },
+      "valueSha256": "5a857ed02030dfa0e89639e22407ec77805eb117918525e1ea0c4c4546e6ffea",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-imabari-taizakihana-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L106",
+            "L106"
+          ]
+        },
+        {
+          "id": "source-imabari-taizakihana-2",
+          "title": "今治市・鯛崎島の地蔵",
+          "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "locator": [
+            "文化振興課本文 L20"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P07-lead",
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "type": "lead",
+      "articleRevisionSha256": "501478b08cfaa70da489a51a0851bf94c7bddf52d59622845f79a921ba30548c",
+      "usedFile": "articles.json",
+      "value": "海を泳ぐクジラと、島の地蔵。宮窪には、この二つを結びつけた話が残っています。",
+      "valueSha256": "c7de833346bbc71aff382654a1edfb8cde4141c31a528336ae2cec5ad1866810",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-imabari-taizakihana-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L106",
+            "L106"
+          ]
+        },
+        {
+          "id": "source-imabari-taizakihana-2",
+          "title": "今治市・鯛崎島の地蔵",
+          "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "locator": [
+            "文化振興課本文 L20"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P07-quiz",
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "type": "quiz",
+      "articleRevisionSha256": "501478b08cfaa70da489a51a0851bf94c7bddf52d59622845f79a921ba30548c",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "この話に登場する海の動物は？",
+        "choices": [
+          "クジラ",
+          "カメ",
+          "タコ"
+        ],
+        "answer": "クジラ",
+        "claimIds": [
+          "P07-F01",
+          "P07-F02"
+        ]
+      },
+      "valueSha256": "761bc394aa530ba666060c3872cd0cea08a99ca82fd9b4d83eab6992e3e3e361",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-imabari-taizakihana-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L106",
+            "L106"
+          ]
+        },
+        {
+          "id": "source-imabari-taizakihana-2",
+          "title": "今治市・鯛崎島の地蔵",
+          "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "locator": [
+            "文化振興課本文 L20"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P07-mission",
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "type": "mission",
+      "articleRevisionSha256": "501478b08cfaa70da489a51a0851bf94c7bddf52d59622845f79a921ba30548c",
+      "usedFile": "articles.json",
+      "value": "県史の記録と市の現代アニメ紹介ページの役割の違いを説明してみよう。",
+      "valueSha256": "3436275a4dc052655223c1f1e83c3d171377df5e8563b8d22d3063e38f3987a0",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-imabari-taizakihana-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L106",
+            "L106"
+          ]
+        },
+        {
+          "id": "source-imabari-taizakihana-2",
+          "title": "今治市・鯛崎島の地蔵",
+          "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "locator": [
+            "文化振興課本文 L20"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P07-location",
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "type": "location",
+      "articleRevisionSha256": "501478b08cfaa70da489a51a0851bf94c7bddf52d59622845f79a921ba30548c",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38202"
+        ],
+        "municipalities": [
+          "今治市"
+        ],
+        "historicalPlace": "旧宮窪町鯛崎鼻",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-imabari-taizakihana-1",
+          "source-imabari-taizakihana-2"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "851c3b2d9dd4441a50633fd64f64fc332007f1b47c6c9c2ddf8c2961789b2cc2",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-imabari-taizakihana-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L106",
+            "L106"
+          ]
+        },
+        {
+          "id": "source-imabari-taizakihana-2",
+          "title": "今治市・鯛崎島の地蔵",
+          "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "locator": [
+            "文化振興課本文 L20"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P07-image",
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "type": "image",
+      "articleRevisionSha256": "501478b08cfaa70da489a51a0851bf94c7bddf52d59622845f79a921ba30548c",
+      "usedFile": "images/P07.webp",
+      "value": {
+        "path": "images/P07.webp",
+        "sha256": "b20ed792eefc13c9584a6704b34fdfd3691f0c70037cffc2d0cba3189961cb38",
+        "bytes": 235596,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "d092c5ac0c0974baaeeae99e9f4da60101fd5eab96100679371a62b8039107c1",
+      "actualFileSha256": "b20ed792eefc13c9584a6704b34fdfd3691f0c70037cffc2d0cba3189961cb38",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P07-image-caption",
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "type": "image-caption",
+      "articleRevisionSha256": "501478b08cfaa70da489a51a0851bf94c7bddf52d59622845f79a921ba30548c",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "海辺の岩場の左に笠をかぶった小さな地蔵の像が立ち、遠い海面に鯨のような影が浮かぶ。",
+        "caption": "伝承をもとにしたAI創作イラストです。現存する石像の形や現地の景観を再現したものではありません。"
+      },
+      "valueSha256": "5a5cb453207e7bfa7ef9c6a2d90d398bf692bcabab6f8266be56dc05d60d11e7",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P08-body",
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "type": "body",
+      "articleRevisionSha256": "0965e3bdb92cdb4be4372cf6445cfb0e5c868cdbd3649f2a6761b954427f8e4c",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P08-F01",
+            "text": "県観光サイトは新居浜市の一宮神社の大木の一つを一番楠と紹介しています。"
+          },
+          {
+            "claimId": "P08-F02",
+            "text": "同サイトでは一番楠が小女郎狸の伝承と結びつき、根元には祠があると説明されています。"
+          }
+        ],
+        "editorial": "楠（くす）は木の名前、祠（ほこら）は神などをまつる小さな建物です。伝承の主人公だけでなく、地域の目印となる木や建物も調べると、物語がどの場所で伝えられているかが見えてきます。"
+      },
+      "valueSha256": "1755ab9963f92ef28f324c327cb4210655fc4582bd6d381d54322733f3c7437a",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-niihama-kojoro-2",
+          "title": "いよ観ネット「一宮神社」",
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P08-lead",
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "type": "lead",
+      "articleRevisionSha256": "0965e3bdb92cdb4be4372cf6445cfb0e5c868cdbd3649f2a6761b954427f8e4c",
+      "usedFile": "articles.json",
+      "value": "太い木の根元には、何があるのかな。新居浜の一宮神社には、狸の伝承と結びついた大きな木が紹介されています。",
+      "valueSha256": "2178e89746bf790224b0dd4a20037a3ed873f2ceb28561fb1d2d6098c6343646",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-niihama-kojoro-2",
+          "title": "いよ観ネット「一宮神社」",
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P08-quiz",
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "type": "quiz",
+      "articleRevisionSha256": "0965e3bdb92cdb4be4372cf6445cfb0e5c868cdbd3649f2a6761b954427f8e4c",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "小女郎狸と結びつく木の呼び名は？",
+        "choices": [
+          "一番楠",
+          "大松",
+          "五本杉"
+        ],
+        "answer": "一番楠",
+        "claimIds": [
+          "P08-F01",
+          "P08-F02"
+        ]
+      },
+      "valueSha256": "a986dfbee67999a8f2065b5c57c0db60c80fa3dae85d02d676a368c4f2de7851",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-niihama-kojoro-2",
+          "title": "いよ観ネット「一宮神社」",
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P08-mission",
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "type": "mission",
+      "articleRevisionSha256": "0965e3bdb92cdb4be4372cf6445cfb0e5c868cdbd3649f2a6761b954427f8e4c",
+      "usedFile": "articles.json",
+      "value": "出典の中から木と祠の説明を探し、資料名と一緒にメモしよう。",
+      "valueSha256": "1fefc73570e733fad45d6a627bb72b72c75b31797684e10a9de97183726461db",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-niihama-kojoro-2",
+          "title": "いよ観ネット「一宮神社」",
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P08-location",
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "type": "location",
+      "articleRevisionSha256": "0965e3bdb92cdb4be4372cf6445cfb0e5c868cdbd3649f2a6761b954427f8e4c",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38205"
+        ],
+        "municipalities": [
+          "新居浜市"
+        ],
+        "historicalPlace": "一宮神社",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-niihama-kojoro-2"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "c7c8de870fc17dadc2979e2db69c759548c346ceea30522171dfbe3659f92d52",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-niihama-kojoro-2",
+          "title": "いよ観ネット「一宮神社」",
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "locator": [
+            "本文 L52"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P08-image",
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "type": "image",
+      "articleRevisionSha256": "0965e3bdb92cdb4be4372cf6445cfb0e5c868cdbd3649f2a6761b954427f8e4c",
+      "usedFile": "images/P08.webp",
+      "value": {
+        "path": "images/P08.webp",
+        "sha256": "acf74571592ae6821ce55980a9eef7a3513b041ebc4bcd167a9b003e8353c556",
+        "bytes": 222692,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "b3e96deff90e121166ee17364592f055dfc67e29b7a1d86ca4500a9f658406b3",
+      "actualFileSha256": "acf74571592ae6821ce55980a9eef7a3513b041ebc4bcd167a9b003e8353c556",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P08-image-caption",
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "type": "image-caption",
+      "articleRevisionSha256": "0965e3bdb92cdb4be4372cf6445cfb0e5c868cdbd3649f2a6761b954427f8e4c",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "太い木の根の前に笠をかぶった狸が座り、右奥に小さな社がある。",
+        "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。"
+      },
+      "valueSha256": "7b4061400eb0e8f5c3def823c593cfc4a4687bcf66f36628c25205c3d4db32e4",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P09-body",
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "type": "body",
+      "articleRevisionSha256": "e27b1514c8bcb56e883c37b3f9fddea46aef6fe9b20904f2c4653536d3cf7107",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P09-F01",
+            "text": "西条市の民話集は喜左衛門狸を大喜味神社の狸として紹介しています。"
+          },
+          {
+            "claimId": "P09-F02",
+            "text": "同資料には新居浜の小女郎狸と屋島の禿狸の名前も登場します。"
+          }
+        ],
+        "editorial": "狸の名前が同じ資料に並んでいても、それだけで同じ場所の伝承にはなりません。名前・土地・記録を一組にして見比べます。伝承の中の知恵やいたずらを読むのと、本物の動物を観察するのは別の学習です。"
+      },
+      "valueSha256": "56d151dce594d53df29e96b48e8deba9f2dd2e7030cd03804e74ddaf4da1cc49",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-kizaemon-2",
+          "title": "喜左衛門狸",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "locator": [
+            "民話本文 L148"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P09-lead",
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "type": "lead",
+      "articleRevisionSha256": "e27b1514c8bcb56e883c37b3f9fddea46aef6fe9b20904f2c4653536d3cf7107",
+      "usedFile": "articles.json",
+      "value": "地域ごとに名前を持つ化け狸がいることを知っている？　西条には喜左衛門狸という名の記録があります。",
+      "valueSha256": "d105677a75ec33282c37f4037a1123fb643c212ddf507ad8b2352f4035de4e35",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-kizaemon-2",
+          "title": "喜左衛門狸",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "locator": [
+            "民話本文 L148"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P09-quiz",
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "type": "quiz",
+      "articleRevisionSha256": "e27b1514c8bcb56e883c37b3f9fddea46aef6fe9b20904f2c4653536d3cf7107",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "西条市の民話で喜左衛門と結びつく神社は？",
+        "choices": [
+          "大喜味神社",
+          "一宮神社",
+          "若宮神社"
+        ],
+        "answer": "大喜味神社",
+        "claimIds": [
+          "P09-F01"
+        ]
+      },
+      "valueSha256": "75dfecb5bab3b7b5bf00bd4b8ffe6cbf374b8b2b3653b6ba753e446612f8345d",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-kizaemon-2",
+          "title": "喜左衛門狸",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "locator": [
+            "民話本文 L148"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P09-mission",
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "type": "mission",
+      "articleRevisionSha256": "e27b1514c8bcb56e883c37b3f9fddea46aef6fe9b20904f2c4653536d3cf7107",
+      "usedFile": "articles.json",
+      "value": "西条・新居浜・屋島の狸の名を、資料に書かれた場所と組み合わせよう。",
+      "valueSha256": "a2c22d96fe3dd5e56ab5d018309bcd07b8668476a186288c0df034ab4d67f64a",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-kizaemon-2",
+          "title": "喜左衛門狸",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "locator": [
+            "民話本文 L148"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P09-location",
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "type": "location",
+      "articleRevisionSha256": "e27b1514c8bcb56e883c37b3f9fddea46aef6fe9b20904f2c4653536d3cf7107",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38206"
+        ],
+        "municipalities": [
+          "西条市"
+        ],
+        "historicalPlace": "大喜味神社",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-saijo-kizaemon-2"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "6a8f6ce023eaaf6bce85eb59448bb8f3128ce362a515b561b365d8255851b3b7",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-kizaemon-2",
+          "title": "喜左衛門狸",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "locator": [
+            "民話本文 L148"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P09-image",
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "type": "image",
+      "articleRevisionSha256": "e27b1514c8bcb56e883c37b3f9fddea46aef6fe9b20904f2c4653536d3cf7107",
+      "usedFile": "images/P09.webp",
+      "value": {
+        "path": "images/P09.webp",
+        "sha256": "aa9c1c78a3586da67d4a04555e511fae53d3e0dab3d2ffbcdd2e379afea94d5d",
+        "bytes": 260856,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "96e082c550d4634c04526b27b6d1f2584715e7c690b1a3ea3d5b17d29d32a23f",
+      "actualFileSha256": "aa9c1c78a3586da67d4a04555e511fae53d3e0dab3d2ffbcdd2e379afea94d5d",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P09-image-caption",
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "type": "image-caption",
+      "articleRevisionSha256": "e27b1514c8bcb56e883c37b3f9fddea46aef6fe9b20904f2c4653536d3cf7107",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "笠と衣を身につけた狸が石段の手前で立ち、背後に鳥居や社、右に石灯籠がある。",
+        "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。"
+      },
+      "valueSha256": "2adcb18487af22dad0f3653d8ef6dfec71b16ac8220ff9a5c7f3a9db18fa371f",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P10-body",
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "type": "body",
+      "articleRevisionSha256": "44d08bb5b1c010d0f1dc6b08d3ac5e4478494f00206b0d7a467a88f053ebb4bb",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P10-F01",
+            "text": "西条市の民話に、丹原の地蔵を彫る弘法大師と天邪鬼が登場します。"
+          },
+          {
+            "claimId": "P10-F02",
+            "text": "市の地域資料は四尾山の麓の正善寺の地蔵を紹介し、伝承の木を楠と表記します。"
+          },
+          {
+            "claimId": "P10-F03",
+            "text": "市の民話にも楠と記され、右耳に関する伝承が紹介されています。"
+          }
+        ],
+        "editorial": "弘法大師（こうぼうだいし）は空海を指す呼び名です。天邪鬼（あまのじゃく）は人に逆らう鬼として語られます。二つの市資料では楠と書いていますが、物語の木の種類と実際の仏像の材質は別のことなので断定しません。病気を治す方法としても紹介しません。"
+      },
+      "valueSha256": "8cb3fea8237c588d2c5f8947c8cfebc684daa2a576417a3ceabb5f1db3fb15b9",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ikigi-1",
+          "title": "生木のお地蔵さん",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "locator": [
+            "本文 L150–152"
+          ]
+        },
+        {
+          "id": "source-saijo-ikigi-2",
+          "title": "丹原東中学校区 地域資料",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "locator": [
+            "PDF 5頁目（印刷80頁）「10 おしぶの森（生木地蔵）」"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P10-lead",
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "type": "lead",
+      "articleRevisionSha256": "44d08bb5b1c010d0f1dc6b08d3ac5e4478494f00206b0d7a467a88f053ebb4bb",
+      "usedFile": "articles.json",
+      "value": "仏像の耳の形にも、物語があるとしたら？　西条の生木のお地蔵さんは、その姿に結びつく話を持っています。",
+      "valueSha256": "32de584a59602709adb4ef1db66dfa99d3dca316626b8e1641bff87b8b9cef7f",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ikigi-1",
+          "title": "生木のお地蔵さん",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "locator": [
+            "本文 L150–152"
+          ]
+        },
+        {
+          "id": "source-saijo-ikigi-2",
+          "title": "丹原東中学校区 地域資料",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "locator": [
+            "PDF 5頁目（印刷80頁）「10 おしぶの森（生木地蔵）」"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P10-quiz",
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "type": "quiz",
+      "articleRevisionSha256": "44d08bb5b1c010d0f1dc6b08d3ac5e4478494f00206b0d7a467a88f053ebb4bb",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "地蔵の話に登場する鬼は？",
+        "choices": [
+          "天邪鬼",
+          "牛鬼",
+          "雪女"
+        ],
+        "answer": "天邪鬼",
+        "claimIds": [
+          "P10-F01"
+        ]
+      },
+      "valueSha256": "bc0a892289767713d0b465f5b77212f9222f16f90ce01fd172a758b97d54dc31",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ikigi-1",
+          "title": "生木のお地蔵さん",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "locator": [
+            "本文 L150–152"
+          ]
+        },
+        {
+          "id": "source-saijo-ikigi-2",
+          "title": "丹原東中学校区 地域資料",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "locator": [
+            "PDF 5頁目（印刷80頁）「10 おしぶの森（生木地蔵）」"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P10-mission",
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "type": "mission",
+      "articleRevisionSha256": "44d08bb5b1c010d0f1dc6b08d3ac5e4478494f00206b0d7a467a88f053ebb4bb",
+      "usedFile": "articles.json",
+      "value": "二つの資料を読み、木について書かれた字が一致するか確かめよう。",
+      "valueSha256": "f0a19e2439c33b1de678311f1a6ebf714ac02e93770bebfb5c4c63c9f859ae42",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ikigi-1",
+          "title": "生木のお地蔵さん",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "locator": [
+            "本文 L150–152"
+          ]
+        },
+        {
+          "id": "source-saijo-ikigi-2",
+          "title": "丹原東中学校区 地域資料",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "locator": [
+            "PDF 5頁目（印刷80頁）「10 おしぶの森（生木地蔵）」"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P10-location",
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "type": "location",
+      "articleRevisionSha256": "44d08bb5b1c010d0f1dc6b08d3ac5e4478494f00206b0d7a467a88f053ebb4bb",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38206"
+        ],
+        "municipalities": [
+          "西条市"
+        ],
+        "historicalPlace": "丹原・四尾山麓 生木山正善寺",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-saijo-ikigi-1",
+          "source-saijo-ikigi-2"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "c71462163c34ff3b895ead1fb65061203e20703262c13c8e1db0a9f85a73263c",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ikigi-1",
+          "title": "生木のお地蔵さん",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "locator": [
+            "本文 L150–152"
+          ]
+        },
+        {
+          "id": "source-saijo-ikigi-2",
+          "title": "丹原東中学校区 地域資料",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "locator": [
+            "PDF 5頁目（印刷80頁）「10 おしぶの森（生木地蔵）」"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P10-image",
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "type": "image",
+      "articleRevisionSha256": "44d08bb5b1c010d0f1dc6b08d3ac5e4478494f00206b0d7a467a88f053ebb4bb",
+      "usedFile": "images/P10.webp",
+      "value": {
+        "path": "images/P10.webp",
+        "sha256": "91f5a5af936c9f7e4b2a13d098ffda99cf8442150b4ddf34ec28cafc39cd1b93",
+        "bytes": 214924,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "9d7072b759b86474b73a2b527423e3ffee2997b878ae023f1e5499000319e635",
+      "actualFileSha256": "91f5a5af936c9f7e4b2a13d098ffda99cf8442150b4ddf34ec28cafc39cd1b93",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P10-image-caption",
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "type": "image-caption",
+      "articleRevisionSha256": "44d08bb5b1c010d0f1dc6b08d3ac5e4478494f00206b0d7a467a88f053ebb4bb",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "木の作業台に笑顔の地蔵像があり、右奥に小さな人物、左に灯りがある。",
+        "caption": "伝承をもとにしたAI創作イラストです。像の実際の形や材質、制作の歴史を再現したものではありません。"
+      },
+      "valueSha256": "971e189cb2d929b23871d08ef56a0ec8568ce136969be07aac189417d787f98f",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P11-body",
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "type": "body",
+      "articleRevisionSha256": "bd4883c715053c333af8a589353744ad747c600972d81d9a55e394f2eecdb480",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P11-F01",
+            "text": "西条市のヤゲ谷の民話は、峯から千原へ向かう道に出る化け猫を題材にしています。"
+          },
+          {
+            "claimId": "P11-F02",
+            "text": "同民話の題名はヤゲ谷の化猫退治です。"
+          }
+        ],
+        "editorial": "民話では動物が人間にない力を持つことがありますが、実際の猫を恐れたり傷つけたりする理由にはなりません。道の名前を記録で確認することで、昔の暮らしと伝承とのつながりを調べられます。"
+      },
+      "valueSha256": "70c0876077cf96ad6101433fde1d1f43e485a4d4284845af3b4071497582c139",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-yagedani-1",
+          "title": "ヤゲ谷の化猫退治",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "locator": [
+            "本文 L150",
+            "ページ題名・本文"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P11-lead",
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "type": "lead",
+      "articleRevisionSha256": "bd4883c715053c333af8a589353744ad747c600972d81d9a55e394f2eecdb480",
+      "usedFile": "articles.json",
+      "value": "曲がりくねった道の先にはどんな物語が待っている？　西条のヤゲ谷で語られるのは化け猫の話です。",
+      "valueSha256": "6594694911f8a4ec0f994abafbd19c41d3ff4d931b4ee7393a1c0a76124230a5",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-yagedani-1",
+          "title": "ヤゲ谷の化猫退治",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "locator": [
+            "本文 L150",
+            "ページ題名・本文"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P11-quiz",
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "type": "quiz",
+      "articleRevisionSha256": "bd4883c715053c333af8a589353744ad747c600972d81d9a55e394f2eecdb480",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "ヤゲ谷の民話の動物は？",
+        "choices": [
+          "猫",
+          "猿",
+          "狐"
+        ],
+        "answer": "猫",
+        "claimIds": [
+          "P11-F01",
+          "P11-F02"
+        ]
+      },
+      "valueSha256": "ec75a83ddfdcad6538a96116e82717a6156adad4ee12faf8bfb72419943e3dd6",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-yagedani-1",
+          "title": "ヤゲ谷の化猫退治",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "locator": [
+            "本文 L150",
+            "ページ題名・本文"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P11-mission",
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "type": "mission",
+      "articleRevisionSha256": "bd4883c715053c333af8a589353744ad747c600972d81d9a55e394f2eecdb480",
+      "usedFile": "articles.json",
+      "value": "市の民話ページの題名と二つの地名をノートに書こう。夜道を歩く必要はありません。",
+      "valueSha256": "e87131ff085b0da2ee84d486975c82bd02b7d172cb5906695445b83c5de183b4",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-yagedani-1",
+          "title": "ヤゲ谷の化猫退治",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "locator": [
+            "本文 L150",
+            "ページ題名・本文"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P11-location",
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "type": "location",
+      "articleRevisionSha256": "bd4883c715053c333af8a589353744ad747c600972d81d9a55e394f2eecdb480",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38206"
+        ],
+        "municipalities": [
+          "西条市"
+        ],
+        "historicalPlace": "峯〜千原",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-saijo-yagedani-1"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "623c6ed4f47916143651197d42eada910c7669a8143d623bde805b962d5bdc8a",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-yagedani-1",
+          "title": "ヤゲ谷の化猫退治",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "locator": [
+            "本文 L150",
+            "ページ題名・本文"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P11-image",
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "type": "image",
+      "articleRevisionSha256": "bd4883c715053c333af8a589353744ad747c600972d81d9a55e394f2eecdb480",
+      "usedFile": "images/P11.webp",
+      "value": {
+        "path": "images/P11.webp",
+        "sha256": "922963fec0f9bdca6a42ffa2b508f42e7a497ba6be623f5cddf347eccdbad8d1",
+        "bytes": 235836,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "8daffc9b1b802c070f71f8c1579a03cb63db24669d8e119954b7af2b48da573d",
+      "actualFileSha256": "922963fec0f9bdca6a42ffa2b508f42e7a497ba6be623f5cddf347eccdbad8d1",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P11-image-caption",
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "type": "image-caption",
+      "articleRevisionSha256": "bd4883c715053c333af8a589353744ad747c600972d81d9a55e394f2eecdb480",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "木々の間の道に黒と茶色の猫が座り、右側に鉄瓶のような器と石灯籠がある。",
+        "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。"
+      },
+      "valueSha256": "81f6751f61d44b1b2ec54042344710204e1f03f20c956bc261e8c49ca8e21f05",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P12-body",
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "type": "body",
+      "articleRevisionSha256": "c229b4afab369c4eccb2c76ac5b8ebed187d0ebcc8702b33545d321e87901a83",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P12-F01",
+            "text": "西条市の民話集には桑村の畑と絵馬堂を結びつける話が収録されています。"
+          },
+          {
+            "claimId": "P12-F02",
+            "text": "その民話では、絵馬の中の馬が怪異の題材になっています。"
+          }
+        ],
+        "editorial": "絵馬（えま）は願いを書いたり絵を描いたりして神社などに納めるもの。物語の中で絵が動くことと、実際の絵馬が現在どこにあるかは違う問題です。畑と絵馬が一緒に登場する点が地域の暮らしを考える手がかりになります。"
+      },
+      "valueSha256": "13a9f12dcf4a5639ce82f4049e6b4e53f1f52c408178a582d06c46593d6033df",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ema-1",
+          "title": "手綱を付けられた絵馬",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "locator": [
+            "本文 L148–149",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P12-lead",
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "type": "lead",
+      "articleRevisionSha256": "c229b4afab369c4eccb2c76ac5b8ebed187d0ebcc8702b33545d321e87901a83",
+      "usedFile": "articles.json",
+      "value": "神社で見かける絵馬に、馬の絵が描いてあることがあるね。西条の桑村では、その馬をめぐる不思議な話が伝わります。",
+      "valueSha256": "c560741619a00a95a2b5ca6821942f04de0f172e70fc0dccf13827a11bef7bc2",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ema-1",
+          "title": "手綱を付けられた絵馬",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "locator": [
+            "本文 L148–149",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P12-quiz",
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "type": "quiz",
+      "articleRevisionSha256": "c229b4afab369c4eccb2c76ac5b8ebed187d0ebcc8702b33545d321e87901a83",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "桑村の話に出る絵馬に描かれる動物は？",
+        "choices": [
+          "馬",
+          "犬",
+          "竜"
+        ],
+        "answer": "馬",
+        "claimIds": [
+          "P12-F01",
+          "P12-F02"
+        ]
+      },
+      "valueSha256": "137ed5c9d38ae5ba497bf8a40681919e2fda495f6643700ed2db41ae6cfa9c64",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ema-1",
+          "title": "手綱を付けられた絵馬",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "locator": [
+            "本文 L148–149",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P12-mission",
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "type": "mission",
+      "articleRevisionSha256": "c229b4afab369c4eccb2c76ac5b8ebed187d0ebcc8702b33545d321e87901a83",
+      "usedFile": "articles.json",
+      "value": "願いを書いた板を想像し、絵馬の馬を自分の絵で描いてみよう。現物の絵を写す必要はありません。",
+      "valueSha256": "87f031ff5f5811b600194a96665cc6a9313d54e89f969fe8b05f7dde102254b8",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ema-1",
+          "title": "手綱を付けられた絵馬",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "locator": [
+            "本文 L148–149",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P12-location",
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "type": "location",
+      "articleRevisionSha256": "c229b4afab369c4eccb2c76ac5b8ebed187d0ebcc8702b33545d321e87901a83",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38206"
+        ],
+        "municipalities": [
+          "西条市"
+        ],
+        "historicalPlace": "桑村",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-saijo-ema-1"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "562e65f8cb05238ac6242c8f4de9026b8b7d6f679a95f4d9610fcaeba3ba6116",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ema-1",
+          "title": "手綱を付けられた絵馬",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "locator": [
+            "本文 L148–149",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P12-image",
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "type": "image",
+      "articleRevisionSha256": "c229b4afab369c4eccb2c76ac5b8ebed187d0ebcc8702b33545d321e87901a83",
+      "usedFile": "images/P12.webp",
+      "value": {
+        "path": "images/P12.webp",
+        "sha256": "bb546d4d418959c91f78e3264a081d146127a08ba94cc3d052c750cc1e27f74f",
+        "bytes": 202652,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "cdd71c2867b48d64a8dd28a4794bbf2b6d0ac3c899f9317dffcbb1a2a2aaa8a8",
+      "actualFileSha256": "bb546d4d418959c91f78e3264a081d146127a08ba94cc3d052c750cc1e27f74f",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P12-image-caption",
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "type": "image-caption",
+      "articleRevisionSha256": "c229b4afab369c4eccb2c76ac5b8ebed187d0ebcc8702b33545d321e87901a83",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "建物の軒下に馬を描いた木の絵馬が掛かり、赤い紐が垂れている。右奥に田畑が広がる。",
+        "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。"
+      },
+      "valueSha256": "1f8151aa4e7d14f8af09c2fb561f1f5d90370458aa22aaac9099c24f438541ef",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P13-body",
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "type": "body",
+      "articleRevisionSha256": "d28d09b945396fa22e77dca53c770054fbb9c707c9e89bd741726b3fe981bfff",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P13-F01",
+            "text": "西条市の民話には国安にひょうたんの形にちなむ名前の池が登場します。"
+          },
+          {
+            "claimId": "P13-F02",
+            "text": "そこでは池の大きなカエルと森の大きなヘビ、おのおのに結びつく塚が語られています。"
+          }
+        ],
+        "editorial": "ひょうたんは真ん中がくびれた形の実です。池の形、動物、塚という三つの手がかりを比べると、この物語が土地と結びついていることが分かります。塚（つか）は土や石を盛った場所などを指します。実際の池・塚の現況は未確認です。"
+      },
+      "valueSha256": "3729e4bb9ed7ac95d849827e1e276922fa83d60ff15fccaead7650e1659c4933",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "title": "ひょうたん池の伝説",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "locator": [
+            "本文 L148",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P13-lead",
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "type": "lead",
+      "articleRevisionSha256": "d28d09b945396fa22e77dca53c770054fbb9c707c9e89bd741726b3fe981bfff",
+      "usedFile": "articles.json",
+      "value": "上から見た池に名前をつけるなら、どんな形に見えるかな？　国安の民話にはひょうたん池と二種類の動物が出てきます。",
+      "valueSha256": "1c04acec9265296d4c59b0f7643892b30813ef7ac5fd7bb77250081d59fabf89",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "title": "ひょうたん池の伝説",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "locator": [
+            "本文 L148",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P13-quiz",
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "type": "quiz",
+      "articleRevisionSha256": "d28d09b945396fa22e77dca53c770054fbb9c707c9e89bd741726b3fe981bfff",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "ひょうたん池の話に出る動物の組み合わせは？",
+        "choices": [
+          "カエルとヘビ",
+          "クジラとカメ",
+          "猫と狸"
+        ],
+        "answer": "カエルとヘビ",
+        "claimIds": [
+          "P13-F01",
+          "P13-F02"
+        ]
+      },
+      "valueSha256": "4cc8c2021c97682a758a2d64b522ca3b8ac90f85bce14807c90618e87e32895f",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "title": "ひょうたん池の伝説",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "locator": [
+            "本文 L148",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P13-mission",
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "type": "mission",
+      "articleRevisionSha256": "d28d09b945396fa22e77dca53c770054fbb9c707c9e89bd741726b3fe981bfff",
+      "usedFile": "articles.json",
+      "value": "ひょうたん形を紙に描き、民話に出てくる二つの動物の名前を書こう。",
+      "valueSha256": "b6f58497469f998cd1b268645dd5f601576b412639ff92031bc085ebd5c94650",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "title": "ひょうたん池の伝説",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "locator": [
+            "本文 L148",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P13-location",
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "type": "location",
+      "articleRevisionSha256": "d28d09b945396fa22e77dca53c770054fbb9c707c9e89bd741726b3fe981bfff",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38206"
+        ],
+        "municipalities": [
+          "西条市"
+        ],
+        "historicalPlace": "国安",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-saijo-hyotan-1"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "71de1bd8b64be520bd905ceca3e0171052470b6cdeba0a67563596e98144af1b",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "title": "ひょうたん池の伝説",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "locator": [
+            "本文 L148",
+            "本文 L149"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P13-image",
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "type": "image",
+      "articleRevisionSha256": "d28d09b945396fa22e77dca53c770054fbb9c707c9e89bd741726b3fe981bfff",
+      "usedFile": "images/P13.webp",
+      "value": {
+        "path": "images/P13.webp",
+        "sha256": "65adb6e25c55df64c421610134f727eb75f76d7b7032c80c72349731e4ac4341",
+        "bytes": 221264,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "6a7b60249465239daab76af93199943bac5de939c29812aebdbe8e1927cfd17c",
+      "actualFileSha256": "65adb6e25c55df64c421610134f727eb75f76d7b7032c80c72349731e4ac4341",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P13-image-caption",
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "type": "image-caption",
+      "articleRevisionSha256": "d28d09b945396fa22e77dca53c770054fbb9c707c9e89bd741726b3fe981bfff",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "田畑と木々に囲まれた池の岸に蛙が座り、池には葉が浮かぶ。",
+        "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。"
+      },
+      "valueSha256": "ae2eb6ec67849252b4c74abdbc43970314215b5d146da409f8dbc4a8672d3a1c",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P14-body",
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "type": "body",
+      "articleRevisionSha256": "0e3213b86cb52f3fd1f643f3290ade825ce1d4258fb8c7df2f45de30f2be4d96",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P14-F01",
+            "text": "県公式観光サイトは久万高原町沢渡の赤蔵ヶ池に鵺の伝承があると紹介しています。"
+          },
+          {
+            "claimId": "P14-F02",
+            "text": "同サイトが紹介する鵺には複数の動物の特徴があり、トラに似た手足が挙げられています。"
+          },
+          {
+            "claimId": "P14-F03",
+            "text": "同サイトは池の水が農業に使われることも説明しています。"
+          },
+          {
+            "claimId": "P14-F04",
+            "text": "県の観光記事は赤蔵ヶ池の読みを「あぞがいけ」と掲載しています。"
+          }
+        ],
+        "editorial": "鵺（ぬえ）は不思議な姿で語られることがある怪異です。池の資料を読むときには、現実の水の利用と物語に登場する生き物を分けよう。ほかの地域の鵺の説明を勝手にここへ当てはめません。池の近くに行かずに学ぶことができます。"
+      },
+      "valueSha256": "f87e5cfc12c3cceca717a11b9c09bbeabea5ab80e696785c33cbcd705bcb20b6",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "title": "いよ観ネット「赤蔵ヶ池」",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "locator": [
+            "本文・所在地 L48, 基本情報",
+            "本文 L48"
+          ]
+        },
+        {
+          "id": "source-kumakogen-nue-reading-rc28",
+          "title": "いよ観ネット「冬の赤蔵ヶ池（あぞがいけ）」",
+          "url": "https://www.iyokannet.jp/blog/199",
+          "locator": [
+            "記事タイトル"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P14-lead",
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "type": "lead",
+      "articleRevisionSha256": "0e3213b86cb52f3fd1f643f3290ade825ce1d4258fb8c7df2f45de30f2be4d96",
+      "usedFile": "articles.json",
+      "value": "一つの体にいくつもの動物の特徴がある怪異。久万高原の赤蔵ヶ池（あぞがいけ）には鵺の名前が伝わります。",
+      "valueSha256": "8c849a775ff09c8f213d749da95eac6caec376bb5e91d7a8d15ed110c85d2e7b",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "title": "いよ観ネット「赤蔵ヶ池」",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "locator": [
+            "本文・所在地 L48, 基本情報",
+            "本文 L48"
+          ]
+        },
+        {
+          "id": "source-kumakogen-nue-reading-rc28",
+          "title": "いよ観ネット「冬の赤蔵ヶ池（あぞがいけ）」",
+          "url": "https://www.iyokannet.jp/blog/199",
+          "locator": [
+            "記事タイトル"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P14-quiz",
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "type": "quiz",
+      "articleRevisionSha256": "0e3213b86cb52f3fd1f643f3290ade825ce1d4258fb8c7df2f45de30f2be4d96",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "池の観光資料で鵺の手足に似るとされる動物は？",
+        "choices": [
+          "トラ",
+          "ウサギ",
+          "シカ"
+        ],
+        "answer": "トラ",
+        "claimIds": [
+          "P14-F02"
+        ]
+      },
+      "valueSha256": "f303d96cbb96c878754bbbbaf033a75ef0352d54ee11592766e34c6916349a0e",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "title": "いよ観ネット「赤蔵ヶ池」",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "locator": [
+            "本文・所在地 L48, 基本情報",
+            "本文 L48"
+          ]
+        },
+        {
+          "id": "source-kumakogen-nue-reading-rc28",
+          "title": "いよ観ネット「冬の赤蔵ヶ池（あぞがいけ）」",
+          "url": "https://www.iyokannet.jp/blog/199",
+          "locator": [
+            "記事タイトル"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P14-mission",
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "type": "mission",
+      "articleRevisionSha256": "0e3213b86cb52f3fd1f643f3290ade825ce1d4258fb8c7df2f45de30f2be4d96",
+      "usedFile": "articles.json",
+      "value": "この資料の鵺の姿を自分の言葉で説明し、本物の動物と区別してみよう。",
+      "valueSha256": "bb384be4d9b91caffdf051312194c5a905f7ffaa0a7114d687598e762845e6d5",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "title": "いよ観ネット「赤蔵ヶ池」",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "locator": [
+            "本文・所在地 L48, 基本情報",
+            "本文 L48"
+          ]
+        },
+        {
+          "id": "source-kumakogen-nue-reading-rc28",
+          "title": "いよ観ネット「冬の赤蔵ヶ池（あぞがいけ）」",
+          "url": "https://www.iyokannet.jp/blog/199",
+          "locator": [
+            "記事タイトル"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P14-location",
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "type": "location",
+      "articleRevisionSha256": "0e3213b86cb52f3fd1f643f3290ade825ce1d4258fb8c7df2f45de30f2be4d96",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38386"
+        ],
+        "municipalities": [
+          "久万高原町"
+        ],
+        "historicalPlace": "赤蔵ヶ池",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-kumakogen-nue-1",
+          "source-kumakogen-nue-reading-rc28"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "a27f76d5b59c8e8a68829e8b25b423a8f06d2105dcd028577fbe9049aa02736c",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "title": "いよ観ネット「赤蔵ヶ池」",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "locator": [
+            "本文・所在地 L48, 基本情報",
+            "本文 L48"
+          ]
+        },
+        {
+          "id": "source-kumakogen-nue-reading-rc28",
+          "title": "いよ観ネット「冬の赤蔵ヶ池（あぞがいけ）」",
+          "url": "https://www.iyokannet.jp/blog/199",
+          "locator": [
+            "記事タイトル"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P14-image",
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "type": "image",
+      "articleRevisionSha256": "0e3213b86cb52f3fd1f643f3290ade825ce1d4258fb8c7df2f45de30f2be4d96",
+      "usedFile": "images/P14.webp",
+      "value": {
+        "path": "images/P14.webp",
+        "sha256": "8a0c0fd13365b8561c45f0964143f74be4906306937e41a5c4b3f2686927874c",
+        "bytes": 212102,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "468c63f10f005ab59f689cdda4e24247f3f522d8408b92310ebf882bce50a136",
+      "actualFileSha256": "8a0c0fd13365b8561c45f0964143f74be4906306937e41a5c4b3f2686927874c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P14-image-caption",
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "type": "image-caption",
+      "articleRevisionSha256": "0e3213b86cb52f3fd1f643f3290ade825ce1d4258fb8c7df2f45de30f2be4d96",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "池のほとりで長い尾と縞模様のある毛深い架空の生き物が片手を上げる。背景に山と水面がある。",
+        "caption": "伝承をもとにしたAI創作イラストです。生き物の外見を史料で確定した図ではありません。"
+      },
+      "valueSha256": "7a6bb915b231ab1a68361c3084b59675bff4d63e4388c821cd706514bca3452a",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P15-body",
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "type": "body",
+      "articleRevisionSha256": "b8d4b71efea5bc74818ac9d9bc37bb1b2b92cd78f4480787ecaa83941c2ab1a1",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P15-F01",
+            "text": "愛媛県史は砥部・松前と関係のある武将、大森彦七を紹介しています。"
+          },
+          {
+            "claimId": "P15-F02",
+            "text": "県史には『太平記』巻23と、鬼女伝説が能などの芸能に取り入れられたことが記されています。"
+          },
+          {
+            "claimId": "P15-F03",
+            "text": "砥部町の公式案内には重光の魔住ヶ窪が大森彦七伝説に関わる場所として掲載されています。"
+          }
+        ],
+        "editorial": "鬼女（きじょ）は女性の姿で語られる鬼。芸能では物語を役者や音楽によって表します。史料に書かれた武将の事績と、物語に現れる怪異は別に読まなくてはいけません。魔住ヶ窪の名前は町の案内で確認できますが、怪異が起きた場所の証明ではありません。"
+      },
+      "valueSha256": "1dea51f31bd7e64480b198403ef59fa5af227fa19abee029ec502efea0560e07",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-omori-oni-1",
+          "title": "愛媛県史・三 大森彦七",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "locator": [
+            "三 大森彦七 L19",
+            "L19–21"
+          ]
+        },
+        {
+          "id": "source-tobe-omori-oni-town-rc28",
+          "title": "陶街道五十三次（一から十三）",
+          "url": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechonoshokai/7/3859.html",
+          "locator": [
+            "陶街道五十三次 四"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P15-lead",
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "type": "lead",
+      "articleRevisionSha256": "b8d4b71efea5bc74818ac9d9bc37bb1b2b92cd78f4480787ecaa83941c2ab1a1",
+      "usedFile": "articles.json",
+      "value": "武将の名が、古い本や舞台の物語にも残ることがあります。大森彦七と鬼女の伝説はその一例です。",
+      "valueSha256": "196e5cf83534aaeafb15268cab47fd9fc01ae1f6d154bd954d7cd807be743108",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-omori-oni-1",
+          "title": "愛媛県史・三 大森彦七",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "locator": [
+            "三 大森彦七 L19",
+            "L19–21"
+          ]
+        },
+        {
+          "id": "source-tobe-omori-oni-town-rc28",
+          "title": "陶街道五十三次（一から十三）",
+          "url": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechonoshokai/7/3859.html",
+          "locator": [
+            "陶街道五十三次 四"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P15-quiz",
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "type": "quiz",
+      "articleRevisionSha256": "b8d4b71efea5bc74818ac9d9bc37bb1b2b92cd78f4480787ecaa83941c2ab1a1",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "県史が大森彦七の物語を紹介する際に挙げる古い本は？",
+        "choices": [
+          "太平記",
+          "枕草子",
+          "竹取物語"
+        ],
+        "answer": "太平記",
+        "claimIds": [
+          "P15-F02"
+        ]
+      },
+      "valueSha256": "4f60c2f12992d4744af5836683da3b494b0fcdde54b1438bf8e8c0048ded9b05",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-omori-oni-1",
+          "title": "愛媛県史・三 大森彦七",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "locator": [
+            "三 大森彦七 L19",
+            "L19–21"
+          ]
+        },
+        {
+          "id": "source-tobe-omori-oni-town-rc28",
+          "title": "陶街道五十三次（一から十三）",
+          "url": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechonoshokai/7/3859.html",
+          "locator": [
+            "陶街道五十三次 四"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P15-mission",
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "type": "mission",
+      "articleRevisionSha256": "b8d4b71efea5bc74818ac9d9bc37bb1b2b92cd78f4480787ecaa83941c2ab1a1",
+      "usedFile": "articles.json",
+      "value": "県史の書名と町の地名を分けて書き、どの資料が何を説明しているか整理しよう。",
+      "valueSha256": "8f17ceff80ef77e478bacd793d69c3802d9a82490217adce3d41e013041da425",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-omori-oni-1",
+          "title": "愛媛県史・三 大森彦七",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "locator": [
+            "三 大森彦七 L19",
+            "L19–21"
+          ]
+        },
+        {
+          "id": "source-tobe-omori-oni-town-rc28",
+          "title": "陶街道五十三次（一から十三）",
+          "url": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechonoshokai/7/3859.html",
+          "locator": [
+            "陶街道五十三次 四"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P15-location",
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "type": "location",
+      "articleRevisionSha256": "b8d4b71efea5bc74818ac9d9bc37bb1b2b92cd78f4480787ecaa83941c2ab1a1",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38402"
+        ],
+        "municipalities": [
+          "砥部町"
+        ],
+        "historicalPlace": "砥部町重光・魔住ヶ窪",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-tobe-omori-oni-1",
+          "source-tobe-omori-oni-town-rc28"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "920f70ac8b92fd9343196202d00039ab5fca8b6bd84f3682182e415b486bcbe7",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-tobe-omori-oni-1",
+          "title": "愛媛県史・三 大森彦七",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "locator": [
+            "三 大森彦七 L19",
+            "L19–21"
+          ]
+        },
+        {
+          "id": "source-tobe-omori-oni-town-rc28",
+          "title": "陶街道五十三次（一から十三）",
+          "url": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechonoshokai/7/3859.html",
+          "locator": [
+            "陶街道五十三次 四"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P15-image",
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "type": "image",
+      "articleRevisionSha256": "b8d4b71efea5bc74818ac9d9bc37bb1b2b92cd78f4480787ecaa83941c2ab1a1",
+      "usedFile": "images/P15.webp",
+      "value": {
+        "path": "images/P15.webp",
+        "sha256": "d500796f2e28f1bf39f123839ecf7945ac62ac0ff58c9c5689f38bc993be79a5",
+        "bytes": 191490,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "7adc8fe9a184548a1e3f2335d6f1822254146f7ae359ee5616ca793ee3a29724",
+      "actualFileSha256": "d500796f2e28f1bf39f123839ecf7945ac62ac0ff58c9c5689f38bc993be79a5",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P15-image-caption",
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "type": "image-caption",
+      "articleRevisionSha256": "b8d4b71efea5bc74818ac9d9bc37bb1b2b92cd78f4480787ecaa83941c2ab1a1",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "月の照らす山道で人物が岩に腰を下ろし、右上に長い髪と淡い衣の不思議な影が浮かぶ。",
+        "caption": "伝承をもとにしたAI創作イラストです。実在した人物の肖像や史実の場面ではありません。"
+      },
+      "valueSha256": "873697b7966103b3acb3b909eaed9e5131f924b04e964eb71ce2d01843079f36",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P16-body",
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "type": "body",
+      "articleRevisionSha256": "b50d0ebd08bffd2b0833085c5a11dc6028e54890af8c59887d0d8e63def07e69",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P16-F01",
+            "text": "愛媛県史には松山市北梅本に関係する首なし馬の伝承が紹介されています。"
+          },
+          {
+            "claimId": "P16-F02",
+            "text": "同じ節には、大洲市春賀を舞台にした別の首なし馬伝承があり、馬の通る道について異なる説も記録されています。"
+          }
+        ],
+        "editorial": "松山の記録と大洲・春賀の記録は、地名も物語の道筋も別のものとして考えます。昔の戦いと結びついた語りがあっても、怪異が歴史上の事実だったことにはなりません。道筋の正確な場所は未確定なので、場所を探しに夜道へ出る必要はありません。"
+      },
+      "valueSha256": "4e8d1957f0ce8cf6a968657ab6b67159e5658dd19defd3ec240197cd735bf12c",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-headless-horse-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L72",
+            "L72"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P16-lead",
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "type": "lead",
+      "articleRevisionSha256": "b50d0ebd08bffd2b0833085c5a11dc6028e54890af8c59887d0d8e63def07e69",
+      "usedFile": "articles.json",
+      "value": "同じ名前の怪異でも、地図を広げると違う土地に記録が見つかるよ。首なし馬はそのような伝承の一つです。",
+      "valueSha256": "1cdef029fbcd30997e97eb11d0934e7bc625f067d338d2a7a4c831748fdd730b",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-headless-horse-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L72",
+            "L72"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P16-quiz",
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "type": "quiz",
+      "articleRevisionSha256": "b50d0ebd08bffd2b0833085c5a11dc6028e54890af8c59887d0d8e63def07e69",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "県史で別々に載るのはどの二つの地域？",
+        "choices": [
+          "松山と大洲",
+          "宇和島と愛南",
+          "今治と上島"
+        ],
+        "answer": "松山と大洲",
+        "claimIds": [
+          "P16-F01",
+          "P16-F02"
+        ]
+      },
+      "valueSha256": "aeda1b2fe3f01b203567391d87934451ed1bdc0f263d84d6fe7ac0a8c030b9a3",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-headless-horse-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L72",
+            "L72"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P16-mission",
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "type": "mission",
+      "articleRevisionSha256": "b50d0ebd08bffd2b0833085c5a11dc6028e54890af8c59887d0d8e63def07e69",
+      "usedFile": "articles.json",
+      "value": "県史の地名を松山・大洲の別の欄に分け、同じ話にまとめない理由を考えよう。",
+      "valueSha256": "12d65006e882ae76556fc385e7149e1eb6c1bf0a9c4c85ef104a677e0bbb0e72",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-headless-horse-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L72",
+            "L72"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P16-location",
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "type": "location",
+      "articleRevisionSha256": "b50d0ebd08bffd2b0833085c5a11dc6028e54890af8c59887d0d8e63def07e69",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38201",
+          "38207"
+        ],
+        "municipalities": [
+          "松山市",
+          "大洲市"
+        ],
+        "historicalPlace": "松山市北梅本・大洲市春賀",
+        "precision": "multiple_locations",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-ehime-headless-horse-1"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "fae759dfbe71f4dcede21504ec29bbe2cd9b2319a80b6c395908a7c58f4640b6",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-headless-horse-1",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": [
+            "愛媛の伝説 L72",
+            "L72"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P16-image",
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "type": "image",
+      "articleRevisionSha256": "b50d0ebd08bffd2b0833085c5a11dc6028e54890af8c59887d0d8e63def07e69",
+      "usedFile": "images/P16.webp",
+      "value": {
+        "path": "images/P16.webp",
+        "sha256": "0f7d4784daa19c75fdb398b37578b7c3c09860e257378b731db6ed7aa3687b56",
+        "bytes": 173358,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "6cf33a2091f437849645d98bd961a46113fbc9a7a47b9ae58cefe693632fe7d6",
+      "actualFileSha256": "0f7d4784daa19c75fdb398b37578b7c3c09860e257378b731db6ed7aa3687b56",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P16-image-caption",
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "type": "image-caption",
+      "articleRevisionSha256": "b50d0ebd08bffd2b0833085c5a11dc6028e54890af8c59887d0d8e63def07e69",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "月夜の山道を白い霧でできた馬のような姿が駆ける。頭の輪郭は描かれていない。",
+        "caption": "伝承をもとにしたAI創作イラストです。実際の馬や事件を記録したものではありません。"
+      },
+      "valueSha256": "714a693d74bec87d3a14230cedeb9ef2ce98c13a56f00496b9e853a7eb81fbf3",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P17-body",
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "type": "body",
+      "articleRevisionSha256": "f60202a5214f6cd727e95c215011066e92707b737896b943638a687a8c367e6c",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P17-F01",
+            "text": "愛媛県史には旧野村町冨野川の駄場川で洗濯する女性の怪異、ヌレオナゴの記録があります。"
+          },
+          {
+            "claimId": "P17-F02",
+            "text": "県史では旧城辺町桜岡についても、別のヌレオナゴの話が紹介されています。"
+          }
+        ],
+        "editorial": "一つの呼び名で何種類もの地域の話が伝わることがあります。旧野村町と旧城辺町では記録の場所が違うので、別々に調べます。実在する女性を怪異と結びつけたり、川へ探しに行ったりしてはいけません。"
+      },
+      "valueSha256": "a272da15bf370035a9a7c187c0b64331369d9682ad4573d43ff7d1b7cbfe5105",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L27",
+            "L30"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P17-lead",
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "type": "lead",
+      "articleRevisionSha256": "f60202a5214f6cd727e95c215011066e92707b737896b943638a687a8c367e6c",
+      "usedFile": "articles.json",
+      "value": "川にまつわる怪異には、動物だけでなく人の姿で語られるものもあります。南予にはヌレオナゴの記録があります。",
+      "valueSha256": "54b6a361c4bf16d7f3c9577c1a36487d43adc921b62f427c4a789830b2a033fa",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L27",
+            "L30"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P17-quiz",
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "type": "quiz",
+      "articleRevisionSha256": "f60202a5214f6cd727e95c215011066e92707b737896b943638a687a8c367e6c",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "冨野川の伝承で女性は何をしている？",
+        "choices": [
+          "洗濯",
+          "稲刈り",
+          "魚売り"
+        ],
+        "answer": "洗濯",
+        "claimIds": [
+          "P17-F01"
+        ]
+      },
+      "valueSha256": "ef98dd426051da588b45ea5e56d06aee681626f17dc23fbc3986a3f045045a01",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L27",
+            "L30"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P17-mission",
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "type": "mission",
+      "articleRevisionSha256": "f60202a5214f6cd727e95c215011066e92707b737896b943638a687a8c367e6c",
+      "usedFile": "articles.json",
+      "value": "県史の別々の地域名をノートに書き、昔の町名と現在の市町名を確認しよう。",
+      "valueSha256": "3e75a2c6b2120f18ec9b3c3d6053cc4645a04df4c037ada3a9a5afe4494d3c47",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L27",
+            "L30"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P17-location",
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "type": "location",
+      "articleRevisionSha256": "f60202a5214f6cd727e95c215011066e92707b737896b943638a687a8c367e6c",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38214",
+          "38506"
+        ],
+        "municipalities": [
+          "西予市",
+          "愛南町"
+        ],
+        "historicalPlace": "旧野村町冨野川・旧城辺町桜岡",
+        "precision": "multiple_locations",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-ehime-nureonago-1"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "61d84dfe4f242bb56c933106ced42441b7026d5c033b59460f34a02adbcd8a2f",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L27",
+            "L30"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P17-image",
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "type": "image",
+      "articleRevisionSha256": "f60202a5214f6cd727e95c215011066e92707b737896b943638a687a8c367e6c",
+      "usedFile": "images/P17.webp",
+      "value": {
+        "path": "images/P17.webp",
+        "sha256": "013c303495099e9826f2184168424af5a584523526d82c5f9e12a4d543fa04cc",
+        "bytes": 217972,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "24f252ac830f6eef1cf81c5bfbb82f6766366cb7c520c90b641b7d860c4c036d",
+      "actualFileSha256": "013c303495099e9826f2184168424af5a584523526d82c5f9e12a4d543fa04cc",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P17-image-caption",
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "type": "image-caption",
+      "articleRevisionSha256": "f60202a5214f6cd727e95c215011066e92707b737896b943638a687a8c367e6c",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "月夜の川辺で長い黒髪の人物が座り、水に衣を浸している。左に籠がある。",
+        "caption": "伝承をもとにしたAI創作イラストです。実在人物の姿ではありません。"
+      },
+      "valueSha256": "e0714bba728383542b748fc6b63f2fc74039e97cb21ccf702eae1937970c7610",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P19-body",
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "type": "body",
+      "articleRevisionSha256": "b7caa3b9669524eaafaeb25e3236d68d4f4a9f91df62c75c22e1d0c03c77aa39",
+      "usedFile": "articles.json",
+      "value": {
+        "sourceFacts": [
+          {
+            "claimId": "P19-F01",
+            "text": "愛媛県史には旧内海村油袋のノツゴと、道を歩くときの不思議を結びつけた記録があります。"
+          },
+          {
+            "claimId": "P19-F02",
+            "text": "同じ旧村の平碆については、舟を進めるときの怪異が別に紹介されています。"
+          }
+        ],
+        "editorial": "伝承の名が同じでも、山道と海では暮らしの様子が異なります。油袋と平碆の話を別々に扱うと、その違いを学べます。ノツゴの姿は資料によって異なるため、図版は想像として扱い、特定の姿や対処方法が本当だとは示しません。"
+      },
+      "valueSha256": "aea8339233f341422fe4fd5f719a075c621620aa3721897814e43425224ff429",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L53",
+            "L53"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P19-lead",
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "type": "lead",
+      "articleRevisionSha256": "b7caa3b9669524eaafaeb25e3236d68d4f4a9f91df62c75c22e1d0c03c77aa39",
+      "usedFile": "articles.json",
+      "value": "道を歩くときと海で舟を進めるとき。愛南に伝わるノツゴの話には、異なる暮らしの場面が出てきます。",
+      "valueSha256": "906c0579bf6e53c6da5aa437380d1763de745ce8a4f75beb5b5e079a13319d07",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L53",
+            "L53"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P19-quiz",
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "type": "quiz",
+      "articleRevisionSha256": "b7caa3b9669524eaafaeb25e3236d68d4f4a9f91df62c75c22e1d0c03c77aa39",
+      "usedFile": "articles.json",
+      "value": {
+        "question": "平碆の記録に関わるのはどんな乗り物？",
+        "choices": [
+          "舟",
+          "電車",
+          "自転車"
+        ],
+        "answer": "舟",
+        "claimIds": [
+          "P19-F02"
+        ]
+      },
+      "valueSha256": "2ef648d194a841b50b8eb18e4bc7ee78fc56039ac71f97b06a624507f9cf7ec4",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L53",
+            "L53"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P19-mission",
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "type": "mission",
+      "articleRevisionSha256": "b7caa3b9669524eaafaeb25e3236d68d4f4a9f91df62c75c22e1d0c03c77aa39",
+      "usedFile": "articles.json",
+      "value": "歩く場面と舟の場面を二列に分け、資料の地名を書き込もう。",
+      "valueSha256": "416ac39ca551a3019c0e59decf098de0484e6f720d82b315903f1400db10a6d7",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L53",
+            "L53"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P19-location",
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "type": "location",
+      "articleRevisionSha256": "b7caa3b9669524eaafaeb25e3236d68d4f4a9f91df62c75c22e1d0c03c77aa39",
+      "usedFile": "articles.json",
+      "value": {
+        "municipalityCodes": [
+          "38506"
+        ],
+        "municipalities": [
+          "愛南町"
+        ],
+        "historicalPlace": "旧内海村油袋・平碆",
+        "precision": "locality",
+        "lat": null,
+        "lng": null,
+        "sourceIds": [
+          "source-ainan-notsugo-1"
+        ],
+        "mapPin": false,
+        "reviewed": false,
+        "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+      },
+      "valueSha256": "b1dda3135d0485a12fb24384aba9fff46b59d54ace76c4e1a523e341e3b3392c",
+      "actualFileSha256": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+      "sourceRecords": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "title": "愛媛県史 民俗上・妖怪",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": [
+            "妖怪 L53",
+            "L53"
+          ]
+        }
+      ],
+      "creator": "制作担当の独自記述",
+      "basis": "直接引用なし。資料中の事実・伝承の存在を独自の文と構成で記述。出典表示。翻案・類似性は独立確認要。",
+      "basisUrl": "https://www.bunka.go.jp/seisaku/chosakuken/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "出典との意味・表現類似性・翻案の独立審査が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P19-image",
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "type": "image",
+      "articleRevisionSha256": "b7caa3b9669524eaafaeb25e3236d68d4f4a9f91df62c75c22e1d0c03c77aa39",
+      "usedFile": "images/P19.webp",
+      "value": {
+        "path": "images/P19.webp",
+        "sha256": "b387bbe1e372715824bd03e46e239700be239ca030ddd20f6f2f03522430bf02",
+        "bytes": 208860,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "valueSha256": "3bc1e06deaf7545d36518a352f7c150033ae7d09912343ea7ca413820e5b3566",
+      "actualFileSha256": "b387bbe1e372715824bd03e46e239700be239ca030ddd20f6f2f03522430bf02",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    },
+    {
+      "id": "P19-image-caption",
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "type": "image-caption",
+      "articleRevisionSha256": "b7caa3b9669524eaafaeb25e3236d68d4f4a9f91df62c75c22e1d0c03c77aa39",
+      "usedFile": "image-manifest.json",
+      "value": {
+        "alt": "山道の手前に草履のような履物があり、その上に白く渦巻く不思議な影が浮かんでいる。",
+        "caption": "伝承をもとにしたAI創作イラストです。履物や姿の細部は創作です。"
+      },
+      "valueSha256": "d5f91a9f7620c8c7ebc6e235fcf8c17cbad310af36c0d29feb49d1a4b242b757",
+      "actualFileSha256": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+      "sourceRecords": [],
+      "creator": "OpenAI ImageGenによる新規生成／制作担当",
+      "basis": "第三者画像・参照画像なしの新規生成、事業利用条件を参照。第三者権利非侵害の保証ではない。",
+      "basisUrl": "https://openai.com/policies/business-terms/",
+      "checkedAt": "2026-12-31",
+      "producerCheck": "制作担当",
+      "independentReviewer": null,
+      "approved": false,
+      "remaining": "独立した類似性・図版適切性・利用権評価が未完了。",
+      "status": "pending_independent_review"
+    }
+  ],
+  "mapDispositions": [
+    {
+      "articleId": "pilot-seiyo-enko-komainu",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "pilot-kumakogen-yamanba",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "pilot-tobe-donko",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "pilot-masaki-takihime",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-matsuyama-yugafuchi",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-imabari-taizakihana",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-niihama-kojoro",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-saijo-kizaemon",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-saijo-ikigi",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-saijo-yagedani",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-saijo-ema",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-saijo-hyotan",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-kumakogen-nue",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-tobe-omori-oni",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-ehime-headless-horse",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-ehime-nureonago",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    },
+    {
+      "articleId": "draft-ainan-notsugo",
+      "used": false,
+      "pin": false,
+      "coordinates": null,
+      "reason": "地理座標、地図データ、代替ピンとも用いない。"
+    }
+  ]
+}

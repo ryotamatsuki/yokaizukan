@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "releaseAllowed": false,
+  "files": {
+    "articles.json": "46330ffd9450c8d4863ad7208e20e72d92dbaae2b324478ae864625ad452782a",
+    "image-manifest.json": "039a33600fe1529a430945d6b62f114c0fc48e25e06136aa4a2c641e7ed85c6c",
+    "rights-audit.json": "9150f5a7b0d2d0ca03191ee4f8e359b4c31a5a1ead1eba55a83a571a190b9d2c",
+    "claim-audit.json": "5d6a688bf08e6a8900c2a497d34e712ae7bcd7cdb9d2920d6170ef984fc464e3",
+    "geographic-audit.json": "1b145fea0f2b4e94e3bffc851b149d94e962adfc2ce43346155779668c426b1f"
+  },
+  "independentApproval": null,
+  "userApproval": null
+}

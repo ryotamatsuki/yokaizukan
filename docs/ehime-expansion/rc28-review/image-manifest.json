@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "images": [
+    {
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-95b0586d-4e0c-4938-8478-bcf7c6a27b9e.png",
+      "prompt": "A friendly imaginary green water spirit seated near two small invented round stone guardian figures, a generic Japanese shrine approach with stone steps and a distant sea; not a depiction or reconstruction of any real statue or actual shrine. A gentle sense of gratitude and protection. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P01.png",
+        "sha256": "d0a237791caffe866ea9e7b6554eea7a480e4fedcc08eeb339b2397e8be16cc2",
+        "bytes": 3560539
+      },
+      "delivery": {
+        "path": "images/P01.webp",
+        "sha256": "5c6dabde64e49449163755b02d80ac419faeb8bda1fa7f238e20443689cb6776",
+        "bytes": 242336,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "中央に緑色の水の精、両脇に丸みのある石の像があり、奥に石段と鳥居が見える。",
+      "caption": "伝承をもとにしたAI創作イラストです。原物・複製の石像や実際の神社を再現した図ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-03456562-3c4f-4b6d-a6f5-dbf5997a3bf7.png",
+      "prompt": "A snow-dusted imaginary mountain hamlet, an elderly woman wearing a simple robe near a wooden mortar and steaming rice, distant cozy houses; calm non-frightening folktale setting, not a real historical scene or actual ritual. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P02.png",
+        "sha256": "81732995b99fa030a55460d477abfc9d73bf57132f6d0d7542ca72fdf5c65f6a",
+        "bytes": 3373517
+      },
+      "delivery": {
+        "path": "images/P02.webp",
+        "sha256": "a3887c8ad402c60386cd42ccff843e6ca74bdec8695010aec5beab6a18a3d399",
+        "bytes": 209782,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "雪の積もる山里で、年配の女性が木の臼に向かう。奥には家々と雪山がある。",
+      "caption": "伝承をもとにしたAI創作イラストです。実際の正月の習俗や歴史的な場面を記録したものではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-67ef6b42-e088-4249-99fb-5ecf6c351380.png",
+      "prompt": "Two large expressive eyes and an ambiguous dark aquatic shape emerging from ripples of a quiet green pond, winding forest trail behind; keep creature's anatomy ambiguous, no species identification, not a real pond. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P03.png",
+        "sha256": "1deccb8dd92c5950865029339debb2402194b771a13ae5ab02a02c39a2d622d8",
+        "bytes": 3566196
+      },
+      "delivery": {
+        "path": "images/P03.webp",
+        "sha256": "165076baa3eefb87b0ded56d641530691498c67e08be8b4b35c962acc9063eef",
+        "bytes": 226968,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "緑の池の水面から大きな二つの目がのぞき、周囲に波紋や葉が広がる。",
+      "caption": "伝承をもとにしたAI創作イラストです。特定の生物種を示すものではなく、実際の池を再現していません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-ad31e82e-42b4-4b73-995d-0d17e6aa542d.png",
+      "prompt": "A fictional young adult woman holding a basket with fish on an invented Japanese shore, distant boats, warm morning light. Modest generic clothing not a historically accurate costume and not a portrait of a person. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P05.png",
+        "sha256": "31d808f7065fd06b9cd3fed97b002619493b20147cbfc98927adfbeb69afce94",
+        "bytes": 3397831
+      },
+      "delivery": {
+        "path": "images/P05.webp",
+        "sha256": "a903c75c181171c5d8b7fab94e686b497383c0b94410e81d4391d4a7419dff1a",
+        "bytes": 218152,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "海辺で魚を入れた籠を抱える女性。右奥には帆船と海、朝日が見える。",
+      "caption": "伝承をもとにしたAI創作イラストです。実在人物の肖像、史実の衣装や渡航理由を表すものではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-faad8d29-5098-4e56-888e-4f204acc471b.png",
+      "prompt": "Create one original square 1:1 illustration for a Japanese children's folklore encyclopedia (not a photograph, not a copy of any existing image; no text, no logo, no frame). Theme: P06 Matsuyama, a mysterious deep river pool and a legendary large serpent. A large curved serpent silhouette partly submerged, still water, wooded granite gorge, gentle mysterious atmosphere, painterly watercolor on textured paper with soft ink outlines, warm and muted heritage colors, suitable for children, no people or danger, no exact real-world landmarks, imaginative illustration only.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P06.png",
+        "sha256": "a750777ef4ae81fa83dbd2688d4363130116b4035192331ae1282f56e2f7c202",
+        "bytes": 3352665
+      },
+      "delivery": {
+        "path": "images/P06.webp",
+        "sha256": "46b323a4b36d49138279831482f7649bd1d745d209273015947082c85d7ef457",
+        "bytes": 208662,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "木々に囲まれた深い緑の淵と、奥の岩の間から流れ落ちる水。水面に長く曲がる影が見える。",
+      "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-b489ae93-8cef-4f89-ad9b-cde0e1f806d1.png",
+      "prompt": "A small invented stone Jizo figure at a generic peaceful rocky coast, a distant small pod of whales swimming in calm sea; no actual statue or real view, no depiction of a miracle. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P07.png",
+        "sha256": "adbe369d79c07494b175faf0fd0f8a5e3f313794fbba6224957d877ee4e7f04d",
+        "bytes": 3615766
+      },
+      "delivery": {
+        "path": "images/P07.webp",
+        "sha256": "b20ed792eefc13c9584a6704b34fdfd3691f0c70037cffc2d0cba3189961cb38",
+        "bytes": 235596,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "海辺の岩場の左に笠をかぶった小さな地蔵の像が立ち、遠い海面に鯨のような影が浮かぶ。",
+      "caption": "伝承をもとにしたAI創作イラストです。現存する石像の形や現地の景観を再現したものではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-2e791e13-fee8-41a6-a5ff-6d51c66e5149.png",
+      "prompt": "A tanuki sitting near a huge camphor tree trunk with deep roots and a small fictional wooden shrine tucked beside it; leaf-filtered light, imagined scene rather than a real shrine. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P08.png",
+        "sha256": "95c8a212626a1995ecd2c87bd5cc0f97dc02597c1bd91a475e2f564e3f68b86a",
+        "bytes": 3422398
+      },
+      "delivery": {
+        "path": "images/P08.webp",
+        "sha256": "acf74571592ae6821ce55980a9eef7a3513b041ebc4bcd167a9b003e8353c556",
+        "bytes": 222692,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "太い木の根の前に笠をかぶった狸が座り、右奥に小さな社がある。",
+      "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-4aeec4d6-28f2-426b-9b68-12334443da8f.png",
+      "prompt": "A curious brown tanuki near a fictional shrine path and old stone lantern among trees, a sense of trickster intelligence, no real shrine, no person. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P09.png",
+        "sha256": "c80d7950efa6778b15594b73b0647209d311901637a678b75bee085d32ebe2cb",
+        "bytes": 3727834
+      },
+      "delivery": {
+        "path": "images/P09.webp",
+        "sha256": "aa9c1c78a3586da67d4a04555e511fae53d3e0dab3d2ffbcdd2e379afea94d5d",
+        "bytes": 260856,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "笠と衣を身につけた狸が石段の手前で立ち、背後に鳥居や社、右に石灯籠がある。",
+      "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-4112eb4d-a778-4065-8417-d8b887a38d60.png",
+      "prompt": "An imagined unfinished wooden Jizo figurine on a workbench, a tiny mischievous smiling goblin peeking from behind the wood, warmly lit simple workshop; not a reconstruction of an actual statue or religious person. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P10.png",
+        "sha256": "58f6a6152294988b7e77be6fdd69e263ddb89b6e3db275a50f3503d93581d241",
+        "bytes": 3415464
+      },
+      "delivery": {
+        "path": "images/P10.webp",
+        "sha256": "91f5a5af936c9f7e4b2a13d098ffda99cf8442150b4ddf34ec28cafc39cd1b93",
+        "bytes": 214924,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "木の作業台に笑顔の地蔵像があり、右奥に小さな人物、左に灯りがある。",
+      "caption": "伝承をもとにしたAI創作イラストです。像の実際の形や材質、制作の歴史を再現したものではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-a943e3f1-b79a-4548-8deb-7f5b0642e78e.png",
+      "prompt": "A mysterious friendly black and ginger cat with a subtly supernatural curling tail on a winding forest path, with an old generic tea kettle nearby, no human attack, no depiction of an actual road. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P11.png",
+        "sha256": "ab5630e04b8ecf2753afdbb903c16d1874ef4d4f55670ce3472e53fb4c580004",
+        "bytes": 3549958
+      },
+      "delivery": {
+        "path": "images/P11.webp",
+        "sha256": "922963fec0f9bdca6a42ffa2b508f42e7a497ba6be623f5cddf347eccdbad8d1",
+        "bytes": 235836,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "木々の間の道に黒と茶色の猫が座り、右側に鉄瓶のような器と石灯籠がある。",
+      "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-f4a10d7c-4c91-4e76-b12c-c5a9f6d9581d.png",
+      "prompt": "An imagined wooden votive tablet showing a painted horse, with a lightly drawn lead rope as a design element, in a generic shrine shelter near distant fields; no actual historical object, no writing. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P12.png",
+        "sha256": "04ff98024d0bd7222f7fd176dceef9ab4f381d376ff0831212ca6d5c20b3b86e",
+        "bytes": 3322488
+      },
+      "delivery": {
+        "path": "images/P12.webp",
+        "sha256": "bb546d4d418959c91f78e3264a081d146127a08ba94cc3d052c750cc1e27f74f",
+        "bytes": 202652,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "建物の軒下に馬を描いた木の絵馬が掛かり、赤い紐が垂れている。右奥に田畑が広がる。",
+      "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-bc658bf4-6e1a-4d07-8777-5c0d9ca9bb71.png",
+      "prompt": "A broad quiet gourd-shaped pond surrounded by rice fields and woods, a large frog on the edge and a snake half-hidden on the opposite bank, nonviolent, imagined nature scene. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P13.png",
+        "sha256": "b765a240a12a7f5623f9a92574912e2f4af9329c2a6f8dcc09f7e8a51ed5b0a5",
+        "bytes": 3400678
+      },
+      "delivery": {
+        "path": "images/P13.webp",
+        "sha256": "65adb6e25c55df64c421610134f727eb75f76d7b7032c80c72349731e4ac4341",
+        "bytes": 221264,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "田畑と木々に囲まれた池の岸に蛙が座り、池には葉が浮かぶ。",
+      "caption": "伝承をもとにしたAI創作イラストです。実在の場所・資料・出来事を記録した図ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-d949ac8e-61f4-4806-a5eb-a9d7319f0ee1.png",
+      "prompt": "A fantastical original imaginary composite spirit with monkey-like face, tiger-like limbs, soft tanuki-like torso and snake tail at the edge of a quiet mountain pond, whimsical non-scary, no copying existing yokai art. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P14.png",
+        "sha256": "fdb33ee3cd8f5866a60778a13291f6d3a74b78c6a3eb6c7417eb586ab9c9a12d",
+        "bytes": 3423675
+      },
+      "delivery": {
+        "path": "images/P14.webp",
+        "sha256": "8a0c0fd13365b8561c45f0964143f74be4906306937e41a5c4b3f2686927874c",
+        "bytes": 212102,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "池のほとりで長い尾と縞模様のある毛深い架空の生き物が片手を上げる。背景に山と水面がある。",
+      "caption": "伝承をもとにしたAI創作イラストです。生き物の外見を史料で確定した図ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-cdb25338-6ebc-4f91-a05c-6035d7fe95d9.png",
+      "prompt": "An original folklore book illustration: an anonymous medieval Japanese warrior in simple invented armor, an ambiguous shadowy supernatural woman suggested by mist, no fighting, no likeness of historical persons, no exact costume or location. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P15.png",
+        "sha256": "2eaa8a84d60c515064f3a22b217da5c351a804f2729dcaee722e216ac70e2dcc",
+        "bytes": 3337032
+      },
+      "delivery": {
+        "path": "images/P15.webp",
+        "sha256": "d500796f2e28f1bf39f123839ecf7945ac62ac0ff58c9c5689f38bc993be79a5",
+        "bytes": 191490,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "月の照らす山道で人物が岩に腰を下ろし、右上に長い髪と淡い衣の不思議な影が浮かぶ。",
+      "caption": "伝承をもとにしたAI創作イラストです。実在した人物の肖像や史実の場面ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-130d7eb0-02a1-4b54-92a1-300cd4149260.png",
+      "prompt": "A legendary headless horse represented gently as a pale horse-shaped mist silhouette with the head region dissolving into cloud, on a generic moonlit mountain trail, no blood or gore, no real landmark. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P16.png",
+        "sha256": "aa901a23240c985427a7043859cdef81334247bd93a00bb5754d52191512f218",
+        "bytes": 3201701
+      },
+      "delivery": {
+        "path": "images/P16.webp",
+        "sha256": "0f7d4784daa19c75fdb398b37578b7c3c09860e257378b731db6ed7aa3687b56",
+        "bytes": 173358,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "月夜の山道を白い霧でできた馬のような姿が駆ける。頭の輪郭は描かれていない。",
+      "caption": "伝承をもとにしたAI創作イラストです。実際の馬や事件を記録したものではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-e68d4ac0-aeb7-4a01-9c2f-a911fe8dba4f.png",
+      "prompt": "An imaginary mysterious woman with long dark hair beside a generic river washing cloth, moonlight, calm reflective atmosphere rather than a frightening figure, no baby or real person or identifiable site. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P17.png",
+        "sha256": "0506088b46daccae29c95d30ea6ae189c0c64c12c4293efe067c418b6eab1009",
+        "bytes": 3475747
+      },
+      "delivery": {
+        "path": "images/P17.webp",
+        "sha256": "013c303495099e9826f2184168424af5a584523526d82c5f9e12a4d543fa04cc",
+        "bytes": 217972,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "月夜の川辺で長い黒髪の人物が座り、水に衣を浸している。左に籠がある。",
+      "caption": "伝承をもとにしたAI創作イラストです。実在人物の姿ではありません。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    },
+    {
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "provider": "OpenAI ImageGen",
+      "generatedAt": "2026-12-31",
+      "generationRecord": "exec-d87732d6-5878-4706-8249-f8c4718430a0.png",
+      "prompt": "An enigmatic small swirling mist-like spirit beside a pair of straw sandals on a winding mountain path, distant abstract sea beyond the hills, ambiguous nonhuman form, invented symbolic interpretation not a real scene. Original square 1:1 children's Japanese folklore encyclopedia illustration, gentle painterly watercolor on textured warm paper and soft ink outlines, muted indigo, ochre and natural greens, vintage editorial feel, visual focal point clearly readable at thumbnail size. Completely new composition, no reference images, no signature, no text, no logo, no border, no exact real-world landmark, no photorealism, suitable for children.",
+      "referenceImages": [],
+      "original": {
+        "path": "original-images/P19.png",
+        "sha256": "2b6ead559e0a968085550bbb6c3feab920cb614f621f5c43ceac927779cec165",
+        "bytes": 3359481
+      },
+      "delivery": {
+        "path": "images/P19.webp",
+        "sha256": "b387bbe1e372715824bd03e46e239700be239ca030ddd20f6f2f03522430bf02",
+        "bytes": 208860,
+        "width": 900,
+        "height": 900,
+        "conversion": "magick input.png -resize 900x900 -strip -quality 82 output.webp"
+      },
+      "alt": "山道の手前に草履のような履物があり、その上に白く渦巻く不思議な影が浮かんでいる。",
+      "caption": "伝承をもとにしたAI創作イラストです。履物や姿の細部は創作です。",
+      "licenseBasisUrl": "https://openai.com/policies/business-terms/",
+      "rightsStatus": "pending_independent_review",
+      "similarity": "制作担当が図版を目視確認。外部作品との類似性の独立判断は未実施。",
+      "approved": false
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
-import { previewMerge, payloadHash, articlePayloadHash, reviewBundleHash } from './prototype_ehime_release_pack.mjs';
+import { previewMerge, previewPartial28, PARTIAL28_IDS, payloadHash, articlePayloadHash, reviewBundleHash } from './prototype_ehime_release_pack.mjs';
 
 const read = path=>JSON.parse(fs.readFileSync(path,'utf8'));
 const expected=read('docs/ehime-expansion/baseline.json');
@@ -16,14 +16,14 @@ const loadCore=()=>{
   return Object.fromEntries(Object.entries(paths).map(([k,[f,prop]])=>[k,read('public/data/'+f+'.json')[prop]]));
 };
 const required=['body','lead','quiz','mission','location','image','image-caption'];
-const synthetic = () => {
+const synthetic = (partial28=false) => {
   const core=loadCore(), extra=Object.fromEntries(Object.keys(paths).map(k=>[k,[]]));
   const ledger={candidates:[],sources:[],claims:[],rights:[],locations:[],publication:[]};
-  const manifest={schemaVersion:2,coreCount:11,targetTotal:30,entries:[]};
+  const manifest={schemaVersion:2,coreCount:11,targetTotal:partial28?28:30,entries:[]};
   const assetBytes=new Map(), trusted=new Map();
   const precisions=['exact','site','locality','municipality','regional','broad_historical_area','marine','multiple_locations','unknown'];
-  for(let n=1;n<=19;n++) {
-    const id='synthetic-pack-test-'+n, sid=id+'-source',lid=id+'-location',cid=id+'-claim',approvalRef='SYNTHETIC-TEST-ONLY-'+n;
+  for(let n=1;n<=(partial28?17:19);n++) {
+    const id=partial28?PARTIAL28_IDS[n-1]:'synthetic-pack-test-'+n, sid=id+'-source',lid=id+'-location',cid=id+'-claim',approvalRef='SYNTHETIC-TEST-ONLY-'+n;
     const precision=precisions[(n-1)%precisions.length];
     const coord=['site','exact'].includes(precision)?{lat:33,lng:133}:{};
     const path='public/assets/ehime/expansion/'+id+'.webp';
@@ -164,13 +164,13 @@ console.log('PASS synthetic rejection cases '+rejects.length+'/'+rejects.length+
 
 // Separate cryptographic trust boundary, entirely synthetic keys/data.
 const {generateKeyPairSync,sign}=await import('node:crypto');
-const {verifiedAdmission,attestationMessage}=await import('./verify_ehime_approval_attestations.mjs');
+const {verifiedAdmission,verifiedPartial28Admission,attestationMessage}=await import('./verify_ehime_approval_attestations.mjs');
 const reviewerKey=generateKeyPairSync('ed25519'),ownerKey=generateKeyPairSync('ed25519');
 const trustConfig={targetCommit:'a'.repeat(40),reviewerId:'fixture-reviewer',ownerId:'fixture-user-NOT-REAL',
  reviewerPublicKey:reviewerKey.publicKey.export({type:'spki',format:'pem'}),
  ownerPublicKey:ownerKey.publicKey.export({type:'spki',format:'pem'})};
-const signedFixture=()=>{
-  const {input}=synthetic();
+const signedFixture=(partial28=false)=>{
+  const {input}=synthetic(partial28);
   const envelopes=input.ledger.publication.map((p,i)=>{
     p.approval.date='2026-01-02T00:00:00Z';p.selectionReview.date='2026-01-01T00:00:00Z';
     const entry=input.manifest.entries[i];
@@ -180,7 +180,7 @@ const signedFixture=()=>{
     return {record,reviewerSignature:sign(null,attestationMessage(record),reviewerKey.privateKey).toString('base64'),
       ownerSignature:sign(null,attestationMessage(record),ownerKey.privateKey).toString('base64')};
   });
-  return {input,envelopes,config:{...trustConfig}};
+  return {input,envelopes,config:{...trustConfig,...(partial28?{releaseMode:'partial28'}:{})}};
 };
 let f=signedFixture();assert.equal(verifiedAdmission(f.input,f.envelopes,f.config).data.legends.length,30);
 console.log('PASS signed synthetic positive, no real approvals');
@@ -203,3 +203,26 @@ for(const [name,mutate] of signedRejects){const f=signedFixture();mutate(f);cons
 console.log('PASS signed rejections '+signedRejects.length+'/'+signedRejects.length);
 
 {const f=signedFixture();f.input.core.legends[0].name='forged core';f.input.expectedCoreHash=payloadHash(f.input.core);const r=verifiedAdmission(f.input,f.envelopes,f.config);assert(!r.ok);assert.equal(r.data,null);console.log('PASS independent core digest rejects forged fallback');}
+
+// Separate 28-article scenario, using only synthetic texts and synthetic keys.
+// Candidate IDs are the fixed selection; no actual approval is produced.
+{
+ const f=signedFixture(true);
+ const r=verifiedPartial28Admission(f.input,f.envelopes,f.config);
+ assert(r.ok,r.error);assert.equal(r.data.legends.length,28);
+ assert.deepEqual(r.data.legends.slice(0,11),f.input.core.legends);
+ assert(!r.data.legends.some(x=>['pilot-kihoku-tanukiiwa','draft-ehime-azukiarai'].includes(x.id)));
+ assert(!verifiedAdmission(f.input,f.envelopes,f.config).ok);
+ console.log('PASS synthetic signed partial28 selection, 11 unchanged, 2 held IDs excluded, default 30 contract still rejects 28');
+}
+for(const [label,mutate] of [
+ ['no mode',f=>delete f.config.releaseMode],
+ ['wrong mode',f=>f.config.releaseMode='full30'],
+ ['missing signature',f=>f.envelopes.pop()],
+ ['P04 injection',f=>f.input.manifest.entries[0].articleId='pilot-kihoku-tanukiiwa'],
+ ['P18 injection',f=>f.input.manifest.entries[0].articleId='draft-ehime-azukiarai'],
+ ['claim edit',f=>f.input.ledger.claims[0].statement='modified'],
+ ['image edit',f=>f.input.assetBytes.set(f.input.manifest.entries[0].asset.path,Buffer.from('bad'))],
+ ['short manifest',f=>f.input.manifest.entries.pop()]
+]) {const f=signedFixture(true);mutate(f);const r=verifiedPartial28Admission(f.input,f.envelopes,f.config);assert(!r.ok,label);assert.equal(r.data.legends.length,11);console.log('PASS partial28 rejects '+label);}
+{const f=signedFixture(true);assert(!previewPartial28(f.input).ok);console.log('PASS partial28 without trust returns 11');}

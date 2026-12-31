@@ -100,7 +100,15 @@ function verifyTrustedRecord(trust, entry, p, hash) {
 }
 
 
-function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyIds, extra, ledger, manifest, assetBytes}, trust) {
+// The 28-item partial release is a separate, fixed selection. The full 30-item
+// contract remains the default and does not accept shortened manifests.
+export const PARTIAL28_IDS = Object.freeze([
+  'pilot-seiyo-enko-komainu','pilot-kumakogen-yamanba','pilot-tobe-donko','pilot-masaki-takihime',
+  'draft-matsuyama-yugafuchi','draft-imabari-taizakihana','draft-niihama-kojoro','draft-saijo-kizaemon',
+  'draft-saijo-ikigi','draft-saijo-yagedani','draft-saijo-ema','draft-saijo-hyotan','draft-kumakogen-nue',
+  'draft-tobe-omori-oni','draft-ehime-headless-horse','draft-ehime-nureonago','draft-ainan-notsugo'
+]);
+function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyIds, extra, ledger, manifest, assetBytes}, trust, partial28=false) {
   assert.equal(payloadHash(core),expectedCoreHash,'protected core changed');
   const coreMaps={}, extMaps={};
   for(const [k,id] of Object.entries(keys)) {
@@ -110,9 +118,10 @@ function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyId
   }
   exact(coreMaps.legends.keys(),expectedCoreIds,'core legend IDs mismatch');
   for(const k of ['articles','research','evidence']) exact(coreMaps[k].keys(),expectedCoreIds,'core '+k+' mismatch');
-  assert(manifest.schemaVersion===2 && manifest.coreCount===11 && manifest.targetTotal===30,'unexpected release contract');
+  assert(manifest.schemaVersion===2 && manifest.coreCount===11 && manifest.targetTotal===(partial28?28:30),'unexpected release contract');
   const records=index(manifest.entries,'articleId','manifest');
-  assert.equal(records.size,19,'phase1 requires exactly 19 additional entries');
+  assert.equal(records.size,partial28?17:19,partial28?'partial28 requires exactly 17 additional entries':'phase1 requires exactly 19 additional entries');
+  if(partial28) exact(records.keys(),PARTIAL28_IDS,'partial28 approved selection differs');
   const releaseIds=new Set(records.keys());
   assert(Array.isArray(expectedLegacyIds) && ![...releaseIds].some(id=>expectedLegacyIds.includes(id)),'legacy audit ID cannot silently return as an independent article');
   exact(extMaps.legends.keys(),releaseIds,'legend does not match approved manifest');
@@ -185,12 +194,21 @@ function checkedMerge({core, expectedCoreHash, expectedCoreIds, expectedLegacyId
 }
 
 // Catch every gate failure; on failure no additional row is returned.
-export function previewMerge(input, trust) {
-  try { return {ok:true,data:checkedMerge(input,trust),error:null}; }
+function preview(input, trust, partial28) {
+  try { return {ok:true,data:checkedMerge(input,trust,partial28),error:null}; }
   catch (err) {
     // A damaged core is not trustworthy. Return no data rather than leaking it.
     let fallback=null;
     try { if (payloadHash(input.core)===input.expectedCoreHash) fallback=structuredClone(input.core); } catch {}
     return {ok:false,data:fallback,error:String(err.message)};
   }
+}
+
+export function previewMerge(input, trust) {
+  return preview(input,trust,false);
+}
+// Simulation only. Never writes to production. The signer boundary must
+// explicitly select this release mode; candidate metadata cannot select it.
+export function previewPartial28(input, trust) {
+  return preview(input,trust,true);
 }
