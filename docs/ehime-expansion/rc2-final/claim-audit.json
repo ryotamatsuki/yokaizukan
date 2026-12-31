@@ -139,7 +139,7 @@
       "number": "P06",
       "articleId": "draft-matsuyama-yugafuchi",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "川は、土地の名前や物語を考える入り口にもなります。松山市の石手川上流にある湧ヶ淵には、人の姿に化ける大蛇の伝承があると県の観光案内に紹介されています。淵（ふち）という地形の名前にも注目しましょう。蛇の物語と川の地形は、別々の資料を使って調べられます。\n\n案内は伝承を紹介する資料であり、怪異が実在した証明ではありません。奥道後の渓谷で、花こう岩の岩場があると案内されています。案内には一部が通行禁止ともあるので、現地に向かわず地形資料を見ましょう。\n\n- 資料：いよ観ネット「湧ヶ淵」大蛇の説明、https://www.iyokannet.jp/spot/4249\n- 固有主張候補：松山市の石手川上流の淵／大蛇が人の姿になる伝承。歴史的初出・日文研カード未確認。\n- 地理：site候補。安全な見学の可否は別課題。地点・通行状況未確定。\n- クイズ：伝承が残る場所は？（川の淵／お城の広間／海上の灯台）\n- ミッション：地形図で川と淵という地形の名前を調べよう。水辺への立ち入り不要。",
       "claimIds": [
         "draft-matsuyama-yugafuchi-claim-1",
@@ -163,7 +163,7 @@
       "number": "P07",
       "articleId": "draft-imabari-taizakihana",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "海を行き来する鯨に、人々はどんな思いを重ねてきたのでしょう。愛媛県史は、旧宮窪町の鯛崎鼻に立つ地蔵と鯨が関わる伝承を収録しています。鯨の行動を地蔵へのお礼参りと解釈した地域の語りです。お礼参りとは、願いがかなった後などに感謝を伝えるお参りのことです。\n\n物語は海辺の暮らしと信仰の関わりを考える材料になります。鯨の実際の行動を説明する生態資料とは種類が異なります。地蔵の現存・来歴や伝承の初出は、さらに別の資料で確かめたいところです。\n\n- 資料：愛媛県史 民俗下「愛媛の伝説」鯨の礼参り、https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628\n- 補助：今治市文化振興課、https://www.city.imabari.ehime.jp/bunka/info/kujira/ （現代アニメの映像・表現は不使用）。\n- 主張候補：旧宮窪町鯛崎鼻／石地蔵／鯨の感謝にまつわる伝承。\n- 地理：siteまたはmarineの区別が必要。地蔵と遊泳したという描写の海域を同じピンにしない。\n- クイズ：伝承の海の動物は？（鯨／海亀／タコ）\n- ミッション：鯨に関する自然科学の資料と、この伝承の資料を見比べよう。",
       "claimIds": [
         "draft-imabari-taizakihana-claim-1",
@@ -185,7 +185,7 @@
       "number": "P08",
       "articleId": "draft-niihama-kojoro",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "木々の集まる神社には、建物とは違う目印もあります。新居浜市の一宮神社では、境内の大きな楠と小女郎狸という名前が結びつきます。県公式観光案内は、一番楠と呼ばれる木に関する狸伝承と根元の祠（ほこら・小さなまつり場所）について紹介しています。\n\n木の名前と祠の記録から、土地の伝承を読み解けます。松山の狸の物語と同じ動物が登場しても、記録の場所と対象は別々に確かめる必要があります。\n\n- 資料：県史 民俗下「愛媛の伝説」狸伝説、https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628\n- 物件・地理補助：いよ観ネット「一宮神社」一番楠、https://www.iyokannet.jp/spot/1808\n- 主張候補：新居浜の一宮神社／一番楠／小女郎狸と祠。松山騒動との関連・成立年代未確認。\n- 地理：site候補。祠の座標・公開可否は未確認。\n- クイズ：小女郎狸と結びつく木は？（楠／松／椿）\n- ミッション：地域の木に残された名前や説明板を公開資料で調べよう。",
       "claimIds": [
         "draft-niihama-kojoro-claim-1",
@@ -214,7 +214,7 @@
       "number": "P09",
       "articleId": "draft-saijo-kizaemon",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "狸の伝承は、動物の不思議な力だけでなく、昔の人が考えた知恵や機転にも目を向けさせてくれます。愛媛県史と西条市の民話集には喜左衛門という狸の名が記録されています。県史では旧東予市北条の狸が香川県の屋島の狸と競う話を紹介しています。西条市の民話では大喜味神社と結びつけて語られます。競争の舞台と神社の場所、現在の祭りの有無は別々に調べます。\n\n何が本当に起きたかを決めつけるのではなく、どこでどんな狸の物語が伝わってきたのかを調べるのが大切です。松山の八百八狸との関係は、類似した動物というだけで結論を出しません。\n\n- 資料：県史 民俗下「愛媛の伝説」狸伝説、https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628\n- 補助：西条市「喜左衛門狸」https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html\n- 主張候補：旧東予市に関わる狸伝承／喜左衛門の名／他の狸と競う記録。神社と寺の位置・祭祀の現在は未確認。\n- 地理：regional候補。個々の祠・寺の所在は別途検証。\n- クイズ：県史で喜左衛門が競った狸はどこの土地の狸？（屋島／道後／宇和島）\n- ミッション：土地ごとの狸の名前と記録の出典を比較しよう。",
       "claimIds": [
         "draft-saijo-kizaemon-claim-1",
@@ -244,8 +244,8 @@
       "number": "P10",
       "articleId": "draft-saijo-ikigi",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
-      "draftTextInventory": "仏像を見ていると、姿や彫られ方にも物語があることに気づきます。西条市の民話には、丹原の地蔵にまつわり、弘法大師と天邪鬼が登場する記録があります。弘法大師（こうぼうだいし）は空海のこと。天邪鬼（あまのじゃく）は、この話で人の仕事を妨げる存在として語られます。市の地域資料によれば、四尾山の麓にある正善寺の本尊が生木地蔵で、耳欠け地蔵という別の呼び名もあります。\n\n市の民話ではクス、市の地域資料ではヒノキと木の名前が異なります。伝承中の木と実物の材質は別に考えます。仏像の作りや信仰の由来を考えるきっかけになりますが、仏像の制作年代・作者を証明する資料とは区別します。伝承上の信仰を病気の治療法として扱わないことも大切です。\n\n- 資料：西条市「生木のお地蔵さん」https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html\n- 補助資料：西条市・丹原東中学校区地域資料、PDF 5頁「おしぶの森（生木地蔵）」https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5\n- 主張候補：丹原の地蔵／弘法大師／天邪鬼が彫刻を妨げるという記録／正善寺の本尊／耳欠け地蔵の名称。市民話の楠と地域資料の檜という表記差を確認。実物の材を断定しない。原資料・現物未確認。衛門三郎との重複は別審査。\n- 地理：site候補（四尾山麓、正善寺）。座標未確認。\n- クイズ：彫刻を妨げる存在として伝えられるのは？（天邪鬼／山姥／鵺）\n- ミッション：仏像の制作年代を調べるにはどんな資料が必要か考えよう。",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "draftTextInventory": "仏像を見ていると、姿や彫られ方にも物語があることに気づきます。西条市の民話には、丹原の地蔵にまつわり、弘法大師と天邪鬼が登場する記録があります。弘法大師（こうぼうだいし）は空海のこと。天邪鬼（あまのじゃく）は、この話で人の仕事を妨げる存在として語られます。市の地域資料によれば、四尾山の麓にある正善寺の本尊が生木地蔵で、耳欠け地蔵という別の呼び名もあります。\n\n市の民話と市の地域資料には、伝承に登場する木としてクス（楠）が記されています。伝承中の木と実物の材質は別に考えます。仏像の作りや信仰の由来を考えるきっかけになりますが、仏像の制作年代・作者を証明する資料とは区別します。伝承上の信仰を病気の治療法として扱わないことも大切です。\n\n- 資料：西条市「生木のお地蔵さん」https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html\n- 補助資料：西条市・丹原東中学校区地域資料、PDF 5頁「おしぶの森（生木地蔵）」https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5\n- 主張候補：丹原の地蔵／弘法大師／天邪鬼が彫刻を妨げるという記録／正善寺の本尊／耳欠け地蔵の名称。地域資料の紙面画像を再確認し、市民話とともに楠の表記を確認。実物の材を断定しない。原資料・現物未確認。衛門三郎との重複は別審査。\n- 地理：site候補（四尾山麓、正善寺）。座標未確認。\n- クイズ：彫刻を妨げる存在として伝えられるのは？（天邪鬼／山姥／鵺）\n- ミッション：仏像の制作年代を調べるにはどんな資料が必要か考えよう。",
       "claimIds": [
         "draft-saijo-ikigi-claim-1",
         "draft-saijo-ikigi-claim-2",
@@ -275,7 +275,7 @@
       "number": "P11",
       "articleId": "draft-saijo-yagedani",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "よく知っている動物が不思議な存在として語られることがあります。西条市の民話集には、峯から千原へ向かう道と化け猫の話が記録されています。市の掲載話で怪異に結びつく道具は、茶釜（ちゃがま・湯をわかす釜）のふたです。道具と伝承の関係を調べると地域の話の特色が見えてきます。\n\n猫という動物の性格・危険性を説明する話ではありません。実際の猫に怖さを結びつけたり傷つけたりせず、昔の人が身近なものから物語を作り伝えたことを考えましょう。\n\n- 資料：西条市「ヤゲ谷の化猫退治」https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html\n- 主張候補：峯～千原の道／化け猫／日常道具のモチーフ。現代再話の展開・台詞・挿絵不使用。古い採集記録未確認。\n- 地理：locality候補（峯～千原）。危険な探索誘導なし。\n- クイズ：市の民話で怪異に結びつく道具は？（茶釜のふた／扇／鏡）\n- ミッション：昔話に登場する身近な動物を資料で探し、実際の動物と区別しよう。",
       "claimIds": [
         "draft-saijo-yagedani-claim-1",
@@ -298,7 +298,7 @@
       "number": "P12",
       "articleId": "draft-saijo-ema",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "絵馬（えま）という名前を聞いたことがありますか。西条市の民話には、桑村に関係する、絵馬の馬をめぐる不思議な話が収められています。市の民話は、桑村の畑と絵馬堂を結びつけています。畑と絵の中の馬という組合せが特徴です。\n\n実際の絵馬がいつ、誰によって描かれたかは別の問題です。古い絵馬や奉納の記録を探すことによって、民話と物件の来歴を比べられます。\n\n- 資料：西条市「手綱を付けられた絵馬」https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html\n- 主張候補：桑村／絵馬に描かれた馬の伝承。絵馬の現存、作者、年代・所在未確認。\n- 地理：locality候補。現存を断定しない。\n- クイズ：登場する絵に描かれた動物は？（馬／鶴／鹿）\n- ミッション：公開資料にある絵馬の写真を閲覧し、描かれた動物を調べよう。",
       "claimIds": [
         "draft-saijo-ema-claim-1",
@@ -321,7 +321,7 @@
       "number": "P13",
       "articleId": "draft-saijo-hyotan",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "かつての農村にとって、水の確保は暮らしと深く関わっていました。西条市の民話集にある国安のひょうたん池の伝承は、池の主として語られる大蛙（おおがえる）と、森の大蛇（おおへび）が登場し、稲作のための水の問題と結びつきます。二つの怪異を同じ池の主としません。\n\n池の水が足りなくなると何が困るのかを考えてみると、物語の背景が見えてきます。物語に登場する池や塚が現在も同じ形で残るとは限らず、地図や古い記録による確認が必要です。\n\n- 資料：西条市「ひょうたん池の伝説」https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html\n- 主張候補：国安／大蛙・大蛇／農業用水の問題を含む伝承。池・塚の現存未確認。現代再話の筋・セリフ・画不使用。\n- 地理：locality候補。池の位置不明。\n- クイズ：村の稲作に欠かせないものとして出てくるのは？（水／石炭／鉄）\n- ミッション：地域の農業用水を図書館や地図で調べよう。",
       "claimIds": [
         "draft-saijo-hyotan-claim-1",
@@ -345,7 +345,7 @@
       "number": "P14",
       "articleId": "draft-kumakogen-nue",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "久万高原町沢渡の赤蔵ヶ池の観光案内には、鵺（ぬえ）の伝承が紹介されています。複数の動物の特徴を併せ持つ怪異（かいい・不思議なもの）で、観光案内ではトラに似た手足などが語られています。愛媛の山の池と京都の鵺の伝承が結び付けられている点が、地域で注目したい特徴です。\n\n池は現実にある場所、鵺の存在や移動は伝承として説明される内容です。京都側の文献と愛媛側の記録の成立時期を調べれば、どのように話が伝えられたかを考えられます。\n\n- 資料：いよ観ネット「赤蔵ヶ池」https://www.iyokannet.jp/spot/3690\n- 地理補助：久万高原町観光協会 https://kuma-kanko.com/spot/spot451/\n- 主張候補：沢渡の池／鵺／京都との関連。『平家物語』ほか原典との関係未精査。全国版の鵺と重複せず地域記録の価値を審査。\n- 地理：site候補。池そのものと伝承上の怪異の場所は区別。\n- クイズ：池にまつわる怪異は？（鵺／牛鬼／河童）\n- ミッション：鵺の伝承を掲載する複数の資料で、場所がどう記されるか調べよう。",
       "claimIds": [
         "draft-kumakogen-nue-claim-1",
@@ -369,7 +369,7 @@
       "number": "P15",
       "articleId": "draft-tobe-omori-oni",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "妖怪に関する物語は、昔の本だけでなく舞台芸術の題材にもなります。愛媛県史の大森彦七についての節は、その名が『太平記』に登場することや、芸能に取り上げられたことを説明しています。砥部町の案内資料には重地地区に伝わる鬼女の話と、魔住ヶ窪の地蔵堂が紹介されています。町の案内PDF第4番本文には、猟楽（舞台の催し）へ向かう途中の話と帰る途中の話が別々に載っています。鬼女の正体についても複数の説明があり、一つの史実にまとめません。地蔵堂は供養（なくなったものをいたむこと）に関係すると説明されています。\n\n同じ人物名を持つ歴史上の記録と、文学の物語とは内容が一致するとは限りません。古典のどの版・箇所で怪異が描かれるかを確認し、地蔵堂という物件と伝承で語られる出現地点は別々に扱います。\n\n- 資料：えひめの記憶・愛媛県史「三 大森彦七」https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896\n- 補助資料：砥部町「陶街道 五十三次 第4番 大森彦七伝説の魔住ヶ窪」、PDF 1頁。https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1\n- 主張候補：県史に大森彦七・『太平記』巻23・芸能の記録／重地地区の鬼女伝承／魔住ヶ窪の地蔵堂。PDF第4番の本文・所在地欄を再確認。古典原文・現地調査は未実施。\n- 地理：site候補（資料に記す地蔵堂所在地：砥部町重光465）。座標未確認。出現地点とは区別。\n- クイズ：県史が紹介する文学作品は？（太平記／竹取物語／徒然草）\n- ミッション：図書館で古典名と登場人物の索引を見てみよう。",
       "claimIds": [
         "draft-tobe-omori-oni-claim-1",
@@ -400,7 +400,7 @@
       "number": "P16",
       "articleId": "draft-ehime-headless-horse",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "一つの怪異の名前でも、地域ごとに違った記録が見つかることがあります。愛媛県史には、首なし馬に関する松山の御幸寺山近くや大洲の春賀などの例があります。春賀の記録では馬が通る道にも別の説が紹介されています。御幸寺山の初期記述すべてが首なしの馬だとは断定しません。すべてを一つの出来事としてつなげるのではなく、記録ごとに場所と由来を区別して読む必要があります。\n\n馬の伝承に登場する人物や歴史上の合戦を同一の出来事とみなさず、史料がどのように語っているかを比べます。地域ごとに別記事を増やすより、一記事内で根拠のある違いを説明できるかを審査します。\n\n- 資料：県史 民俗下「愛媛の伝説」首なし馬 https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628\n- 主張候補：県史の複数地区の記録／松山御幸寺山／大洲春賀。引用される旧地誌の原本未確認、同一性未判定。\n- 地理：multiple候補。旧地名の自治体対応単位で整理、位置不明はピンなし。\n- クイズ：県史で御幸寺山の例と並べて紹介する大洲市の場所は？（春賀／高山／桑村）\n- ミッション：資料ごとに旧地名と現在の自治体を調べ、表にしよう。",
       "claimIds": [
         "draft-ehime-headless-horse-claim-1",
@@ -426,7 +426,7 @@
       "number": "P17",
       "articleId": "draft-ehime-nureonago",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "県史の妖怪の節には、ヌレオナゴ（ぬれおなご・濡れ女子）という南予の怪異の記録があります。旧野村町の冨野川では、洗濯する女性と川の伝承が紹介されています。県史は大洲の踊庭、旧広見町・三間町、旧御荘町・城辺町の例にも触れています。同じ名前でも語られ方は一様ではなく、洗濯の描写は冨野川の例に限ります。\n\n昔の水辺の暮らしを調べる資料として読むこともできます。ただし、伝承の女性が実際に存在したとするものではなく、すべての地域で同じ姿や行動だと決めつけません。\n\n- 資料：県史 民俗上「２ 妖怪」ヌレオナゴ https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556\n- 主張候補：南予に広がる記録／野村町冨野川の洗濯と水辺／複数の記録。旧村詳細・海の怪異コアとの関連未確定。\n- 地理：regional・multiple候補。位置根拠により分類。具体的な川の地点は未確認。\n- クイズ：冨野川の伝承で川辺にいた女性は何をしていた？（洗濯／火を起こす／機織り）\n- ミッション：昔の洗濯方法と現代の方法の違いを生活史資料で調べよう。",
       "claimIds": [
         "draft-ehime-nureonago-claim-1",
@@ -452,7 +452,7 @@
       "number": "P18",
       "articleId": "draft-ehime-azukiarai",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "何かの音だけで語られる不思議があります。愛媛県史の妖怪の節には、旧広見町や丹原町に関わる小豆洗いの音の記録が収録されています。広見の例では炊事場、丹原の例では雨の夜の道という違いが記録されています。どちらも姿が必ず見えないとまでは決めつけません。音を使って語られる地域の不思議として、姿で知られる妖怪とは違った視点から見られます。\n\n小豆が水や桶に触れる音はどんな音なのでしょう。音の印象と伝承を分けて考え、自然の音を妖怪の証拠だとは扱いません。\n\n- 資料：県史 民俗上「２ 妖怪」小豆洗い・小坊主 https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556\n- 主張候補：旧広見町・丹原町の音の怪異。全国型との差・小坊主との区分を要精査。独立記事としては保留し地域記録への統合も検討する。\n- 地理：multiple候補。旧町名単位、地点なし。\n- クイズ：怪異の特徴となるのは？（音／虹の色／花の香り）\n- ミッション：安全な場所で、身の回りにあるものが出す音とその印象を比べよう。",
       "claimIds": [
         "draft-ehime-azukiarai-claim-1",
@@ -475,7 +475,7 @@
       "number": "P19",
       "articleId": "draft-ainan-notsugo",
       "file": "docs/ehime-expansion/priority-drafts.md",
-      "sha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "sha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "draftTextInventory": "愛媛県史には、南予で伝えられるノツゴという呼び名の怪異が取り上げられています。旧内海村の油袋や平碆に関する記録がありますが、油袋では歩行と履物、平碆では船をこぐことに関わる話が記録され、姿や内容を一つに固定できません。\n\n同じ県史の節では松山地方のノツゴ祭も紹介されますが、牛を休ませる行事と南宇和の怪異は別の記録です。資料が述べる地名と記録の種類を確かめながら、南宇和で伝えられたものを扱います。\n\n- 資料：県史 民俗上「２ 妖怪」ノツゴ https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556\n- 主張候補：旧内海村の油袋・平碆／ノツゴという名称の怪異記録。個々の異伝、同名祭礼との違い、現在の地名を精査。\n- 地理：regional候補。位置は未確定、必要かどうかも審査。\n- クイズ：この県史の記録に登場する怪異の呼び名は？（ノツゴ／牛鬼／鵺）\n- ミッション：旧町村名を現在の自治体名と照らし合わせてみよう。",
       "claimIds": [
         "draft-ainan-notsugo-claim-1",
@@ -1236,7 +1236,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-matsuyama-yugafuchi-1",
@@ -1268,7 +1268,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-matsuyama-yugafuchi-1",
@@ -1300,7 +1300,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-matsuyama-yugafuchi-1",
@@ -1332,7 +1332,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-matsuyama-yugafuchi-1",
@@ -1364,7 +1364,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-imabari-taizakihana-1",
@@ -1396,7 +1396,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-imabari-taizakihana-1",
@@ -1428,7 +1428,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-niihama-kojoro-1",
@@ -1460,7 +1460,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-niihama-kojoro-2",
@@ -1492,7 +1492,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-kizaemon-1",
@@ -1524,7 +1524,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-kizaemon-1",
@@ -1556,7 +1556,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-kizaemon-1",
@@ -1588,7 +1588,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-kizaemon-2",
@@ -1620,7 +1620,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-ikigi-1",
@@ -1652,7 +1652,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-ikigi-1",
@@ -1684,7 +1684,7 @@
       "verificationStatus": "pending",
       "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-ikigi-2",
@@ -1698,7 +1698,7 @@
           "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
           "accessedAt": "2026-12-30",
           "verified": true,
-          "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。市民話ページと木の種類の記載が相違するので樹種を断定しない。情報の共通原資料は未調査。"
+          "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。地域資料PDF第5頁（印刷頁80）の紙面を再確認し、市民話ページと同じく楠と読める。伝承内の木であり、実物の材を断定しない。情報の共通原資料は未調査。"
         }
       ],
       "independentSemanticReview": "未確認"
@@ -1716,7 +1716,7 @@
       "verificationStatus": "pending",
       "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-ikigi-2",
@@ -1730,7 +1730,7 @@
           "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
           "accessedAt": "2026-12-30",
           "verified": true,
-          "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。市民話ページと木の種類の記載が相違するので樹種を断定しない。情報の共通原資料は未調査。"
+          "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。地域資料PDF第5頁（印刷頁80）の紙面を再確認し、市民話ページと同じく楠と読める。伝承内の木であり、実物の材を断定しない。情報の共通原資料は未調査。"
         }
       ],
       "independentSemanticReview": "未確認"
@@ -1748,7 +1748,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-ikigi-1",
@@ -1770,7 +1770,7 @@
     {
       "id": "draft-saijo-ikigi-rc2-claim-2",
       "articleId": "draft-saijo-ikigi",
-      "statement": "市の地域資料PDF第5頁では檜と記される。実物の材質は未確認。",
+      "statement": "市の地域資料PDF第5頁（印刷頁80）の伝承では、大師が休んだ木を楠と記す。実物の材質は未確認。",
       "sourceIds": [
         "source-saijo-ikigi-2"
       ],
@@ -1780,7 +1780,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-ikigi-2",
@@ -1794,7 +1794,7 @@
           "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
           "accessedAt": "2026-12-30",
           "verified": true,
-          "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。市民話ページと木の種類の記載が相違するので樹種を断定しない。情報の共通原資料は未調査。"
+          "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。地域資料PDF第5頁（印刷頁80）の紙面を再確認し、市民話ページと同じく楠と読める。伝承内の木であり、実物の材を断定しない。情報の共通原資料は未調査。"
         }
       ],
       "independentSemanticReview": "未確認"
@@ -1812,7 +1812,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-yagedani-1",
@@ -1844,7 +1844,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-yagedani-1",
@@ -1876,7 +1876,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-yagedani-1",
@@ -1908,7 +1908,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-ema-1",
@@ -1940,7 +1940,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-ema-1",
@@ -1972,7 +1972,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-ema-1",
@@ -2004,7 +2004,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-hyotan-1",
@@ -2036,7 +2036,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-hyotan-1",
@@ -2068,7 +2068,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-hyotan-1",
@@ -2100,7 +2100,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-saijo-hyotan-1",
@@ -2132,7 +2132,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-kumakogen-nue-1",
@@ -2164,7 +2164,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-kumakogen-nue-1",
@@ -2196,7 +2196,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-kumakogen-nue-1",
@@ -2228,7 +2228,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-kumakogen-nue-1",
@@ -2260,7 +2260,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-tobe-omori-oni-1",
@@ -2292,7 +2292,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-tobe-omori-oni-1",
@@ -2324,7 +2324,7 @@
       "verificationStatus": "pending",
       "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-tobe-omori-oni-2",
@@ -2356,7 +2356,7 @@
       "verificationStatus": "pending",
       "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-tobe-omori-oni-2",
@@ -2388,7 +2388,7 @@
       "verificationStatus": "pending",
       "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-tobe-omori-oni-2",
@@ -2420,7 +2420,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-tobe-omori-oni-2",
@@ -2452,7 +2452,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-tobe-omori-oni-2",
@@ -2484,7 +2484,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-headless-horse-1",
@@ -2516,7 +2516,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-headless-horse-1",
@@ -2548,7 +2548,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-headless-horse-1",
@@ -2580,7 +2580,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-nureonago-1",
@@ -2612,7 +2612,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-nureonago-1",
@@ -2644,7 +2644,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-nureonago-1",
@@ -2676,7 +2676,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-nureonago-1",
@@ -2708,7 +2708,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-azukiarai-1",
@@ -2740,7 +2740,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-azukiarai-1",
@@ -2772,7 +2772,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ehime-azukiarai-1",
@@ -2804,7 +2804,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ainan-notsugo-1",
@@ -2836,7 +2836,7 @@
       "verificationStatus": "pending",
       "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ainan-notsugo-1",
@@ -2868,7 +2868,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ainan-notsugo-1",
@@ -2900,7 +2900,7 @@
       "verificationStatus": "pending",
       "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。",
       "draftFile": "docs/ehime-expansion/priority-drafts.md",
-      "draftSha256": "fc9d9423a1a2b9f4656326b5036f8516e99678757573bfb724cdb1d76ad9700a",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
       "sourceRecords": [
         {
           "id": "source-ainan-notsugo-1",

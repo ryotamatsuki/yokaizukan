@@ -398,11 +398,11 @@
     {
       "code": "38488",
       "municipality": "鬼北町",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "discoveryIndex": "https://j-folklore.com/pref/ehime",
       "indexListed": true,
-      "independentSearchQuery": "鬼北町 伝説 民話 妖怪 郷土資料 愛媛 えひめの記憶 市町 文化財",
-      "alternativeResultUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+      "independentSearchQuery": "鬼北町 日吉 民話 伝説 鬼北町 教育委員会 文化財 伝承 公式",
+      "alternativeResultUrl": "https://www.town.kihoku.ehime.jp/site/toumyo-jitemple/27320.html",
       "alternativeResultStatus": "individual_section_or_card_observed",
       "candidateIds": [
         "kihoku-tanukiiwa",
@@ -413,9 +413,9 @@
         "ehime-akashaguma"
       ],
       "status": "two_discovery_paths_recorded",
-      "note": "候補の所在地・相互独立性・権利は未確定。",
-      "alternativeLocator": "日文研・伊予の民俗採録カード",
-      "alternativeObservation": "日吉のたぬき岩。原誌は未読。",
+      "note": "旧代替経路：日文研カードID 0200072は今回検索表示のみ、直接取得失敗・原誌未読。市町単位の代替経路に町本文を採用、P04個別の保留は維持。候補の所在地・相互独立性・権利は未確定。",
+      "alternativeLocator": "鬼北町教育課「等妙寺旧境内と鬼北の鬼伝説」本文、等妙寺縁起への言及",
+      "alternativeObservation": "鬼北地域の山岳信仰・鬼王段三郎の伝承を町が紹介する。等妙寺縁起の原本は未確認。日吉のたぬき岩の根拠ではない。候補追加・採否変更なし。",
       "indexCheckedAt": "2026-12-30",
       "independentPathScope": "異なる調査入口・資料種別の確認。候補単位で原資料の独立性を担保するものではない。"
     },
