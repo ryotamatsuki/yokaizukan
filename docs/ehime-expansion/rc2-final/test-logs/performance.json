@@ -1,0 +1,124 @@
+{
+  "articleCount": 11,
+  "browser": "158.0.8127.0",
+  "browserName": "chromium",
+  "runtime": "v24.24.0",
+  "platform": "linux",
+  "cache": "new context per sample",
+  "network": "local HTTP, unthrottled",
+  "samples": 5,
+  "results": [
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "timingsMs": [
+        {
+          "initialSkipAvailable": 1285.85,
+          "openingSkipToReady": 1541.37,
+          "listReady": 658.13,
+          "searchReady": 424.7,
+          "mapReady": 481.44,
+          "detailSourcesReady": 663.96
+        },
+        {
+          "initialSkipAvailable": 497.14,
+          "openingSkipToReady": 1263.54,
+          "listReady": 359.09,
+          "searchReady": 147.29,
+          "mapReady": 364.5,
+          "detailSourcesReady": 669.54
+        },
+        {
+          "initialSkipAvailable": 605.56,
+          "openingSkipToReady": 1220.3,
+          "listReady": 447.94,
+          "searchReady": 219.62,
+          "mapReady": 378.03,
+          "detailSourcesReady": 755.8
+        },
+        {
+          "initialSkipAvailable": 1525.01,
+          "openingSkipToReady": 2096.8,
+          "listReady": 453.44,
+          "searchReady": 447.11,
+          "mapReady": 231.92,
+          "detailSourcesReady": 351.36
+        },
+        {
+          "initialSkipAvailable": 1954.48,
+          "openingSkipToReady": 2567.48,
+          "listReady": 587.45,
+          "searchReady": 661.84,
+          "mapReady": 438.3,
+          "detailSourcesReady": 866.12
+        }
+      ],
+      "mediansMs": {
+        "initialSkipAvailable": 1285.85,
+        "openingSkipToReady": 1541.37,
+        "listReady": 453.44,
+        "searchReady": 424.7,
+        "mapReady": 378.03,
+        "detailSourcesReady": 669.54
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "timingsMs": [
+        {
+          "initialSkipAvailable": 2064.77,
+          "openingSkipToReady": 2325.79,
+          "listReady": 282.61,
+          "searchReady": 183.59,
+          "mapReady": 336.49,
+          "detailSourcesReady": 406.7
+        },
+        {
+          "initialSkipAvailable": 2760.12,
+          "openingSkipToReady": 2235,
+          "listReady": 670.99,
+          "searchReady": 161.2,
+          "mapReady": 765.83,
+          "detailSourcesReady": 334.18
+        },
+        {
+          "initialSkipAvailable": 2233.83,
+          "openingSkipToReady": 1563.12,
+          "listReady": 1660.15,
+          "searchReady": 707.13,
+          "mapReady": 725.63,
+          "detailSourcesReady": 2483.53
+        },
+        {
+          "initialSkipAvailable": 1951.39,
+          "openingSkipToReady": 1783.68,
+          "listReady": 814.58,
+          "searchReady": 336.51,
+          "mapReady": 425.36,
+          "detailSourcesReady": 552.27
+        },
+        {
+          "initialSkipAvailable": 698.9,
+          "openingSkipToReady": 1566.42,
+          "listReady": 1713.21,
+          "searchReady": 876.4,
+          "mapReady": 770.96,
+          "detailSourcesReady": 2093.63
+        }
+      ],
+      "mediansMs": {
+        "initialSkipAvailable": 2064.77,
+        "openingSkipToReady": 1783.68,
+        "listReady": 814.58,
+        "searchReady": 336.51,
+        "mapReady": 725.63,
+        "detailSourcesReady": 552.27
+      }
+    }
+  ]
+}

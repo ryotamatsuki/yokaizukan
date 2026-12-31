@@ -545,7 +545,7 @@
   "allDraftCounts": {
     "drafts": 19,
     "sources": 27,
-    "claimRows": 58,
+    "claimRows": 75,
     "rightsElements": 133,
     "locationProposals": 19,
     "approved": 0
@@ -561,5 +561,46 @@
       "rc2-data-correction.log"
     ],
     "sourceGeographyVerification": "4 changed candidates source preflight; all underlying locations still pending"
+  },
+  "rc2Final": {
+    "acceptanceMatrix": "rc2-final/acceptance-matrix.json",
+    "judgment": {
+      "A": "未達",
+      "B": "未確認",
+      "C": "未達"
+    },
+    "counts": {
+      "drafts": 19,
+      "sources": 27,
+      "claimRows": 75,
+      "rightsElements": 133,
+      "locationProposals": 19,
+      "approved": 0
+    },
+    "browserExisting": {
+      "passed": 36,
+      "total": 36
+    },
+    "browserAdded": {
+      "passed": 2,
+      "total": 2
+    },
+    "rightsMatrix": {
+      "passed": 594,
+      "total": 594
+    },
+    "bindingNegative": {
+      "passed": 55,
+      "total": 55
+    },
+    "signatureNegative": {
+      "passed": 13,
+      "total": 13
+    },
+    "officialCodes": 20,
+    "candidateCodeMatches": 54,
+    "priorityLocationRecords": 19,
+    "independentApproval": 0,
+    "userApproval": 0
   }
 }

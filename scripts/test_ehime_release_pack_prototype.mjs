@@ -161,3 +161,45 @@ const actual=previewMerge(real,realTrust);assert(!actual.ok && actual.data.legen
 assert(ledgers.flatMap(d=>d.publication).every(x=>x.status==='draft'&&!x.approvalRef));
 console.log('PASS real 19 draft records cannot activate release');
 console.log('PASS synthetic rejection cases '+rejects.length+'/'+rejects.length+' plus missing/empty trusted registry 2/2, corrupted core and real draft rejection');
+
+// Separate cryptographic trust boundary, entirely synthetic keys/data.
+const {generateKeyPairSync,sign}=await import('node:crypto');
+const {verifiedAdmission,attestationMessage}=await import('./verify_ehime_approval_attestations.mjs');
+const reviewerKey=generateKeyPairSync('ed25519'),ownerKey=generateKeyPairSync('ed25519');
+const trustConfig={targetCommit:'a'.repeat(40),reviewerId:'fixture-reviewer',ownerId:'fixture-user-NOT-REAL',
+ reviewerPublicKey:reviewerKey.publicKey.export({type:'spki',format:'pem'}),
+ ownerPublicKey:ownerKey.publicKey.export({type:'spki',format:'pem'})};
+const signedFixture=()=>{
+  const {input}=synthetic();
+  const envelopes=input.ledger.publication.map((p,i)=>{
+    p.approval.date='2026-01-02T00:00:00Z';p.selectionReview.date='2026-01-01T00:00:00Z';
+    const entry=input.manifest.entries[i];
+    entry.bundleHash=reviewBundleHash(input.extra,input.ledger,p,entry.asset);
+    const record={schemaVersion:1,targetCommit:trustConfig.targetCommit,articleId:p.articleId,approvalRef:p.approvalRef,
+      bundleHash:entry.bundleHash,reviewerId:trustConfig.reviewerId,ownerId:trustConfig.ownerId,reviewedAt:p.selectionReview.date,approvedAt:p.approval.date};
+    return {record,reviewerSignature:sign(null,attestationMessage(record),reviewerKey.privateKey).toString('base64'),
+      ownerSignature:sign(null,attestationMessage(record),ownerKey.privateKey).toString('base64')};
+  });
+  return {input,envelopes,config:{...trustConfig}};
+};
+let f=signedFixture();assert.equal(verifiedAdmission(f.input,f.envelopes,f.config).data.legends.length,30);
+console.log('PASS signed synthetic positive, no real approvals');
+const signedRejects=[
+ ['missing external trust',f=>f.config=null],
+ ['missing envelope',f=>f.envelopes.pop()],
+ ['fake owner signature',f=>f.envelopes[0].ownerSignature=f.envelopes[0].reviewerSignature],
+ ['fake reviewer signature',f=>f.envelopes[0].reviewerSignature=f.envelopes[0].ownerSignature],
+ ['wrong reviewed commit',f=>f.config.targetCommit='b'.repeat(40)],
+ ['same role keys',f=>f.config.ownerPublicKey=f.config.reviewerPublicKey],
+ ['wrong article',f=>f.envelopes[0].record.articleId='different'],
+ ['wrong date',f=>f.envelopes[0].record.approvedAt='2027-01-01T00:00:00Z'],
+ ['tamper claim',f=>f.input.ledger.claims[0].statement='different'],
+ ['tamper geography',f=>f.input.ledger.locations[0].municipalityCodes=['38442']],
+ ['tamper rights ID',f=>f.input.ledger.rights[0].id='different'],
+ ['tamper rights state',f=>f.input.ledger.rights[0].state='blocked'],
+ ['tamper asset',f=>f.input.assetBytes.set(f.input.manifest.entries[0].asset.path,Buffer.from('bad'))]
+];
+for(const [name,mutate] of signedRejects){const f=signedFixture();mutate(f);const res=verifiedAdmission(f.input,f.envelopes,f.config);assert(!res.ok,name);assert.deepEqual(res.data,f.input.core,name);console.log('PASS signed rejection: '+name);}
+console.log('PASS signed rejections '+signedRejects.length+'/'+signedRejects.length);
+
+{const f=signedFixture();f.input.core.legends[0].name='forged core';f.input.expectedCoreHash=payloadHash(f.input.core);const r=verifiedAdmission(f.input,f.envelopes,f.config);assert(!r.ok);assert.equal(r.data,null);console.log('PASS independent core digest rejects forged fallback');}

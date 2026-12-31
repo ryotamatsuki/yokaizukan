@@ -1,0 +1,1447 @@
+{
+  "codeReference": {
+    "checkedAt": "2026-12-31",
+    "source": "総務省統計局 統計でみる市区町村のすがた2026 第2分冊、愛媛県の表 No.81〜88",
+    "sourceUrl": "https://www.stat.go.jp/data/s-sugata/pdf/bunkatsu2_shi.pdf",
+    "scope": "5桁の市区町村コード・名称のみ独自に転記。旧地名の個別確認は別。",
+    "codes": {
+      "38201": "松山市",
+      "38202": "今治市",
+      "38203": "宇和島市",
+      "38204": "八幡浜市",
+      "38205": "新居浜市",
+      "38206": "西条市",
+      "38207": "大洲市",
+      "38210": "伊予市",
+      "38213": "四国中央市",
+      "38214": "西予市",
+      "38215": "東温市",
+      "38356": "上島町",
+      "38386": "久万高原町",
+      "38401": "松前町",
+      "38402": "砥部町",
+      "38422": "内子町",
+      "38442": "伊方町",
+      "38484": "松野町",
+      "38488": "鬼北町",
+      "38506": "愛南町"
+    }
+  },
+  "candidateCodeRows": [
+    {
+      "candidateId": "matsuyama-yugafuchi",
+      "names": [
+        "松山市"
+      ],
+      "expectedCodes": [
+        "38201"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuyama-yuzuki-fox",
+      "names": [
+        "松山市"
+      ],
+      "expectedCodes": [
+        "38201"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ehime-headless-horse",
+      "names": [
+        "松山市",
+        "大洲市"
+      ],
+      "expectedCodes": [
+        "38201",
+        "38207"
+      ],
+      "scope": "source_and_old_place_preflight",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuyama-takabozu",
+      "names": [
+        "松山市"
+      ],
+      "expectedCodes": [
+        "38201"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "imabari-narabarayama",
+      "names": [
+        "今治市"
+      ],
+      "expectedCodes": [
+        "38202"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "imabari-taizakihana",
+      "names": [
+        "今治市"
+      ],
+      "expectedCodes": [
+        "38202"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uwajima-seibei",
+      "names": [
+        "宇和島市"
+      ],
+      "expectedCodes": [
+        "38203"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uwajima-hakutaku",
+      "names": [
+        "宇和島市"
+      ],
+      "expectedCodes": [
+        "38203"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "yawatahama-ryutanji",
+      "names": [
+        "八幡浜市"
+      ],
+      "expectedCodes": [
+        "38204"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "yawatahama-heike",
+      "names": [
+        "八幡浜市"
+      ],
+      "expectedCodes": [
+        "38204"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "niihama-kojoro",
+      "names": [
+        "新居浜市"
+      ],
+      "expectedCodes": [
+        "38205"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "niihama-yohei",
+      "names": [
+        "新居浜市"
+      ],
+      "expectedCodes": [
+        "38205"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-kizaemon",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-ikigi",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-yagedani",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-enko",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-hyotan",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-ema",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "saijo-kaigura",
+      "names": [
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38206"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ozu-tarui-jizo",
+      "names": [
+        "大洲市"
+      ],
+      "expectedCodes": [
+        "38207"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ozu-ubagai",
+      "names": [
+        "大洲市"
+      ],
+      "expectedCodes": [
+        "38207"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "iyo-goshikihama",
+      "names": [
+        "伊予市"
+      ],
+      "expectedCodes": [
+        "38210"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "iyo-sarei-tengu",
+      "names": [
+        "伊予市"
+      ],
+      "expectedCodes": [
+        "38210"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "shikokuchuo-taise",
+      "names": [
+        "四国中央市"
+      ],
+      "expectedCodes": [
+        "38213"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "shikokuchuo-nennen",
+      "names": [
+        "四国中央市"
+      ],
+      "expectedCodes": [
+        "38213"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "seiyo-enko-komainu",
+      "names": [
+        "西予市"
+      ],
+      "expectedCodes": [
+        "38214"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "seiyo-edobuchi",
+      "names": [
+        "西予市"
+      ],
+      "expectedCodes": [
+        "38214"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "seiyo-giant-waraji",
+      "names": [
+        "西予市"
+      ],
+      "expectedCodes": [
+        "38214"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "toon-tonosanmichi",
+      "names": [
+        "東温市"
+      ],
+      "expectedCodes": [
+        "38215"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "toon-tengu",
+      "names": [
+        "東温市"
+      ],
+      "expectedCodes": [
+        "38215"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kumakogen-nue",
+      "names": [
+        "久万高原町"
+      ],
+      "expectedCodes": [
+        "38386"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kumakogen-yamanba",
+      "names": [
+        "久万高原町"
+      ],
+      "expectedCodes": [
+        "38386"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "masaki-takihime",
+      "names": [
+        "松前町"
+      ],
+      "expectedCodes": [
+        "38401"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "tobe-donko",
+      "names": [
+        "砥部町"
+      ],
+      "expectedCodes": [
+        "38402"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "tobe-omori-oni",
+      "names": [
+        "砥部町"
+      ],
+      "expectedCodes": [
+        "38402"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uchiko-onigakudo",
+      "names": [
+        "内子町"
+      ],
+      "expectedCodes": [
+        "38422"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uchiko-omonoishi",
+      "names": [
+        "内子町"
+      ],
+      "expectedCodes": [
+        "38422"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uchiko-sunamaki",
+      "names": [
+        "内子町"
+      ],
+      "expectedCodes": [
+        "38422"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uchiko-tokihime",
+      "names": [
+        "内子町"
+      ],
+      "expectedCodes": [
+        "38422"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ikata-amidaike",
+      "names": [
+        "伊方町"
+      ],
+      "expectedCodes": [
+        "38442"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuno-enko",
+      "names": [
+        "松野町"
+      ],
+      "expectedCodes": [
+        "38484"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuno-tenjin",
+      "names": [
+        "松野町"
+      ],
+      "expectedCodes": [
+        "38484"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kihoku-tanukiiwa",
+      "names": [
+        "鬼北町"
+      ],
+      "expectedCodes": [
+        "38488"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kihoku-tangotajima",
+      "names": [
+        "鬼北町"
+      ],
+      "expectedCodes": [
+        "38488"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kihoku-ryuonosaki",
+      "names": [
+        "鬼北町"
+      ],
+      "expectedCodes": [
+        "38488"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ainan-sasayama",
+      "names": [
+        "愛南町"
+      ],
+      "expectedCodes": [
+        "38506"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ainan-kura-nouyama",
+      "names": [
+        "愛南町"
+      ],
+      "expectedCodes": [
+        "38506"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "kamijima-ikina-yamanba",
+      "names": [
+        "上島町"
+      ],
+      "expectedCodes": [
+        "38356"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ehime-nureonago",
+      "names": [
+        "西予市",
+        "大洲市",
+        "愛南町",
+        "鬼北町",
+        "宇和島市"
+      ],
+      "expectedCodes": [
+        "38214",
+        "38207",
+        "38506",
+        "38488",
+        "38203"
+      ],
+      "scope": "source_and_old_place_preflight",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ehime-azukiarai",
+      "names": [
+        "鬼北町",
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38488",
+        "38206"
+      ],
+      "scope": "source_and_old_place_preflight",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ehime-akashaguma",
+      "names": [
+        "鬼北町",
+        "宇和島市",
+        "西条市"
+      ],
+      "expectedCodes": [
+        "38488",
+        "38203",
+        "38206"
+      ],
+      "scope": "source_and_old_place_preflight",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "ainan-notsugo",
+      "names": [
+        "愛南町"
+      ],
+      "expectedCodes": [
+        "38506"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "matsuno-amagataki",
+      "names": [
+        "松野町"
+      ],
+      "expectedCodes": [
+        "38484"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    },
+    {
+      "candidateId": "uwajima-onji-yamanba",
+      "names": [
+        "宇和島市"
+      ],
+      "expectedCodes": [
+        "38203"
+      ],
+      "scope": "registered_name_to_official_code_only",
+      "independentLocationReview": "pending"
+    }
+  ],
+  "priorityLocations": [
+    {
+      "id": "pilot-seiyo-enko-komainu-location",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "municipalityCodes": [
+        "38214"
+      ],
+      "historicalPlace": "明浜町高山・若宮神社",
+      "precision": "site",
+      "sourceIds": [
+        "source-seiyo-enko-komainu",
+        "source-seiyo-enko-komainu-cultural-heritage"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "市文化財・西予市観光物産協会の住所が対応。座標未取得。制作担当による事前確認。独立審査未実施。 所蔵館の複製と原資料を区別。原資料の製作・寄進年を1881年と記載、鯛を持つ造形と恩返しの伝承。市解説の全国唯一という説明とは事例数が異なる。どちらの全国件数も断定しない。 座標未確定。",
+      "reviewed": false,
+      "number": "P01",
+      "candidateId": "seiyo-enko-komainu",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "role": "evidence",
+          "sourceType": "official_cultural_property",
+          "title": "市指定 河童の狛犬",
+          "authorOrEditor": "西予市",
+          "year": "2018",
+          "edition": "オンライン版（原誌・紙版の現物未確認）",
+          "locator": "市指定・所在地・石像・指定年月日",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+        },
+        {
+          "id": "source-seiyo-enko-komainu-cultural-heritage",
+          "role": "evidence",
+          "sourceType": "institutional_collection_explanation",
+          "title": "河童（エンコ）の狛犬（複製）",
+          "authorOrEditor": "愛媛県歴史文化博物館（所蔵館）／文化遺産オンライン",
+          "year": null,
+          "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+          "locator": "解説・原資料（若宮神社蔵）",
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。所蔵館の複製と原資料を区別。原資料の製作・寄進年を1881年と記載、鯛を持つ造形と恩返しの伝承。市解説の全国唯一という説明とは事例数が異なる。どちらの全国件数も断定しない。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-location",
+      "articleId": "pilot-kumakogen-yamanba",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "historicalPlace": "旧美川村高山",
+      "precision": "locality",
+      "sourceIds": [
+        "source-kumakogen-yamanba"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "県史・町村合併・農業集落高山の名称を照合。祠の位置未確認。制作担当による事前確認。独立審査未実施。",
+      "reviewed": false,
+      "number": "P02",
+      "candidateId": "kumakogen-yamanba",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-yamanba",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史 民俗 下・正月と餅の民俗",
+          "authorOrEditor": "森正史",
+          "year": "1984",
+          "edition": "オンライン版（原誌・紙版の現物未確認）",
+          "locator": "正月と餅の民俗・事例15（個別カード掲載頁p442、オンライン本文の頁境界は未確認）",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "pilot-tobe-donko-location",
+      "articleId": "pilot-tobe-donko",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "historicalPlace": "田ノ浦",
+      "precision": "locality",
+      "sourceIds": [
+        "source-tobe-donko"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "県史の田ノ浦地区は確認、池の現況・地点不明。制作担当による事前確認。独立審査未実施。",
+      "reviewed": false,
+      "number": "P03",
+      "candidateId": "tobe-donko",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-tobe-donko",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史 民俗 下・愛媛の伝説",
+          "authorOrEditor": "秋田忠俊",
+          "year": "1984",
+          "edition": "オンライン版（原誌・紙版の現物未確認）",
+          "locator": "愛媛の伝説・ドンコ（個別カード掲載頁p593、オンライン本文の頁境界は未確認）",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-location",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "municipalityCodes": [
+        "38488"
+      ],
+      "historicalPlace": "父野川・板巻橋付近",
+      "precision": "locality",
+      "sourceIds": [
+        "source-kihoku-tanukiiwa"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "個別カード再取得失敗（検索表示有）。原誌本文・旧橋・岩の位置未確認。制作担当による事前確認。独立審査未実施。",
+      "reviewed": false,
+      "number": "P04",
+      "candidateId": "kihoku-tanukiiwa",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-kihoku-tanukiiwa",
+          "role": "evidence",
+          "sourceType": "academic_database_card",
+          "title": "伊予の民俗 第16号 日吉の昔ばなし",
+          "authorOrEditor": "松岡正志",
+          "year": "1976",
+          "edition": "オンライン版（原誌・紙版の現物未確認）",
+          "locator": "日文研0200072（原誌p31の要約）",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "accessedAt": "2026-12-30",
+          "verified": false,
+          "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。 再閲覧で個別URLの本文取得に失敗。検索表示で概要が確認可能。県史の文献一覧に原誌の書誌あり、原誌本文・所蔵未確認。 RC2では個別カード本文の再取得・原誌未確認のため verified=false。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "pilot-masaki-takihime-location",
+      "articleId": "pilot-masaki-takihime",
+      "municipalityCodes": [
+        "38401"
+      ],
+      "historicalPlace": "四ツ黒大権現",
+      "precision": "site",
+      "sourceIds": [
+        "source-masaki-takihime"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "町公式の別の地域史で東古泉下組の四ツ黒小字を確認、社座標は未確認。制作担当による事前確認。独立審査未実施。",
+      "reviewed": false,
+      "number": "P05",
+      "candidateId": "masaki-takihime",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-masaki-takihime",
+          "role": "evidence",
+          "sourceType": "official_local_explanation",
+          "title": "四ツ黒大権現",
+          "authorOrEditor": "松前町",
+          "year": "2018",
+          "edition": "オンライン版（原誌・紙版の現物未確認）",
+          "locator": "瀧姫伝説・瀧姫からおたたへ",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節・カードに実際に記載されている情報のみ。独立確認未実施。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-location",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "municipalityCodes": [
+        "38201"
+      ],
+      "historicalPlace": "湧ヶ淵",
+      "precision": "site",
+      "sourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false,
+      "number": "P06",
+      "candidateId": "matsuyama-yugafuchi",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "role": "evidence",
+          "sourceType": "official_tourism_explanation",
+          "title": "いよ観ネット「湧ヶ淵」",
+          "authorOrEditor": "愛媛県観光物産協会",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "湧ヶ淵の個別解説",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-imabari-taizakihana-location",
+      "articleId": "draft-imabari-taizakihana",
+      "municipalityCodes": [
+        "38202"
+      ],
+      "historicalPlace": "旧宮窪町鯛崎鼻",
+      "precision": "site",
+      "sourceIds": [
+        "source-imabari-taizakihana-1",
+        "source-imabari-taizakihana-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false,
+      "number": "P07",
+      "candidateId": "imabari-taizakihana",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-imabari-taizakihana-1",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "authorOrEditor": "秋田忠俊",
+          "year": "1984",
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "鯨の礼参り記録",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        },
+        {
+          "id": "source-imabari-taizakihana-2",
+          "role": "evidence",
+          "sourceType": "official_local_explanation",
+          "title": "今治市・鯛崎島の地蔵",
+          "authorOrEditor": "今治市",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "文化振興課・鯛崎島の地蔵",
+          "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-niihama-kojoro-location",
+      "articleId": "draft-niihama-kojoro",
+      "municipalityCodes": [
+        "38205"
+      ],
+      "historicalPlace": "一宮神社",
+      "precision": "site",
+      "sourceIds": [
+        "source-niihama-kojoro-1",
+        "source-niihama-kojoro-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false,
+      "number": "P08",
+      "candidateId": "niihama-kojoro",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-niihama-kojoro-1",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "authorOrEditor": "秋田忠俊",
+          "year": "1984",
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "狸伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        },
+        {
+          "id": "source-niihama-kojoro-2",
+          "role": "evidence",
+          "sourceType": "official_tourism_explanation",
+          "title": "いよ観ネット「一宮神社」",
+          "authorOrEditor": "愛媛県観光物産協会",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "一宮神社",
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-saijo-kizaemon-location",
+      "articleId": "draft-saijo-kizaemon",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "大喜味神社",
+      "precision": "regional",
+      "sourceIds": [
+        "source-saijo-kizaemon-1",
+        "source-saijo-kizaemon-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false,
+      "number": "P09",
+      "candidateId": "saijo-kizaemon",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-saijo-kizaemon-1",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "authorOrEditor": "秋田忠俊",
+          "year": "1984",
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "狸伝説",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        },
+        {
+          "id": "source-saijo-kizaemon-2",
+          "role": "evidence",
+          "sourceType": "official_local_retelling",
+          "title": "喜左衛門狸",
+          "authorOrEditor": "西条市",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "喜左衛門狸",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-saijo-ikigi-location",
+      "articleId": "draft-saijo-ikigi",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "丹原・四尾山麓 生木山正善寺",
+      "precision": "site",
+      "sourceIds": [
+        "source-saijo-ikigi-1",
+        "source-saijo-ikigi-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。市民話ページと木の種類の記載が相違するので樹種を断定しない。情報の共通原資料は未調査。 座標未確定。",
+      "reviewed": false,
+      "number": "P10",
+      "candidateId": "saijo-ikigi",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ikigi-1",
+          "role": "evidence",
+          "sourceType": "official_local_retelling",
+          "title": "生木のお地蔵さん",
+          "authorOrEditor": "西条市",
+          "year": "2015",
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "生木のお地蔵さん",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        },
+        {
+          "id": "source-saijo-ikigi-2",
+          "role": "evidence",
+          "sourceType": "official_local_education_pdf",
+          "title": "丹原東中学校区 地域資料",
+          "authorOrEditor": "西条市",
+          "year": null,
+          "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+          "locator": "PDF 5頁「10 おしぶの森（生木地蔵）」",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。市民話ページと木の種類の記載が相違するので樹種を断定しない。情報の共通原資料は未調査。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-saijo-yagedani-location",
+      "articleId": "draft-saijo-yagedani",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "峯〜千原",
+      "precision": "locality",
+      "sourceIds": [
+        "source-saijo-yagedani-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false,
+      "number": "P11",
+      "candidateId": "saijo-yagedani",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-saijo-yagedani-1",
+          "role": "evidence",
+          "sourceType": "official_local_retelling",
+          "title": "ヤゲ谷の化猫退治",
+          "authorOrEditor": "西条市",
+          "year": "2015",
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "ヤゲ谷の化猫退治",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-saijo-ema-location",
+      "articleId": "draft-saijo-ema",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "桑村",
+      "precision": "locality",
+      "sourceIds": [
+        "source-saijo-ema-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false,
+      "number": "P12",
+      "candidateId": "saijo-ema",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-saijo-ema-1",
+          "role": "evidence",
+          "sourceType": "official_local_retelling",
+          "title": "手綱を付けられた絵馬",
+          "authorOrEditor": "西条市",
+          "year": "2015",
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "手綱を付けられた絵馬",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-saijo-hyotan-location",
+      "articleId": "draft-saijo-hyotan",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "国安",
+      "precision": "locality",
+      "sourceIds": [
+        "source-saijo-hyotan-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false,
+      "number": "P13",
+      "candidateId": "saijo-hyotan",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "role": "evidence",
+          "sourceType": "official_local_retelling",
+          "title": "ひょうたん池の伝説",
+          "authorOrEditor": "西条市",
+          "year": "2015",
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "ひょうたん池の伝説",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-kumakogen-nue-location",
+      "articleId": "draft-kumakogen-nue",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "historicalPlace": "赤蔵ヶ池",
+      "precision": "site",
+      "sourceIds": [
+        "source-kumakogen-nue-1",
+        "source-kumakogen-nue-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false,
+      "number": "P14",
+      "candidateId": "kumakogen-nue",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "role": "evidence",
+          "sourceType": "official_tourism_explanation",
+          "title": "いよ観ネット「赤蔵ヶ池」",
+          "authorOrEditor": "愛媛県観光物産協会",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "赤蔵ヶ池",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        },
+        {
+          "id": "source-kumakogen-nue-2",
+          "role": "evidence",
+          "sourceType": "official_tourism_explanation",
+          "title": "赤蔵ヶ池",
+          "authorOrEditor": "久万高原町観光協会",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "赤蔵ヶ池",
+          "url": "https://kuma-kanko.com/spot/spot451/",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-tobe-omori-oni-location",
+      "articleId": "draft-tobe-omori-oni",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "historicalPlace": "砥部町重地地区・魔住ヶ窪（地蔵堂：重光465）",
+      "precision": "site",
+      "sourceIds": [
+        "source-tobe-omori-oni-1",
+        "source-tobe-omori-oni-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。 座標未確定。",
+      "reviewed": false,
+      "number": "P15",
+      "candidateId": "tobe-omori-oni",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-tobe-omori-oni-1",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史・三 大森彦七",
+          "authorOrEditor": "愛媛県（編）",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "三 大森彦七",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        },
+        {
+          "id": "source-tobe-omori-oni-2",
+          "role": "evidence",
+          "sourceType": "official_local_guide_pdf",
+          "title": "陶街道 五十三次 第4番 大森彦七伝説の魔住ヶ窪",
+          "authorOrEditor": "砥部町",
+          "year": null,
+          "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+          "locator": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内",
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-ehime-headless-horse-location",
+      "articleId": "draft-ehime-headless-horse",
+      "municipalityCodes": [
+        "38201",
+        "38207"
+      ],
+      "historicalPlace": "松山市御幸寺山付近・大洲市春賀（その他の記録は統合検討）",
+      "precision": "multiple_locations",
+      "sourceIds": [
+        "source-ehime-headless-horse-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 県史 民俗下「首なし馬」御幸寺山・春賀の段落を確認。 現行市町コード訂正（独立再査読待ち、座標未付与）。",
+      "reviewed": false,
+      "number": "P16",
+      "candidateId": "ehime-headless-horse",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-ehime-headless-horse-1",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史 民俗下・愛媛の伝説",
+          "authorOrEditor": "秋田忠俊",
+          "year": "1984",
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "首なし馬",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-ehime-nureonago-location",
+      "articleId": "draft-ehime-nureonago",
+      "municipalityCodes": [
+        "38214",
+        "38207",
+        "38506",
+        "38488",
+        "38203"
+      ],
+      "historicalPlace": "旧野村町冨野川・大洲市菅田・旧広見町・旧三間町・旧御荘町長洲・旧城辺町桜岡",
+      "precision": "regional",
+      "sourceIds": [
+        "source-ehime-nureonago-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 県史 民俗上「ヌレオナゴ」に旧城辺町桜岡と旧三間町を明記。城辺未確認という査読の記載と異なるため、再査読で照合する。 現行市町コード訂正（独立再査読待ち、座標未付与）。",
+      "reviewed": false,
+      "number": "P17",
+      "candidateId": "ehime-nureonago",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史 民俗上・妖怪",
+          "authorOrEditor": "愛媛県（編）",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "ヌレオナゴ",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-ehime-azukiarai-location",
+      "articleId": "draft-ehime-azukiarai",
+      "municipalityCodes": [
+        "38488",
+        "38206"
+      ],
+      "historicalPlace": "旧広見町・旧丹原町",
+      "precision": "multiple_locations",
+      "sourceIds": [
+        "source-ehime-azukiarai-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 県史 民俗上「小豆洗い・小坊主」と県立図書館合併表を照合。 現行市町コード訂正（独立再査読待ち、座標未付与）。",
+      "reviewed": false,
+      "number": "P18",
+      "candidateId": "ehime-azukiarai",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-ehime-azukiarai-1",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史 民俗上・妖怪",
+          "authorOrEditor": "愛媛県（編）",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "小豆洗い・小坊主",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    },
+    {
+      "id": "draft-ainan-notsugo-location",
+      "articleId": "draft-ainan-notsugo",
+      "municipalityCodes": [
+        "38506"
+      ],
+      "historicalPlace": "旧内海村油袋・平碆",
+      "precision": "regional",
+      "sourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false,
+      "number": "P19",
+      "candidateId": "ainan-notsugo",
+      "codeMatch": true,
+      "sourceRecords": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "role": "evidence",
+          "sourceType": "prefectural_history_online",
+          "title": "愛媛県史 民俗上・妖怪",
+          "authorOrEditor": "愛媛県（編）",
+          "year": null,
+          "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+          "locator": "ノツゴ",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "accessedAt": "2026-12-30",
+          "verified": true,
+          "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+        }
+      ],
+      "pinAllowed": false,
+      "semanticReview": "未確認"
+    }
+  ],
+  "counts": {
+    "officialCodes": 20,
+    "candidateCodeMatches": 54,
+    "priorityLedgerCodeMatches": 19,
+    "independentLocationApprovals": 0,
+    "newPins": 0
+  },
+  "note": "登録名称の照合。旧地名・伝承範囲・精度の独立判断とは別。"
+}

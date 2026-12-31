@@ -1457,6 +1457,227 @@
       },
       "verificationStatus": "pending",
       "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rc2-claim-1",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "観光案内の備考に一部通行禁止の記載がある。",
+      "sourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "locatorBySource": {
+        "source-matsuyama-yugafuchi-1": "湧ヶ淵の個別解説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rc2-claim-2",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "観光案内は奥道後の渓谷・花こう岩の岩場を説明する。",
+      "sourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "locatorBySource": {
+        "source-matsuyama-yugafuchi-1": "湧ヶ淵の個別解説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-kizaemon-rc2-claim-1",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "県史では旧東予市北条の喜左衛門狸と屋島の狸との競争を記録する。",
+      "sourceIds": [
+        "source-saijo-kizaemon-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-kizaemon-1": "狸伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-kizaemon-rc2-claim-2",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "西条市の民話は大喜味神社と喜左衛門狸を関連づける。",
+      "sourceIds": [
+        "source-saijo-kizaemon-2"
+      ],
+      "locatorBySource": {
+        "source-saijo-kizaemon-2": "喜左衛門狸"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-ikigi-rc2-claim-1",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "市民話では楠と記される。",
+      "sourceIds": [
+        "source-saijo-ikigi-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-1": "生木のお地蔵さん"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-ikigi-rc2-claim-2",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "市の地域資料PDF第5頁では檜と記される。実物の材質は未確認。",
+      "sourceIds": [
+        "source-saijo-ikigi-2"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-2": "PDF 5頁「10 おしぶの森（生木地蔵）」"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-yagedani-rc2-claim-1",
+      "articleId": "draft-saijo-yagedani",
+      "statement": "市民話で茶釜のふたが怪異に関わる道具として登場する。",
+      "sourceIds": [
+        "source-saijo-yagedani-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-yagedani-1": "ヤゲ谷の化猫退治"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-ema-rc2-claim-1",
+      "articleId": "draft-saijo-ema",
+      "statement": "市民話は桑村の畑と絵馬堂を結びつける。",
+      "sourceIds": [
+        "source-saijo-ema-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-ema-1": "手綱を付けられた絵馬"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-hyotan-rc2-claim-1",
+      "articleId": "draft-saijo-hyotan",
+      "statement": "市民話は大蛙を池の主、大蛇を森の怪異として区別し、稲作の水をめぐる記録を掲載する。",
+      "sourceIds": [
+        "source-saijo-hyotan-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-hyotan-1": "ひょうたん池の伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-kumakogen-nue-rc2-claim-1",
+      "articleId": "draft-kumakogen-nue",
+      "statement": "県観光案内では鵺の手足をトラに似たものとして説明する。",
+      "sourceIds": [
+        "source-kumakogen-nue-1"
+      ],
+      "locatorBySource": {
+        "source-kumakogen-nue-1": "赤蔵ヶ池"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-rc2-claim-1",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "砥部町の陶街道資料第4番は猟楽への往路と帰路の異伝を別々に載せる。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-rc2-claim-2",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "同資料は地蔵堂の建立を供養と結びつけ、鬼女の正体にも異なる説明を載せる。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ehime-headless-horse-rc2-claim-1",
+      "articleId": "draft-ehime-headless-horse",
+      "statement": "県史の春賀の段落では馬の通路について異説が記載される。",
+      "sourceIds": [
+        "source-ehime-headless-horse-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-headless-horse-1": "首なし馬"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ehime-nureonago-rc2-claim-1",
+      "articleId": "draft-ehime-nureonago",
+      "statement": "県史ヌレオナゴ節には大洲踊庭、旧広見町・三間町、旧御荘町・城辺町桜岡の記録がある。",
+      "sourceIds": [
+        "source-ehime-nureonago-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-nureonago-1": "ヌレオナゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ehime-azukiarai-rc2-claim-1",
+      "articleId": "draft-ehime-azukiarai",
+      "statement": "広見の例は炊事場、丹原の例は雨夜の道で音が聞こえると記録する。",
+      "sourceIds": [
+        "source-ehime-azukiarai-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-azukiarai-1": "小豆洗い・小坊主"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ainan-notsugo-rc2-claim-1",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "旧内海村油袋の記録は歩行・履物、平碆の記録は船の操作の怪異に関係する。",
+      "sourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "locatorBySource": {
+        "source-ainan-notsugo-1": "ノツゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ainan-notsugo-rc2-claim-2",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "同節末尾には松山地方の牛に関わるノツゴ祭の記録がある。",
+      "sourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "locatorBySource": {
+        "source-ainan-notsugo-1": "ノツゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
     }
   ],
   "rights": [
@@ -2872,7 +3093,9 @@
       ],
       "claimIds": [
         "draft-matsuyama-yugafuchi-claim-1",
-        "draft-matsuyama-yugafuchi-claim-2"
+        "draft-matsuyama-yugafuchi-claim-2",
+        "draft-matsuyama-yugafuchi-rc2-claim-1",
+        "draft-matsuyama-yugafuchi-rc2-claim-2"
       ],
       "rightsIds": [
         "draft-matsuyama-yugafuchi-rights-body",
@@ -2971,7 +3194,9 @@
       ],
       "claimIds": [
         "draft-saijo-kizaemon-claim-1",
-        "draft-saijo-kizaemon-claim-2"
+        "draft-saijo-kizaemon-claim-2",
+        "draft-saijo-kizaemon-rc2-claim-1",
+        "draft-saijo-kizaemon-rc2-claim-2"
       ],
       "rightsIds": [
         "draft-saijo-kizaemon-rights-body",
@@ -3006,7 +3231,9 @@
         "draft-saijo-ikigi-claim-1",
         "draft-saijo-ikigi-claim-2",
         "draft-saijo-ikigi-claim-3",
-        "draft-saijo-ikigi-claim-4"
+        "draft-saijo-ikigi-claim-4",
+        "draft-saijo-ikigi-rc2-claim-1",
+        "draft-saijo-ikigi-rc2-claim-2"
       ],
       "rightsIds": [
         "draft-saijo-ikigi-rights-body",
@@ -3038,7 +3265,8 @@
       ],
       "claimIds": [
         "draft-saijo-yagedani-claim-1",
-        "draft-saijo-yagedani-claim-2"
+        "draft-saijo-yagedani-claim-2",
+        "draft-saijo-yagedani-rc2-claim-1"
       ],
       "rightsIds": [
         "draft-saijo-yagedani-rights-body",
@@ -3070,7 +3298,8 @@
       ],
       "claimIds": [
         "draft-saijo-ema-claim-1",
-        "draft-saijo-ema-claim-2"
+        "draft-saijo-ema-claim-2",
+        "draft-saijo-ema-rc2-claim-1"
       ],
       "rightsIds": [
         "draft-saijo-ema-rights-body",
@@ -3103,7 +3332,8 @@
       "claimIds": [
         "draft-saijo-hyotan-claim-1",
         "draft-saijo-hyotan-claim-2",
-        "draft-saijo-hyotan-claim-3"
+        "draft-saijo-hyotan-claim-3",
+        "draft-saijo-hyotan-rc2-claim-1"
       ],
       "rightsIds": [
         "draft-saijo-hyotan-rights-body",
@@ -3137,7 +3367,8 @@
       "claimIds": [
         "draft-kumakogen-nue-claim-1",
         "draft-kumakogen-nue-claim-2",
-        "draft-kumakogen-nue-claim-3"
+        "draft-kumakogen-nue-claim-3",
+        "draft-kumakogen-nue-rc2-claim-1"
       ],
       "rightsIds": [
         "draft-kumakogen-nue-rights-body",
@@ -3173,7 +3404,9 @@
         "draft-tobe-omori-oni-claim-2",
         "draft-tobe-omori-oni-claim-3",
         "draft-tobe-omori-oni-claim-4",
-        "draft-tobe-omori-oni-claim-5"
+        "draft-tobe-omori-oni-claim-5",
+        "draft-tobe-omori-oni-rc2-claim-1",
+        "draft-tobe-omori-oni-rc2-claim-2"
       ],
       "rightsIds": [
         "draft-tobe-omori-oni-rights-body",
@@ -3205,7 +3438,8 @@
       ],
       "claimIds": [
         "draft-ehime-headless-horse-claim-1",
-        "draft-ehime-headless-horse-claim-2"
+        "draft-ehime-headless-horse-claim-2",
+        "draft-ehime-headless-horse-rc2-claim-1"
       ],
       "rightsIds": [
         "draft-ehime-headless-horse-rights-body",
@@ -3238,7 +3472,8 @@
       "claimIds": [
         "draft-ehime-nureonago-claim-1",
         "draft-ehime-nureonago-claim-2",
-        "draft-ehime-nureonago-claim-3"
+        "draft-ehime-nureonago-claim-3",
+        "draft-ehime-nureonago-rc2-claim-1"
       ],
       "rightsIds": [
         "draft-ehime-nureonago-rights-body",
@@ -3270,7 +3505,8 @@
       ],
       "claimIds": [
         "draft-ehime-azukiarai-claim-1",
-        "draft-ehime-azukiarai-claim-2"
+        "draft-ehime-azukiarai-claim-2",
+        "draft-ehime-azukiarai-rc2-claim-1"
       ],
       "rightsIds": [
         "draft-ehime-azukiarai-rights-body",
@@ -3302,7 +3538,9 @@
       ],
       "claimIds": [
         "draft-ainan-notsugo-claim-1",
-        "draft-ainan-notsugo-claim-2"
+        "draft-ainan-notsugo-claim-2",
+        "draft-ainan-notsugo-rc2-claim-1",
+        "draft-ainan-notsugo-rc2-claim-2"
       ],
       "rightsIds": [
         "draft-ainan-notsugo-rights-body",
