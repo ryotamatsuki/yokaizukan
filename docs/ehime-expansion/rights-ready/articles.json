@@ -1,0 +1,2124 @@
+{
+  "schemaVersion": 1,
+  "reviewRole": "制作担当による引用・権利リスク低減稿。独立審査でも許諾でもない",
+  "baseCommit": "69f0332201a2c99892c8c1fc43d7a5c065f7641f",
+  "releaseAllowed": false,
+  "articles": [
+    {
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "title": "河童の狛犬",
+      "region": "西予市明浜町高山",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-seiyo-enko-komainu",
+        "title": "市指定 河童の狛犬",
+        "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+        "locator": "所在地・所有者、解説（L50–62）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "municipal_description",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P01-F01",
+          "text": "西予市の文化財紹介には、若宮神社が所有する河童の石像が掲載されています。地元での呼び名はエンコ様です。",
+          "sourceId": "source-seiyo-enko-komainu"
+        }
+      ],
+      "editorial": {
+        "lead": "神社の入り口にいるものといえば狛犬（こまいぬ）が思い浮かびます。別の姿をした石像に注目すると、その土地ならではの信仰を考える手がかりになります。",
+        "quiz": {
+          "question": "地元での呼び名は？",
+          "answer": "エンコ様",
+          "claimIds": [
+            "P01-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "石像と博物館の複製を混同しない。原物・複製の年代、造形、恩返しの詳細は再照合待ち。",
+      "revisionSha256": "39a7aef397261b991c699a91079fed14fe5367e4522743bb06d884b888b69cf1"
+    },
+    {
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "title": "山姥と正月の餅",
+      "region": "久万高原町（旧美川村高山）",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-kumakogen-yamanba",
+        "title": "愛媛県史 民俗 下・正月と餅の民俗",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+        "locator": "事例15（L48）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "prefectural_history_online",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P02-F01",
+          "text": "『愛媛県史』の旧美川村高山の記録には、山姥（やまんば）と正月に三日間餅を食べない習わしが登場します。",
+          "sourceId": "source-kumakogen-yamanba"
+        }
+      ],
+      "editorial": {
+        "lead": "お正月の習わしは地域ごとに違います。伝承を読んだら、昔の記録と今の生活を分けて考えよう。",
+        "quiz": {
+          "question": "記録にある餅断ちの期間は？",
+          "answer": "正月の三日間",
+          "claimIds": [
+            "P02-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "現在の習俗と原採集記録は未確認。",
+      "revisionSha256": "a43d3bbe7dae394fe8661c1310739b44fba45cc00d4025ec507127566a91eae1"
+    },
+    {
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "title": "ドンコが池",
+      "region": "砥部町田ノ浦",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-tobe-donko",
+        "title": "愛媛県史 民俗 下・愛媛の伝説",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+        "locator": "ドンコの伝承（L108）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "prefectural_history_online",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P03-F01",
+          "text": "『愛媛県史』には、砥部町田ノ浦の池を舞台に、人のことばを話すドンコの話が載っています。",
+          "sourceId": "source-tobe-donko"
+        }
+      ],
+      "editorial": {
+        "lead": "ドンコという名前だけで実際の魚や動物の種類を決めることはできません。生き物の観察と伝承の読み解きは別の調べ方です。",
+        "quiz": {
+          "question": "伝承に出るドンコの特徴は？",
+          "answer": "人のことばを話す",
+          "claimIds": [
+            "P03-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "生物種、正確な池の位置、類話の独立性は未確認。",
+      "revisionSha256": "be24dbbea6cceeda2c5b757952f49e303ec4bb4ccd381b2f81ad3c64c16e887e"
+    },
+    {
+      "number": "P04",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "title": "日吉の昔ばなし",
+      "region": null,
+      "status": "hold_original_unread",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-kihoku-tanukiiwa",
+        "title": "伊予の民俗 第16号 日吉の昔ばなし",
+        "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+        "locator": "『伊予の民俗』16号31頁（既存索引情報、原誌未読）",
+        "checkedAt": "2026-12-31",
+        "access": "index_only_original_unread",
+        "sourceType": "bibliographic_index",
+        "notOriginal": true
+      },
+      "facts": [],
+      "editorial": null,
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "no_public_content",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "原誌未取得。索引を根拠に本文を作らない。",
+      "revisionSha256": "7eade0a20c5803d078c02d84c6ced0aa0a7eb2ff864344b8537c8168c27ebb64"
+    },
+    {
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "title": "瀧姫と四ツ黒大権現",
+      "region": "松前町",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-masaki-takihime",
+        "title": "四ツ黒大権現",
+        "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+        "locator": "瀧姫から「おたた」へ（L51–53）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "municipal_description",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P05-F01",
+          "text": "松前町の四ツ黒大権現の紹介には、瀧姫（たきひめ）と、松前で行商をしていた女性を指す「おたた」という呼び名が登場します。",
+          "sourceId": "source-masaki-takihime"
+        }
+      ],
+      "editorial": {
+        "lead": "行商（ぎょうしょう）とは、品物を持って売りに行く仕事です。伝説と昔の仕事の記録を別々に調べると、地域の生活を学べます。",
+        "quiz": {
+          "question": "町の資料に出る行商女性の呼び名は？",
+          "answer": "おたた",
+          "claimIds": [
+            "P05-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "別資料の渡航理由を合成しない。語源・史実は断定しない。",
+      "revisionSha256": "573b7462cb9f65049af1a94b262aa92c29b2ddd6034bd6f92c8327f8ac0049dc"
+    },
+    {
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "title": "湧ヶ淵の大蛇",
+      "region": "松山市",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-matsuyama-yugafuchi-1",
+        "title": "いよ観ネット「湧ヶ淵」",
+        "url": "https://www.iyokannet.jp/spot/4249",
+        "locator": "観光案内本文（L52）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "tourism_secondary",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P06-F01",
+          "text": "県観光サイトは、石手川の上流にある湧ヶ淵（ゆがふち）を大蛇の伝説が伝わる場所として紹介しています。",
+          "sourceId": "source-matsuyama-yugafuchi-1"
+        }
+      ],
+      "editorial": {
+        "lead": "淵（ふち）は川で水が深くなっているところです。川の形や名前と物語の関係に目を向けてみよう。現地には立ち入らず資料で調べよう。",
+        "quiz": {
+          "question": "湧ヶ淵は何という川の上流？",
+          "answer": "石手川",
+          "claimIds": [
+            "P06-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "通行状況・原採集資料未確認。現地誘導なし。",
+      "revisionSha256": "b8494ef71cac079323758f40c797b9f933fcb560ae79675d1a8db078cba4ec45"
+    },
+    {
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "title": "鯛崎鼻の地蔵と鯨",
+      "region": "今治市（旧宮窪町）",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-imabari-taizakihana-1",
+        "title": "愛媛県史 民俗下・愛媛の伝説",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+        "locator": "鯛崎鼻の記事（L106）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "prefectural_history_online",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P07-F01",
+          "text": "『愛媛県史』には、旧宮窪町の鯛崎鼻（たいざきはな）の石地蔵とクジラを結びつける伝承が記録されています。クジラの行動を地蔵へのお礼と考えた語りです。",
+          "sourceId": "source-imabari-taizakihana-1"
+        }
+      ],
+      "editorial": {
+        "lead": "海の動物にまつわる伝承から、その土地でどのように海を見ていたかを考えてみよう。動物の生態についての説明とは区別しよう。",
+        "quiz": {
+          "question": "どんな海の動物が登場する？",
+          "answer": "クジラ",
+          "claimIds": [
+            "P07-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "地蔵の現存・位置、初出は未確認。",
+      "revisionSha256": "1916a65adc66543f063c11a4b615b413df977b1546637591bc8594ceefd6c2da"
+    },
+    {
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "title": "一番楠と小女郎狸",
+      "region": "新居浜市",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-niihama-kojoro-2",
+        "title": "いよ観ネット「一宮神社」",
+        "url": "https://www.iyokannet.jp/spot/1808",
+        "locator": "一宮神社の紹介本文（L52）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "tourism_secondary",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P08-F01",
+          "text": "県観光サイトの一宮神社の紹介では、一番楠（いちばんくす）と呼ばれる木が小女郎狸（こじょろうだぬき）の伝承と結びつけられています。木の根元に祠があると紹介されています。",
+          "sourceId": "source-niihama-kojoro-2"
+        }
+      ],
+      "editorial": {
+        "lead": "祠（ほこら）は神などをまつる小さな建物です。伝承の登場人物だけでなく、土地の木や建物にも注目してみよう。",
+        "quiz": {
+          "question": "小女郎狸と結びつく木の名前は？",
+          "answer": "一番楠",
+          "claimIds": [
+            "P08-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "祠の現状・独立記事の重複審査待ち。",
+      "revisionSha256": "dc6ebf9524c0cd0de335e2487a252553655e3cb0c0600fcd7cb83593717906b0"
+    },
+    {
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "title": "喜左衛門狸",
+      "region": "西条市",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-saijo-kizaemon-2",
+        "title": "喜左衛門狸",
+        "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+        "locator": "民話本文（L148）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "municipal_description",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P09-F01",
+          "text": "西条市の民話集には、大喜味神社と喜左衛門狸（きざえもんだぬき）を結びつける話があります。",
+          "sourceId": "source-saijo-kizaemon-2"
+        }
+      ],
+      "editorial": {
+        "lead": "狸の物語を読むときは、名前とその土地の結びつきを確かめよう。同じ動物が登場するからといって、別の地域の話を一つにまとめないことも大切です。",
+        "quiz": {
+          "question": "市の民話で喜左衛門と結びつく神社は？",
+          "answer": "大喜味神社",
+          "claimIds": [
+            "P09-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "県史の旧東予の異伝、松山狸・小女郎狸との独立性は再査読。",
+      "revisionSha256": "3538b57b6dcd57c9812aa411b9c983b4ddeeb66250e47b614c175a163c34a4c2"
+    },
+    {
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "title": "生木のお地蔵さん",
+      "region": "西条市丹原",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-saijo-ikigi-1",
+        "title": "生木のお地蔵さん",
+        "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+        "locator": "民話本文（L150–152）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "municipal_description",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P10-F01",
+          "text": "西条市の民話では、丹原の地蔵にまつわる話に弘法大師と天邪鬼（あまのじゃく）が登場します。",
+          "sourceId": "source-saijo-ikigi-1"
+        }
+      ],
+      "editorial": {
+        "lead": "弘法大師（こうぼうだいし）は空海のことです。天邪鬼は人に逆らう性質をもつ鬼として語られることがあります。地蔵の姿と伝承のつながりを資料で考えてみよう。",
+        "quiz": {
+          "question": "地蔵の民話に登場する鬼は？",
+          "answer": "天邪鬼",
+          "claimIds": [
+            "P10-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "樹種を断定せず。PDF・資料間の表記・実物照合待ち。",
+      "revisionSha256": "1e853c95fdb3c49eb6922d0b0f25a91fe5c833cb052da3518f6b171cd31e15d5"
+    },
+    {
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "title": "ヤゲ谷の化け猫",
+      "region": "西条市",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-saijo-yagedani-1",
+        "title": "ヤゲ谷の化猫退治",
+        "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+        "locator": "民話本文（L150）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "municipal_description",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P11-F01",
+          "text": "西条市のヤゲ谷の民話には、峯から千原へ向かう道に現れる化け猫が登場します。",
+          "sourceId": "source-saijo-yagedani-1"
+        }
+      ],
+      "editorial": {
+        "lead": "道を舞台にした話を探すと、昔の人の移動や地域のつながりに目を向けるきっかけになります。夜道を探しに行く必要はありません。",
+        "quiz": {
+          "question": "民話に登場する化ける動物は？",
+          "answer": "猫",
+          "claimIds": [
+            "P11-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "地名の範囲・原採集記録は未確認。",
+      "revisionSha256": "3f23991217a2ff580a4410758fc89f74fd4897dc50230fc7e80366c1f7bd4761"
+    },
+    {
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "title": "手綱を付けられた絵馬",
+      "region": "西条市桑村",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-saijo-ema-1",
+        "title": "手綱を付けられた絵馬",
+        "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+        "locator": "民話本文（L148–149）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "municipal_description",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P12-F01",
+          "text": "西条市の民話集には、桑村の畑と絵馬（えま）の馬が結びつく話があります。",
+          "sourceId": "source-saijo-ema-1"
+        }
+      ],
+      "editorial": {
+        "lead": "絵馬は願いなどを書いたり絵を描いたりして神社などに納めるものです。絵に描かれた動物が物語に登場するところに注目してみよう。",
+        "quiz": {
+          "question": "民話に登場する絵馬の動物は？",
+          "answer": "馬",
+          "claimIds": [
+            "P12-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "絵馬の現存・場所・原記録は未確認。",
+      "revisionSha256": "6fc61d4be8bfc71da16b78e9efc0910ff8b74aefee55a5659dd427aea0098a02"
+    },
+    {
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "title": "ひょうたん池",
+      "region": "西条市国安",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-saijo-hyotan-1",
+        "title": "ひょうたん池の伝説",
+        "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+        "locator": "民話本文（L148–149）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "municipal_description",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P13-F01",
+          "text": "西条市の民話には、国安のひょうたん池と、池の大きなカエル、森の大きなヘビが登場します。",
+          "sourceId": "source-saijo-hyotan-1"
+        }
+      ],
+      "editorial": {
+        "lead": "ひょうたんという形の名前がつく池に、どんな物語が残るのでしょう。水辺の生き物を題材にした伝承と実際の生き物を区別して読もう。",
+        "quiz": {
+          "question": "池にまつわる二つの動物は？",
+          "answer": "カエルとヘビ",
+          "claimIds": [
+            "P13-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "池・塚の現状、稲作との因果・原記録は再照合。",
+      "revisionSha256": "b6e5bd003378a7dec554974329e5951fdf351ad13c60b2a27a004ccb821c14fb"
+    },
+    {
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "title": "赤蔵ヶ池の鵺",
+      "region": "久万高原町",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-kumakogen-nue-1",
+        "title": "いよ観ネット「赤蔵ヶ池」",
+        "url": "https://www.iyokannet.jp/spot/3690",
+        "locator": "観光案内本文（L48）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "tourism_secondary",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P14-F01",
+          "text": "県観光サイトは赤蔵ヶ池について、鵺（ぬえ）の伝説を紹介しています。池の水は農業用水などにも使われると記されています。",
+          "sourceId": "source-kumakogen-nue-1"
+        }
+      ],
+      "editorial": {
+        "lead": "鵺とは何かを考えるときには、この池の資料と、ほかの土地に伝わる鵺の話を分けて読んでみよう。",
+        "quiz": {
+          "question": "池に伝わる怪異の名前は？",
+          "answer": "鵺",
+          "claimIds": [
+            "P14-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "地元資料・伝承の初出待ち。池の読みは独立確認後に付記。",
+      "revisionSha256": "c65c92a7f6d0c95c6eabdca7678a83d75ec7cf090ce1428d5799e39a284bbd20"
+    },
+    {
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "title": "大森彦七と鬼女伝説",
+      "region": "砥部町・松前町（県史の地域記載）",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-tobe-omori-oni-1",
+        "title": "愛媛県史・三 大森彦七",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+        "locator": "三 大森彦七（L19–21）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "prefectural_history_online",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P15-F01",
+          "text": "『愛媛県史』は、砥部や松前に関係する武将・大森彦七（おおもりひこしち）と、『太平記』巻23や芸能の鬼女伝説を紹介しています。",
+          "sourceId": "source-tobe-omori-oni-1"
+        }
+      ],
+      "editorial": {
+        "lead": "武将についての歴史記録と、物語として語られた怪異は別に読み解こう。昔の舞台作品が物語を伝える方法の一つだったことにも注目できます。",
+        "quiz": {
+          "question": "県史が挙げる古い物語の書名は？",
+          "answer": "太平記",
+          "claimIds": [
+            "P15-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "砥部町PDF本文・伝承地点・古典原文未確認。",
+      "revisionSha256": "f6b8529154d077841f4f933d834d6112ea9d7be103d230486d9a7c2714b1c88b"
+    },
+    {
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "title": "首なし馬",
+      "region": "複数地域（個別位置未確定）",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-ehime-headless-horse-1",
+        "title": "愛媛県史 民俗下・愛媛の伝説",
+        "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+        "locator": "首なし馬・夜行の神の節（L72ほか）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "prefectural_history_online",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P16-F01",
+          "text": "『愛媛県史』は、頭のない馬に関わる伝承を複数の地域について記録しています。",
+          "sourceId": "source-ehime-headless-horse-1"
+        }
+      ],
+      "editorial": {
+        "lead": "一つの怪異の名前で、異なる土地の話が見つかることがあります。場所ごとの違いを表にして、話を混ぜずに比べよう。",
+        "quiz": {
+          "question": "この伝承の馬には何がない？",
+          "answer": "頭",
+          "claimIds": [
+            "P16-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "春賀・松山のそれぞれの位置、異伝の個別再照合が必要。",
+      "revisionSha256": "eb7d9ddc5b6c32aeac46772feae6c264888277e9e58295594cffe080f300599a"
+    },
+    {
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "title": "ヌレオナゴ",
+      "region": "西予市（旧野村町冨野川）・南予",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-ehime-nureonago-1",
+        "title": "愛媛県史 民俗上・妖怪",
+        "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+        "locator": "ヌレオナゴの節（L27–30）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "prefectural_history_online",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P17-F01",
+          "text": "『愛媛県史』には、旧野村町冨野川の駄場川で洗濯する女性の怪異、ヌレオナゴの記録があります。旧城辺町桜岡にも別の記録があります。",
+          "sourceId": "source-ehime-nureonago-1"
+        }
+      ],
+      "editorial": {
+        "lead": "同じ名前の怪異であっても、語られる場所や内容は違います。地名を手がかりに、それぞれの資料を別々に読んでみよう。",
+        "quiz": {
+          "question": "冨野川の記録の女性は何をしている？",
+          "answer": "洗濯",
+          "claimIds": [
+            "P17-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "旧城辺町桜岡の明記を根拠として再査読依頼。異伝・範囲の審査待ち。",
+      "revisionSha256": "eb8245886380fd58717932a0e43464ed367d125f9963e8cc7d9dc2baf5913640"
+    },
+    {
+      "number": "P18",
+      "articleId": "draft-ehime-azukiarai",
+      "title": "小豆洗い",
+      "region": "鬼北町（旧広見町）・西条市（旧丹原町）",
+      "status": "hold_duplicate_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-ehime-azukiarai-1",
+        "title": "愛媛県史 民俗上・妖怪",
+        "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+        "locator": "小豆洗い・小坊主（L31–32）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "prefectural_history_online",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P18-F01",
+          "text": "『愛媛県史』には、旧広見町と旧丹原町の小豆洗いに関する話があり、音を手がかりとした怪異として記録されています。",
+          "sourceId": "source-ehime-azukiarai-1"
+        }
+      ],
+      "editorial": {
+        "lead": "見た姿だけでなく、音によって伝えられる怪異もあります。資料に書かれている音を、現実の音の原因とは区別しよう。",
+        "quiz": {
+          "question": "小豆洗いの話の手がかりは？",
+          "answer": "音",
+          "claimIds": [
+            "P18-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "既存の全国記事・愛媛記事と独立した記事になるか再査読。",
+      "revisionSha256": "54aabe42eae02b42e51bc613f857d6a73732d4f840e50851999f8794278f3929"
+    },
+    {
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "title": "ノツゴ",
+      "region": "愛南町（旧内海村）",
+      "status": "pending_independent_review",
+      "published": false,
+      "independentApproved": false,
+      "userApproved": false,
+      "source": {
+        "id": "source-ainan-notsugo-1",
+        "title": "愛媛県史 民俗上・妖怪",
+        "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+        "locator": "ノツゴ（L52–55）",
+        "checkedAt": "2026-12-31",
+        "access": "web_text_observed",
+        "sourceType": "prefectural_history_online",
+        "notOriginal": true
+      },
+      "facts": [
+        {
+          "id": "P19-F01",
+          "text": "『愛媛県史』には、旧内海村の油袋と平碆におけるノツゴの伝承が別々に記録されています。",
+          "sourceId": "source-ainan-notsugo-1"
+        }
+      ],
+      "editorial": {
+        "lead": "同じ呼び名でも場所によって違う話が語られます。地名を調べるときは昔の町村名と現在の市町名を区別しよう。",
+        "quiz": {
+          "question": "旧内海村の資料に登場する怪異の呼び名は？",
+          "answer": "ノツゴ",
+          "claimIds": [
+            "P19-F01"
+          ]
+        },
+        "mission": "出典を家や学校で読み、記事の地名と資料名をノートに書いてみよう。現地訪問は不要です。"
+      },
+      "assets": [],
+      "quotations": [],
+      "coordinates": null,
+      "rights": {
+        "method": "original_explanation_of_facts",
+        "thirdPartyTextCopied": false,
+        "thirdPartyImagesUsed": false,
+        "thirdPartyMapDataUsed": false,
+        "independentReviewer": null,
+        "approval": null
+      },
+      "remaining": "油袋・平碆の異伝、地名読み・位置の再照合待ち。",
+      "revisionSha256": "7e565c475406caf45213a2a71416ae885a18bc56d17b9ba2d510b7570d24dbbd"
+    }
+  ],
+  "reconciliation": [
+    {
+      "legacyId": "pilot-seiyo-enko-komainu-rights-body",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P01/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-seiyo-enko-komainu-rights-lead",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P01/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-seiyo-enko-komainu-rights-quiz",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P01/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-seiyo-enko-komainu-rights-mission",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P01/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-seiyo-enko-komainu-rights-location",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P01/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-seiyo-enko-komainu-rights-image",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-seiyo-enko-komainu-rights-image-caption",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kumakogen-yamanba-rights-body",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P02/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kumakogen-yamanba-rights-lead",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P02/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kumakogen-yamanba-rights-quiz",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P02/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kumakogen-yamanba-rights-mission",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P02/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kumakogen-yamanba-rights-location",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P02/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kumakogen-yamanba-rights-image",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kumakogen-yamanba-rights-image-caption",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-tobe-donko-rights-body",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P03/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-tobe-donko-rights-lead",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P03/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-tobe-donko-rights-quiz",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P03/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-tobe-donko-rights-mission",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P03/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-tobe-donko-rights-location",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P03/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-tobe-donko-rights-image",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-tobe-donko-rights-image-caption",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kihoku-tanukiiwa-rights-body",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "body",
+      "disposition": "held_no_content",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kihoku-tanukiiwa-rights-lead",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "lead",
+      "disposition": "held_no_content",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kihoku-tanukiiwa-rights-quiz",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "quiz",
+      "disposition": "held_no_content",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kihoku-tanukiiwa-rights-mission",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "mission",
+      "disposition": "held_no_content",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kihoku-tanukiiwa-rights-location",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "location",
+      "disposition": "held_no_content",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kihoku-tanukiiwa-rights-image",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "image",
+      "disposition": "held_no_content",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-kihoku-tanukiiwa-rights-image-caption",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "image-caption",
+      "disposition": "held_no_content",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-masaki-takihime-rights-body",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P05/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-masaki-takihime-rights-lead",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P05/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-masaki-takihime-rights-quiz",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P05/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-masaki-takihime-rights-mission",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P05/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-masaki-takihime-rights-location",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P05/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-masaki-takihime-rights-image",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "pilot-masaki-takihime-rights-image-caption",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-matsuyama-yugafuchi-rights-body",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P06/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-matsuyama-yugafuchi-rights-lead",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P06/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-matsuyama-yugafuchi-rights-quiz",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P06/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-matsuyama-yugafuchi-rights-mission",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P06/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-matsuyama-yugafuchi-rights-location",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P06/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-matsuyama-yugafuchi-rights-image",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-matsuyama-yugafuchi-rights-image-caption",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-imabari-taizakihana-rights-body",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P07/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-imabari-taizakihana-rights-lead",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P07/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-imabari-taizakihana-rights-quiz",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P07/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-imabari-taizakihana-rights-mission",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P07/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-imabari-taizakihana-rights-location",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P07/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-imabari-taizakihana-rights-image",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-imabari-taizakihana-rights-image-caption",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-niihama-kojoro-rights-body",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P08/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-niihama-kojoro-rights-lead",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P08/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-niihama-kojoro-rights-quiz",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P08/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-niihama-kojoro-rights-mission",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P08/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-niihama-kojoro-rights-location",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P08/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-niihama-kojoro-rights-image",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-niihama-kojoro-rights-image-caption",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-kizaemon-rights-body",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P09/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-kizaemon-rights-lead",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P09/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-kizaemon-rights-quiz",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P09/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-kizaemon-rights-mission",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P09/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-kizaemon-rights-location",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P09/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-kizaemon-rights-image",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-kizaemon-rights-image-caption",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ikigi-rights-body",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P10/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ikigi-rights-lead",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P10/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ikigi-rights-quiz",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P10/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ikigi-rights-mission",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P10/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ikigi-rights-location",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P10/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ikigi-rights-image",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ikigi-rights-image-caption",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-yagedani-rights-body",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P11/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-yagedani-rights-lead",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P11/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-yagedani-rights-quiz",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P11/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-yagedani-rights-mission",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P11/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-yagedani-rights-location",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P11/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-yagedani-rights-image",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-yagedani-rights-image-caption",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ema-rights-body",
+      "articleId": "draft-saijo-ema",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P12/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ema-rights-lead",
+      "articleId": "draft-saijo-ema",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P12/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ema-rights-quiz",
+      "articleId": "draft-saijo-ema",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P12/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ema-rights-mission",
+      "articleId": "draft-saijo-ema",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P12/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ema-rights-location",
+      "articleId": "draft-saijo-ema",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P12/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ema-rights-image",
+      "articleId": "draft-saijo-ema",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-ema-rights-image-caption",
+      "articleId": "draft-saijo-ema",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-hyotan-rights-body",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P13/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-hyotan-rights-lead",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P13/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-hyotan-rights-quiz",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P13/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-hyotan-rights-mission",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P13/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-hyotan-rights-location",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P13/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-hyotan-rights-image",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-saijo-hyotan-rights-image-caption",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-kumakogen-nue-rights-body",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P14/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-kumakogen-nue-rights-lead",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P14/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-kumakogen-nue-rights-quiz",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P14/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-kumakogen-nue-rights-mission",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P14/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-kumakogen-nue-rights-location",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P14/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-kumakogen-nue-rights-image",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-kumakogen-nue-rights-image-caption",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-tobe-omori-oni-rights-body",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P15/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-tobe-omori-oni-rights-lead",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P15/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-tobe-omori-oni-rights-quiz",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P15/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-tobe-omori-oni-rights-mission",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P15/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-tobe-omori-oni-rights-location",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P15/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-tobe-omori-oni-rights-image",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-tobe-omori-oni-rights-image-caption",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-headless-horse-rights-body",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P16/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-headless-horse-rights-lead",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P16/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-headless-horse-rights-quiz",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P16/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-headless-horse-rights-mission",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P16/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-headless-horse-rights-location",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P16/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-headless-horse-rights-image",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-headless-horse-rights-image-caption",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-nureonago-rights-body",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P17/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-nureonago-rights-lead",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P17/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-nureonago-rights-quiz",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P17/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-nureonago-rights-mission",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P17/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-nureonago-rights-location",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P17/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-nureonago-rights-image",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-nureonago-rights-image-caption",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-azukiarai-rights-body",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P18/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-azukiarai-rights-lead",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P18/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-azukiarai-rights-quiz",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P18/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-azukiarai-rights-mission",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P18/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-azukiarai-rights-location",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P18/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-azukiarai-rights-image",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ehime-azukiarai-rights-image-caption",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ainan-notsugo-rights-body",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "body",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P19/facts",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ainan-notsugo-rights-lead",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "lead",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P19/editorial.lead",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ainan-notsugo-rights-quiz",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "quiz",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P19/editorial.quiz",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ainan-notsugo-rights-mission",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "mission",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P19/editorial.mission",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ainan-notsugo-rights-location",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "location",
+      "disposition": "replaced_pending_review",
+      "replacement": "articles/P19/region",
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ainan-notsugo-rights-image",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "image",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    },
+    {
+      "legacyId": "draft-ainan-notsugo-rights-image-caption",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "image-caption",
+      "disposition": "omitted",
+      "replacement": null,
+      "independentApproved": false
+    }
+  ],
+  "mapDispositions": [
+    {
+      "articleId": "pilot-seiyo-enko-komainu",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "pilot-kumakogen-yamanba",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "pilot-tobe-donko",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "pilot-masaki-takihime",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-matsuyama-yugafuchi",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-imabari-taizakihana",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-niihama-kojoro",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-saijo-kizaemon",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-saijo-ikigi",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-saijo-yagedani",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-saijo-ema",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-saijo-hyotan",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-kumakogen-nue",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-tobe-omori-oni",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-ehime-headless-horse",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-ehime-nureonago",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-ehime-azukiarai",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    },
+    {
+      "articleId": "draft-ainan-notsugo",
+      "disposition": "omitted_no_map_data_or_pin",
+      "independentApproved": false
+    }
+  ]
+}
