@@ -94,7 +94,19 @@ async function inspect(width,mode){
  await l('#ehimeSearch').fill('ドンコ');await l('#legendGrid .legend-card').waitFor();
  assert.ok(await firstFiltered.evaluate(el=>el===document.querySelector('#legendGrid .legend-card')),'cached card identity after filter reset');
  await l('#ehimeSearch').fill('');assert.equal(await page.locator('#legendGrid .legend-card').count(),28);
-
+ // Offscreen cards remain real DOM and can be reached without a search.
+ if(mode==='full'){
+  const last=page.locator('#legendGrid .legend-card').last();
+  await last.scrollIntoViewIfNeeded();
+  await last.locator('img').evaluate(img=>img.decode());
+  const finalId=await last.locator('[data-open-detail]').getAttribute('data-open-detail');
+  await click('#legendGrid [data-open-detail="'+finalId+'"]');
+  await l('.rc-stage img').evaluate(img=>img.decode());
+  await overflow();
+  await click('.legend-modal__close');
+  assert.equal(await page.locator('.rc-stage').count(),0);
+  await l('#legendGrid .legend-card').scrollIntoViewIfNeeded();
+ }
  await nav('map');assert.equal(await page.locator('#mapLegendList button').count(),28);
  assert.equal(await page.locator('#ehimeMap .map-marker').count(),11);
  await click('#mapLegendList button:nth-child(12)');await click('.legend-modal__close');
@@ -139,6 +151,9 @@ async function inspectAccessibility(width){
  await page.emulateMedia({reducedMotion:'no-preference'});
  await page.waitForFunction(()=>!matchMedia('(prefers-reduced-motion: reduce)').matches);
  await page.keyboard.press('Enter');
+ assert.equal(await stage.getAttribute('data-state'),'playing');
+ // Let the asynchronous policy event arrive; a valid replay must continue.
+ await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
  assert.equal(await stage.getAttribute('data-state'),'playing');
  // Scroll to Research below the artwork; no forced click or DOM manipulation.
  await l('.rc-study summary').scrollIntoViewIfNeeded();

@@ -1,12 +1,12 @@
 {
-  "scope": "RC28隔離候補・第6回CI 999746594708e0bfb27e472f5c5ae04c50042458（次版追加試験は未判定）",
+  "scope": "RC28隔離候補・第7回CI da16dda05b948b6884725f4e4e23f2a17a58c158（360 a11y失敗・修正後再試験未判定）",
   "releaseAllowed": false,
   "metrics": [
     {
       "metric": "K01 公開固定コア",
       "numerator": 11,
       "denominator": 11,
-      "status": "第6回CI成功",
+      "status": "第7回該当ジョブ成功",
       "evidence": "regression-results.md",
       "scope": "RC28は公開11、候補28"
     },
@@ -110,7 +110,7 @@
       "metric": "K09 隔離データ参照・UI",
       "numerator": 28,
       "denominator": 28,
-      "status": "第6回CI成功",
+      "status": "第7回該当ジョブ成功",
       "evidence": "regression-results.md",
       "scope": "本番パック未接続"
     },
@@ -134,15 +134,15 @@
       "metric": "K12 既存カタログCI",
       "numerator": 1,
       "denominator": 1,
-      "status": "第6回CI成功",
+      "status": "第7回該当ジョブ成功",
       "evidence": "regression-results.md",
-      "scope": "既存38試験維持＋合成2、40/40。候補CI11/11。"
+      "scope": "既存38試験維持＋合成2＋実改稿注入2、42/42成功。候補CI全体は10/11（360 a11y失敗）。"
     },
     {
       "metric": "K13 実28記事PC",
       "numerator": 28,
       "denominator": 28,
-      "status": "第6回CI成功",
+      "status": "第7回該当ジョブ成功",
       "evidence": "regression-results.md",
       "scope": ""
     },
@@ -150,7 +150,7 @@
       "metric": "K13 実28記事390px",
       "numerator": 28,
       "denominator": 28,
-      "status": "第6回CI成功",
+      "status": "第7回該当ジョブ成功",
       "evidence": "regression-results.md",
       "scope": ""
     },
@@ -158,7 +158,7 @@
       "metric": "K14 地理基盤",
       "numerator": 20,
       "denominator": 20,
-      "status": "第6回CI成功",
+      "status": "第7回該当ジョブ成功",
       "evidence": "regression-results.md",
       "scope": ""
     },
@@ -198,9 +198,9 @@
       "metric": "K18 性能",
       "numerator": null,
       "denominator": null,
-      "status": "第6回390一覧・PC検索未達",
+      "status": "第7回両幅一覧未達",
       "evidence": "performance-comparison.json",
-      "scope": "初期1.0161/0.9767、詳細+Research0.1962/0.2232、390一覧1.312/PC検索1.4488。PC Research展開1.2365。全実測保存・例外承認なし。"
+      "scope": "初期1.1361/1.0503、詳細+Research0.2004/0.2029、一覧1.2706/1.5234。検索目標内。全実測保存、例外未承認。"
     },
     {
       "metric": "演出個別設計",
@@ -214,7 +214,7 @@
       "metric": "演出PC・390px機能",
       "numerator": 28,
       "denominator": 28,
-      "status": "第6回CI成功",
+      "status": "第7回該当ジョブ成功",
       "evidence": "regression-results.md",
       "scope": ""
     },
@@ -222,7 +222,7 @@
       "metric": "動き軽減",
       "numerator": 28,
       "denominator": 28,
-      "status": "第6回CI成功",
+      "status": "第7回該当ジョブ成功",
       "evidence": "regression-results.md",
       "scope": ""
     },
@@ -241,6 +241,14 @@
       "status": "未取得",
       "evidence": "unresolved-items.md",
       "scope": ""
+    },
+    {
+      "metric": "動的軽減解除・再生継続",
+      "numerator": 1,
+      "denominator": 2,
+      "status": "第7回640成功、360失敗（修正後未判定）",
+      "evidence": "test-logs/ci-53241652515-360-a11y-failure.log",
+      "scope": "両幅a11y。前回2/2成功も保持。"
     }
   ]
 }

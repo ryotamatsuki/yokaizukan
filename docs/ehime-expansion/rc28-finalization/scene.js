@@ -208,7 +208,12 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
   function halt(){paused=true;clear();stage.dataset.label=p.title;play.textContent='もう一度';note.textContent='停止 ・ '+baseNote}
   stage.onclick=()=>run(true);play.onclick=()=>run();stop.onclick=halt;
   link.onclick=()=>{stage.scrollIntoView({block:'center',behavior:'instant'});stage.focus({preventScroll:true});run()};
-  const onChange=()=>{if(document.hidden || reduce.matches)halt();else idle()};
+  // Policy changes are asynchronous. A late no-preference/visible event must
+  // not cancel a replay already started with the current policy.
+  const onChange=()=>{
+    if(document.hidden || reduce.matches)halt();
+    else if(stage.dataset.state==='static' && !paused)idle();
+  };
   reduce.addEventListener('change',onChange);document.addEventListener('visibilitychange',onChange);
   const observer=new IntersectionObserver(([entry])=>{
     if(!entry.isIntersecting)clear();else if(stage.dataset.state==='static')idle();

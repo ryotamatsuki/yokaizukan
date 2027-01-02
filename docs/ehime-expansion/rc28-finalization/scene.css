@@ -33,3 +33,12 @@
 .rc-glint i{width:7%;height:8%;background:radial-gradient(ellipse,#fff8d7 5%,#ffe898a8 28%,transparent 65%);clip-path:polygon(50% 0,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%)}
 .rc-trail i{width:4%;height:6%;background:radial-gradient(ellipse,#f4deb1c4 0%,transparent 70%)}
 @media(prefers-reduced-motion:reduce){.rc-atmosphere{display:none}}
+
+/* Candidate list: keep the full searchable/focusable DOM; defer layout of offscreen
+   card contents where supported. Remember actual block size after first display. */
+@supports (content-visibility: auto) {
+  #legendGrid > .legend-card { content-visibility: auto; contain-intrinsic-block-size: auto 450px; }
+  @media (max-width: 640px) {
+    #legendGrid > .legend-card { contain-intrinsic-block-size: auto 500px; }
+  }
+}
