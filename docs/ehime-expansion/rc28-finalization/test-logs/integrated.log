@@ -1,0 +1,72 @@
+PASS 390 full uwajima_ushioni_cluster
+PASS 390 full matsuyama_tanuki_cluster
+PASS 390 full iyo_basan_cluster
+PASS 390 full ishizuchi_tengu_cluster
+PASS 390 full dogo_myth_cluster
+PASS 390 full ishiteji_emon_saburo_cluster
+PASS 390 full uwakai_sea_mystery_cluster
+PASS 390 full kihoku_oni_cluster
+PASS 390 full yosuzume
+PASS 390 full nobiagari
+PASS 390 full kane_no_kami_no_hi
+PASS 390 full pilot-seiyo-enko-komainu
+PASS 390 full pilot-kumakogen-yamanba
+PASS 390 full pilot-tobe-donko
+PASS 390 full pilot-masaki-takihime
+PASS 390 full draft-matsuyama-yugafuchi
+PASS 390 full draft-imabari-taizakihana
+PASS 390 full draft-niihama-kojoro
+PASS 390 full draft-saijo-kizaemon
+PASS 390 full draft-saijo-ikigi
+PASS 390 full draft-saijo-yagedani
+PASS 390 full draft-saijo-ema
+PASS 390 full draft-saijo-hyotan
+PASS 390 full draft-kumakogen-nue
+PASS 390 full draft-tobe-omori-oni
+PASS 390 full draft-ehime-headless-horse
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.tap: Timeout 9000ms exceeded.
+Call log:
+[2m  - waiting for locator('.rc-link').first()[22m
+[2m    - locator resolved to <button class="rc-link">この場面を見る　›　重い赤子を抱く</button>[22m
+[2m  - attempting tap action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not visible[22m
+[2m    - retrying tap action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is not visible[22m
+[2m    - retrying tap action[22m
+[2m      - waiting 100ms[22m
+[2m    16 × waiting for element to be visible, enabled and stable[22m
+[2m       - element is not visible[22m
+[2m     - retrying tap action[22m
+[2m       - waiting 500ms[22m
+
+    at click (/workspace/scratch/5a9096af25e0/repo/docs/ehime-expansion/rc28-finalization/browser-check.mjs:16:39)
+    at inspect (/workspace/scratch/5a9096af25e0/repo/docs/ehime-expansion/rc28-finalization/browser-check.mjs:44:10)
+    at async file:///workspace/scratch/5a9096af25e0/repo/docs/ehime-expansion/rc28-finalization/browser-check.mjs:71:76 {
+  log: [
+    "  - waiting for locator('.rc-link').first()",
+    '    - locator resolved to <button class="rc-link">この場面を見る　›　重い赤子を抱く</button>',
+    '  - attempting tap action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not visible',
+    '    - retrying tap action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not visible',
+    '    - retrying tap action',
+    '      - waiting 100ms',
+    '    16 × waiting for element to be visible, enabled and stable',
+    '       - element is not visible',
+    '     - retrying tap action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.24.0

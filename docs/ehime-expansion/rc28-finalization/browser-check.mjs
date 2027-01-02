@@ -1,0 +1,75 @@
+import {chromium} from 'playwright';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+process.chdir(fileURLToPath(new URL('.',import.meta.url)));
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM,args:['--no-zygote']});
+const rows=JSON.parse(fs.readFileSync('animation-manifest.json'));
+const items=JSON.parse(fs.readFileSync('revised-articles.json')).articles;
+const issues=[];
+async function open(width,port=4174,reduce=false){
+  const page=await browser.newPage({viewport:{width,height:width<600?844:940},hasTouch:width<600,reducedMotion:reduce?'reduce':'no-preference'});
+  page.setDefaultTimeout(9000);
+  page.on('pageerror',e=>{issues.push(e.message);console.error('pageerror',e.message)});
+  page.on('response',r=>{if(r.status()>=400)issues.push(r.url())});
+  const l=s=>page.locator(s).first();
+  const click=async s=>width<600?l(s).tap():l(s).click();
+  const nav=t=>click('nav [data-target-view="'+t+'"]');
+  await page.goto('http://127.0.0.1:'+port+'/ehime.html',{waitUntil:'domcontentloaded'});
+  await page.getByRole('button',{name:'スキップ',exact:true}).click();
+  await l('#ehimeOpening').waitFor({state:'hidden'});
+  await l('#legendGrid .legend-card').waitFor({state:'attached'});
+  assert.equal(await page.locator('#legendGrid .legend-card').count(),port===4174?28:11);
+  await nav('encyclopedia');return {page,l,click,nav};
+}
+async function inspect(width,mode){
+ const {page,l,click,nav}=await open(width,4174,mode==='reduce');
+ const overflow=async()=>assert.ok(await page.evaluate(()=>[document.documentElement,document.querySelector('.legend-modal__panel'),document.querySelector('#detailContent')].filter(Boolean).every(e=>e.scrollWidth<=e.clientWidth+1)),'overflow '+width);
+ await overflow();
+ const targets=mode==='small'?[rows[11],rows[23]]:rows;
+ for(const [i,r] of targets.entries()){
+  const x=items.find(v=>v.articleId===r.id);
+  await click('#legendGrid [data-open-detail="'+r.id+'"]');
+  await l('.rc-stage img').evaluate(img=>img.decode());await overflow();
+  const stage=l('.rc-stage');
+  if(mode==='full'||mode==='reduce'){
+   await click('.rc-stage');
+   const state=()=>stage.getAttribute('data-state');
+   assert.equal(await state(),mode==='reduce'?'static':'tap');
+   await click('.rc-tools button:nth-child(2)');assert.equal(await state(),'static');
+   await click('.rc-tools button:first-child');assert.equal(await state(),mode==='reduce'?'static':'playing');
+   if(mode==="full")await page.waitForFunction(()=>document.querySelector(".rc-stage").dataset.state==="idle");
+   if(mode==="full")assert.equal(await state(),"idle");
+   if(mode==="full")await stage.screenshot({path:'screenshots/'+width+'-'+r.id+'.jpg',type:'jpeg',quality:76});
+   await click('.rc-tools button:nth-child(2)');
+   await click('.rc-tools button:first-child');assert.equal(await state(),mode==='reduce'?'static':'playing');
+   await click('.rc-link');assert.equal(await state(),mode==='reduce'?'static':'playing');
+   if(mode==='reduce')assert.equal(await stage.evaluate(e=>e.getAnimations({subtree:true}).length),0);
+   if(mode==='full'&&x){
+    await click('.rc-study summary');assert.ok(await page.locator('.rc-study li').count()>0);
+    await page.getByRole('button',{name:x.body.quiz.answer,exact:true}).click();
+    assert.equal(await l('#detailContent output').textContent(),'正解！');
+   }
+   if(mode==='full'&&!x)await click('[data-ehime-research-v2] summary');
+   await click('.rc-tools button:first-child');
+  }
+  if(i===0||i===11)await page.screenshot({path:'screenshots/'+width+'-'+mode+'-'+i+'.jpg',quality:75});
+  await click('.legend-modal__close');
+  assert.equal(await page.locator('.rc-stage').count(),0);
+  assert.equal(await page.evaluate(()=>document.getAnimations().filter(a=>a.effect?.target?.closest('.rc-stage')).length),0);
+  console.log('PASS',width,mode,r.id);
+ }
+ await l('#ehimeSearch').fill('ドンコ');await l('#legendGrid .legend-card').waitFor();assert.match(await l('#legendGrid').innerText(),/ドンコ/);
+ await nav('map');assert.equal(await page.locator('#mapLegendList button').count(),28);
+ assert.equal(await page.locator('#ehimeMap .map-marker').count(),11);
+ await click('#mapLegendList button:nth-child(12)');await click('.legend-modal__close');
+ for(const [view,selector] of [['courses','#courseGrid'],['notebook','#notebookList']]){
+  await nav(view);await click(selector+' [data-open-detail="'+rows[11].id+'"]');await click('.legend-modal__close');
+ }
+ await nav('quiz');await click('#quizPanel .quiz-choice');await l('#quizFeedback').waitFor();
+ await overflow();await page.close();console.log('PASS navigation',mode,width);
+}
+try{
+ for(const arg of process.argv.slice(2)){const [width,mode]=arg.split('-');await inspect(+width,mode)}
+ assert.deepEqual(issues,[]);console.log('PASS zero page or resource errors');
+}finally{await browser.close()}
