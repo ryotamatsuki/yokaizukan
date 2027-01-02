@@ -35,7 +35,9 @@ js=replace(js,marker_block,'      if (!legend.preview) {\n'+marker_block+'\n    
 js=replace(js,'$("#ehimeMain")?.scrollIntoView({ behavior: "smooth", block: "start" });','$("#ehimeMain")?.scrollIntoView({ behavior: "instant", block: "start" });')
 # Decode images off the main interaction path; detail tests still await actual decode.
 js=replace(js,'loading="lazy" onerror=','loading="lazy" decoding="async" onerror=')
+js=replace(js,'    addNotebook(id, false);','    rememberDetailFocus(id);\n    addNotebook(id, false);')
 js=replace(js,'function closeDetail() {','function closeDetail() {\n    endScene();')
+js=replace(js,'      content.innerHTML = "";\n    }\n  }','      content.innerHTML = "";\n    }\n    restoreDetailFocus();\n  }')
 js='(() => {\nconst [items,profiles]='+json.dumps([items,profiles],ensure_ascii=False)+';\n'+(here/'scene.js').read_text()+'\n'+js+'\n})();'
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*a,**k):super().__init__(*a,directory=str(root),**k)
@@ -53,4 +55,3 @@ class Handler(SimpleHTTPRequestHandler):
         super().do_GET()
     def do_HEAD(self):self.send_error(405)
 ThreadingHTTPServer(('127.0.0.1',4174),Handler).serve_forever()
-

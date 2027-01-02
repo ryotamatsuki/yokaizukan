@@ -98,8 +98,56 @@ async function inspect(width,mode){
  await nav('quiz');await click('#quizPanel .quiz-choice');await l('#quizFeedback').waitFor();
  await overflow();await page.close();console.log('PASS navigation',mode,width);
 }
+async function inspectAccessibility(width){
+ const {page,l}=await open(width);
+ const x=items[0],id=x.articleId;
+ const search=l('#ehimeSearch');
+ await search.fill(x.title);await search.focus();
+ const tabbable=async(selector)=>{
+  for(let i=0;i<60;i++){
+   if(await page.evaluate(sel=>document.activeElement?.matches(sel),selector))return;
+   await page.keyboard.press('Tab');
+  }
+  throw Error('Keyboard focus unreachable: '+selector);
+ };
+ await tabbable('#legendGrid [data-open-detail="'+id+'"]');
+ await page.keyboard.press('Enter');
+ await l('#detailTitle').waitFor();
+ assert.equal(await l('#detailTitle').textContent(),x.title);
+ assert.ok(await page.evaluate(()=>document.activeElement.matches('.legend-modal__close')));
+ await page.keyboard.press('Shift+Tab');
+ assert.ok(await page.evaluate(()=>document.activeElement.closest('.legend-modal__panel')&&!document.activeElement.matches('.legend-modal__close')));
+ await page.keyboard.press('Tab');
+ assert.ok(await page.evaluate(()=>document.activeElement.matches('.legend-modal__close')));
+ await tabbable('.rc-stage');await page.keyboard.press('Enter');
+ const stage=l('.rc-stage');
+ assert.equal(await stage.getAttribute('data-state'),'tap');
+ await tabbable('.rc-tools button:first-child');
+ await page.keyboard.press('Enter');
+ assert.equal(await stage.getAttribute('data-state'),'playing');
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.waitForFunction(()=>matchMedia('(prefers-reduced-motion: reduce)').matches&&document.querySelector('.rc-stage').dataset.state==='static');
+ assert.equal(await stage.evaluate(e=>e.getAnimations({subtree:true}).length),0);
+ await page.keyboard.press('Enter');
+ assert.equal(await stage.getAttribute('data-state'),'static');
+ await page.emulateMedia({reducedMotion:'no-preference'});
+ await page.waitForFunction(()=>!matchMedia('(prefers-reduced-motion: reduce)').matches);
+ await page.keyboard.press('Enter');
+ assert.equal(await stage.getAttribute('data-state'),'playing');
+ // Scroll to Research below the artwork; no forced click or DOM manipulation.
+ await l('.rc-study summary').scrollIntoViewIfNeeded();
+ await page.getByRole('button',{name:x.body.quiz.answer,exact:true}).scrollIntoViewIfNeeded();
+ await page.waitForFunction(()=>document.querySelector('.rc-stage').dataset.state==='static');
+ assert.equal(await stage.evaluate(e=>e.getAnimations({subtree:true}).length),0);
+ assert.ok(await page.evaluate(()=>[document.documentElement,document.querySelector('.legend-modal__panel'),document.querySelector('#detailContent')].filter(Boolean).every(e=>e.scrollWidth<=e.clientWidth+1)));
+ await page.keyboard.press('Escape');
+ assert.equal(await page.locator('.rc-stage').count(),0);
+ assert.equal(await page.evaluate(()=>document.activeElement?.dataset.openDetail),id);
+ await page.screenshot({path:'screenshots/'+width+'-keyboard.jpg',quality:75});
+ await page.close();
+ console.log('PASS keyboard, dynamic reduced motion, offscreen cancellation, focus restore, reflow',width);
+}
 try{
- for(const arg of process.argv.slice(2)){const [width,mode]=arg.split('-');await inspect(+width,mode)}
+ for(const arg of process.argv.slice(2)){const [width,mode]=arg.split('-');if(mode==='a11y')await inspectAccessibility(+width);else await inspect(+width,mode)}
  assert.deepEqual(issues,[]);console.log('PASS zero page or resource errors');
 }finally{await browser.close()}
-

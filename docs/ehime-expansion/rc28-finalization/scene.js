@@ -79,6 +79,32 @@ const moves={
   stretch:['scaleY(.2)','scaleY(1.15)','none'],glow:['scale(.6)','scale(1.14)','none'],
   echo:['scale(.45)','scale(1)','scale(.8)','scale(1)'],dive:['translateY(-18%)','translateY(24%)','none']
 };
+// Candidate-only modal keyboard handling; no production data or behavior is changed.
+let detailReturn=null;
+function rememberDetailFocus(id){
+  const el=document.activeElement;
+  detailReturn={id,el:el instanceof HTMLElement&&el.tabIndex>=0&&!el.closest('#legendModal')?el:null};
+}
+function restoreDetailFocus(){
+  if(!detailReturn)return;
+  const {id,el}=detailReturn;detailReturn=null;
+  const visible=node=>node instanceof HTMLElement&&node.isConnected&&node.getClientRects().length>0;
+  const fallback=Array.from(document.querySelectorAll('[data-open-detail="'+CSS.escape(id)+'"]')).find(visible);
+  const target=visible(el)?el:fallback||document.querySelector('.ehime-tabs [data-target-view].is-active');
+  target?.focus({preventScroll:true});
+}
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Tab')return;
+  const modal=document.querySelector('#legendModal.is-open .legend-modal__panel');
+  if(!modal)return;
+  const nodes=Array.from(modal.querySelectorAll('button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),summary,[tabindex]:not([tabindex="-1"])'))
+    .filter(el=>el.getClientRects().length&&getComputedStyle(el).visibility!=='hidden'&&el.tabIndex>=0);
+  if(!nodes.length)return;
+  const first=nodes[0],last=nodes.at(-1),active=document.activeElement;
+  if(!modal.contains(active)||(e.shiftKey&&active===first)||(!e.shiftKey&&active===last)){
+    e.preventDefault();(e.shiftKey?last:first).focus();
+  }
+});
 let endScene=()=>{};
 document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
   endScene();
@@ -118,7 +144,9 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
   });
   const tools=element('div','rc-tools'),play=element('button','','場面を再生'),stop=element('button','','停止');
   tools.append(play,stop);
-  const note=element('div','rc-note','絵の演出 ・ '+p.motif+' ／ '+p.atmosphere.label+'（雰囲気の創作）');
+  const baseNote='絵の演出 ・ '+p.motif+' ／ '+p.atmosphere.label+'（雰囲気の創作）';
+  const note=element('div','rc-note',baseNote);
+  note.setAttribute('role','status');note.setAttribute('aria-live','polite');
   stage.after(tools,note);
   const link=element('button','rc-link','この場面を見る　›　'+p.motif);
   const sections=article.querySelectorAll(':scope > section.detail-section');
@@ -161,6 +189,7 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
       note.textContent='静止画で見る ・ '+p.motif;stage.dataset.label=p.motif;return;
     }
     stage.dataset.state=tap?'tap':'playing';
+    note.textContent='再生中 ・ '+baseNote;
     stage.dataset.label=p.motif;
     const draw=line.animate([{strokeDasharray:'0 100',opacity:.3},{strokeDasharray:'100 100',opacity:1,offset:.63},{strokeDasharray:'100 100',opacity:1}],{duration});
     animations.push(draw);
@@ -174,9 +203,9 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
       animations.push(line.animate(moves[p.profile].map(transform=>({transform})),{duration,easing:'ease-in-out'}));
       dots.forEach((d,i)=>animations.push(d.animate([{opacity:0,transform:'translateY(6px)'},{opacity:1},{opacity:0,transform:'translateY(-8px)'}],{delay:i*duration*.07,duration:duration*.6})));
     }
-    draw.onfinish=idle;
+    draw.onfinish=()=>{note.textContent=baseNote;idle()};
   }
-  function halt(){paused=true;clear();stage.dataset.label=p.title;play.textContent='もう一度'}
+  function halt(){paused=true;clear();stage.dataset.label=p.title;play.textContent='もう一度';note.textContent='停止 ・ '+baseNote}
   stage.onclick=()=>run(true);play.onclick=()=>run();stop.onclick=halt;
   link.onclick=()=>{stage.scrollIntoView({block:'center',behavior:'instant'});stage.focus({preventScroll:true});run()};
   const onChange=()=>{if(document.hidden || reduce.matches)halt();else idle()};

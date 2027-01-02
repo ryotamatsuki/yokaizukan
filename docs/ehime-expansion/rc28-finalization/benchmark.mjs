@@ -69,4 +69,3 @@ try{
  }
  fs.writeFileSync('performance-comparison.json',JSON.stringify(result,null,2)+'\n');
 }finally{await browser.close()}
-

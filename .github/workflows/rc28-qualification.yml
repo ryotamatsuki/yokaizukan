@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        scenario: [390-full, 1280-full, 390-reduce, 1280-reduce, 320-small, 768-small, 1024-small, 1440-small]
+        scenario: [390-full, 1280-full, 390-reduce, 1280-reduce, 320-small, 768-small, 1024-small, 1440-small, 360-a11y, 640-a11y]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

@@ -31,7 +31,7 @@ wait_server 4174 "$preview_pid"
 cd "$here"
 case "$mode" in
   browser)
-    [[ "$scenario" =~ ^(320|390|768|1024|1280|1440)-(small|full|reduce)$ ]]
+    [[ "$scenario" =~ ^(320|360|390|640|768|1024|1280|1440)-(small|full|reduce|a11y)$ ]]
     node browser-check.mjs "$scenario" 2>&1 | tee "qualification-logs/browser-$scenario.log"
     ;;
   performance)
@@ -39,6 +39,7 @@ case "$mode" in
     base_pid=$!
     wait_server 4175 "$base_pid"
     node benchmark.mjs 2>&1 | tee qualification-logs/benchmark.log
+    python -c 'import json; print(json.dumps(json.load(open("performance-comparison.json"))["comparison"],ensure_ascii=False))' | tee qualification-logs/benchmark-medians.log
     ;;
   *) echo "Unknown qualification mode: $mode" >&2; exit 2 ;;
 esac
