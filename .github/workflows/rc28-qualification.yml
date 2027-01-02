@@ -1,0 +1,61 @@
+name: RC28 isolated qualification
+on:
+  push:
+    branches: [feature/ehime-expansion-phase0]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [390-full, 1280-full, 390-reduce, 1280-reduce, 320-small, 768-small, 1024-small, 1440-small]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Run real candidate on loopback
+        run: |
+          bash docs/ehime-expansion/rc28-finalization/run-qualification.sh browser "${{ matrix.scenario }}"
+      - name: Preserve evidence, including failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rc28-browser-${{ matrix.scenario }}
+          path: |
+            docs/ehime-expansion/rc28-finalization/qualification-logs/
+            docs/ehime-expansion/rc28-finalization/screenshots/
+          if-no-files-found: error
+  performance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps chromium
+      - name: Compare 11 and 28 on the same runner
+        run: bash docs/ehime-expansion/rc28-finalization/run-qualification.sh performance
+      - name: Preserve benchmark and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rc28-performance
+          path: |
+            docs/ehime-expansion/rc28-finalization/qualification-logs/
+            docs/ehime-expansion/rc28-finalization/performance-comparison.json
+          if-no-files-found: error
