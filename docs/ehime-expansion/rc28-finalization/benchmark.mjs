@@ -2,7 +2,7 @@ import { chromium } from 'playwright';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const browser=await chromium.launch({executablePath:process.env.CHROMIUM,args:['--no-zygote']});
-const result={browser:browser.version(),platform:process.platform,node:process.version,cache:'new context, loopback HTTP, alternating order, five samples per viewport/arm',units:'ms; transferBytes includes completed navigation and resources through detail; fps via requestAnimationFrame over 2s',samples:[],comparison:{}};
+const result={browser:browser.version(),platform:process.platform,node:process.version,cache:'new context, loopback HTTP, alternating order, nine samples per viewport/arm; first measurement set retained separately',units:'ms; transferBytes includes completed navigation and resources through detail; fps via requestAnimationFrame over 2s',samples:[],comparison:{}};
 const median=a=>a.slice().sort((a,b)=>a-b)[Math.floor(a.length/2)];
 async function collect(width,port){
  const count=port===4174?28:11;
@@ -25,8 +25,14 @@ async function collect(width,port){
  await measure('list',async()=>{await nav('encyclopedia');await l('#legendGrid .legend-card').waitFor()});
  await measure('search',async()=>{await l('#ehimeSearch').fill('牛鬼');assert.match(await l('#legendGrid').innerText(),/牛鬼/);assert.ok(await page.locator('#legendGrid .legend-card').count()<count)});
  await measure('map',async()=>{await nav('map');await l('#ehimeMap .map-marker').waitFor();assert.equal(await page.locator('#mapLegendList button').count(),count)});
- await measure('detail',async()=>{await l('#ehimeMap .map-marker').click();await l('#detailTitle').waitFor();await l('.ehime-research-v2 summary').click();await page.locator('.ehime-research-v2').getByRole('link',{name:'資料を見る'}).first().waitFor()});
+ // Retain the historical combined detail+Research interaction; additionally
+ // record its two components without changing the user click sequence.
+ const detailStart=performance.now();
+ await measure('detailOpen',async()=>{await l('#ehimeMap .map-marker').click();await l('#detailTitle').waitFor()});
+ await measure('researchExpand',async()=>{await l('.ehime-research-v2 summary').click();await page.locator('.ehime-research-v2').getByRole('link',{name:'資料を見る'}).first().waitFor()});
+ row.detail=+(performance.now()-detailStart).toFixed(2);
  await l('.detail-media img').evaluate(i=>i.decode());
+ row.detailWithImage=+(performance.now()-detailStart).toFixed(2);
  row.transferBytes=await page.evaluate(()=>[...performance.getEntriesByType('navigation'),...performance.getEntriesByType('resource')].reduce((n,e)=>n+e.transferSize,0));
  if(count===28)await l('.rc-tools button').click();
  row.fps=await page.evaluate(()=>new Promise(resolve=>{
@@ -36,9 +42,9 @@ async function collect(width,port){
 }
 try{
  for(const w of [390,1280]){
-  for(let i=0;i<5;i++)for(const port of i%2?[4174,4175]:[4175,4174])await collect(w,port);
+  for(let i=0;i<9;i++)for(const port of i%2?[4174,4175]:[4175,4174])await collect(w,port);
   const table=result.comparison[w]={};
-  for(const key of ['initial','skip','list','search','map','detail','transferBytes','fps']){
+  for(const key of ['initial','skip','list','search','map','detail','detailOpen','researchExpand','detailWithImage','transferBytes','fps']){
    const [base,preview]=[11,28].map(n=>median(result.samples.filter(r=>r.width===w&&r.count===n).map(r=>r[key])));
    table[key]={base,preview,ratio:+(preview/base).toFixed(4)};
   }

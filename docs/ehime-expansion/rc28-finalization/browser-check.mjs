@@ -50,6 +50,11 @@ async function inspect(width,mode){
    assert.equal(await l('.rc-link').locator('..').locator(':scope > h3').textContent(),r.storyHeading);
    await click('.rc-link');assert.equal(await state(),mode==='reduce'?'static':'playing');
    if(mode==='full'){
+    // Capture a drawn path near the midpoint, not the just-triggered empty stroke.
+    await page.waitForFunction(()=>{
+      const a=document.querySelector('.rc-stage path')?.getAnimations().find(a=>a.effect.getKeyframes().some(k=>k.strokeDasharray));
+      return a && a.currentTime >= a.effect.getTiming().duration*.63 && a.currentTime < a.effect.getTiming().duration*.85;
+    });
     await stage.screenshot({path:'screenshots/'+width+'-playing-'+r.id+'.jpg',type:'jpeg',quality:76});
    }
    if(mode==='reduce')assert.equal(await stage.evaluate(e=>e.getAnimations({subtree:true}).length),0);
