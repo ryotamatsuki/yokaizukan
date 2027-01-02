@@ -89,6 +89,12 @@ async function inspect(width,mode){
   console.log('PASS',width,mode,r.id);
  }
  await l('#ehimeSearch').fill('ドンコ');await l('#legendGrid .legend-card').waitFor();assert.match(await l('#legendGrid').innerText(),/ドンコ/);
+ const firstFiltered=await l('#legendGrid .legend-card').elementHandle();
+ await l('#ehimeSearch').fill('RC28___NO_MATCH___');assert.equal(await page.locator('#legendGrid .legend-card').count(),0);
+ await l('#ehimeSearch').fill('ドンコ');await l('#legendGrid .legend-card').waitFor();
+ assert.ok(await firstFiltered.evaluate(el=>el===document.querySelector('#legendGrid .legend-card')),'cached card identity after filter reset');
+ await l('#ehimeSearch').fill('');assert.equal(await page.locator('#legendGrid .legend-card').count(),28);
+
  await nav('map');assert.equal(await page.locator('#mapLegendList button').count(),28);
  assert.equal(await page.locator('#ehimeMap .map-marker').count(),11);
  await click('#mapLegendList button:nth-child(12)');await click('.legend-modal__close');

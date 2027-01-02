@@ -33,6 +33,23 @@ marker_block='''      const marker = document.createElement("button");
 js=replace(js,marker_block,'      if (!legend.preview) {\n'+marker_block+'\n      }')
 # View changes should reach the next interactive screen immediately. No production edit.
 js=replace(js,'$("#ehimeMain")?.scrollIntoView({ behavior: "smooth", block: "start" });','$("#ehimeMain")?.scrollIntoView({ behavior: "instant", block: "start" });')
+# Candidate-only grid reuse: the preview dataset is fixed for the lifetime of the page.
+# Cache immutable card elements and their listeners; detach non-matches so DOM counts
+# and keyboard traversal continue to represent exactly the current filter.
+grid_block='''    grid.innerHTML = state.filteredLegends.map((legend) => legendCardHtml(legend)).join("");
+    bindDynamicActions(grid);'''
+js=replace(js,grid_block,'''    const cache = grid.__rc28CardCache ??= new Map();
+    const cards = state.filteredLegends.map(legend => {
+      if (!cache.has(legend.id)) {
+        const tpl = document.createElement("template");
+        tpl.innerHTML = legendCardHtml(legend).trim();
+        const card = tpl.content.firstElementChild;
+        bindDynamicActions(card);
+        cache.set(legend.id, card);
+      }
+      return cache.get(legend.id);
+    });
+    grid.replaceChildren(...cards);''')
 # Decode images off the main interaction path; detail tests still await actual decode.
 js=replace(js,'loading="lazy" onerror=','loading="lazy" decoding="async" onerror=')
 js=replace(js,'    addNotebook(id, false);','    rememberDetailFocus(id);\n    addNotebook(id, false);')
