@@ -1,0 +1,7 @@
+PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+PASS reject published
+PASS reject coordinate
+PASS reject story
+PASS reject held
+PASS reject source
+PASS reject image

@@ -1,5 +1,5 @@
 {
-  "review": "2027-01-02 独立AI照合 independent P01–07、core_review P08–13、visual_review P14–19。採集原本や現物の鑑定ではない。sourceIdは各記事research.sourceRecordsで解決し、補足資料はnoteを参照。P09導入は照合後に助詞を校正。",
+  "review": "2027-01-02 独立AI照合 independent P01–07、core_review P08–13、visual_review P14–19。採集原本や現物の鑑定ではない。sourceIdは各記事research.sourceRecordsで解決し、補足資料はnoteを参照。P09導入は照合後に助詞を校正。 P14の読みは統括が見出しでも確認。",
   "counts": {
     "supported": 282,
     "editorial": 39
@@ -2167,9 +2167,9 @@
     },
     {
       "number": "P14",
-      "claim": "赤蔵ヶ池は久万高原町の山中にある",
+      "claim": "赤蔵ヶ池は久万高原町の山中にある（読みは「あぞがいけ」）",
       "sourceId": "source-kumakogen-nue-reading-rc28",
-      "locator": "赤蔵ヶ池について L31,40,43",
+      "locator": "赤蔵ヶ池について L31,40,43、いよ観ネット記事表題のルビ",
       "status": "supported",
       "note": "",
       "id": "P14-001"
