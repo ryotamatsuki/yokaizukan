@@ -35,3 +35,15 @@
 * [OpenAI利用規約](https://openai.com/ja-JP/policies/terms-of-use/)：当事者間の出力の所有関係と第三者権利の非侵害確認は別。生成主体の適用契約・既存12点を含む画像来歴・類似性を確認する。
 
 未確認の新居浜市民ブログ・一宮の杜サイト及び学術論文の利用条件は保留。特に現代再話に依存するP08〜P13は、単語の違いだけで安全とは判断しない。各187記事要素、旧版112演出要素、今回追加された28見出し要素は台帳で別計数し、独立承認フラグは変更しない。
+
+## 追加の直接資料再取得（2027-01-02、第3回CIと同時期）
+
+原稿・ハッシュを変えずに、前回未取得箇所を確認した。
+
+- **P09** 久保裕愛論文、[PDF第2頁](https://matsuyama-u-r.repo.nii.ac.jp/record/2690/files/%E8%A8%80%E8%AA%9E%E6%96%87%E5%8C%96%E7%A0%94%E7%A9%B638%E5%B7%BB1-2%E5%8F%B7-%E4%B9%85%E4%BF%9D%E8%A3%95%E6%84%9B.pdf#page=2) から検索索引の全文を取得。印刷364頁（テキストL315–322）を確認、⑤に紀州の実際の行列を利用する話と禿狸の死亡結末が記録されることを確認。第1章第1節の表記は大気味、[西条市民話](https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html) の表記は大喜味。市民話L155–159は逃げ帰る結末。現在の本文とResearchはこの異同を区別。原稿変更なし。論文所引原本・著作権承認は別。
+- **P05** [四ツ黒大権現](https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html) L49・53 と [瀧姫伝説](https://www.town.masaki.ehime.jp/soshiki/16/hime.html) L47 を再確認。前者は阿波行き途中の漂着、後者は流刑の語り。魚行商と「おたた」を伝承として紹介する現在の原稿と対応。大念寺記念文現物は未取得だが、原稿は町の二つの紹介記事の範囲に限定。
+- **P10** [西条市地域資料](https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5) 第5PDF頁（印刷80頁）を紙面画像で目視。正善寺の本尊、楠の表記、右耳未完成・天邪鬼の鶏声・耳の願いの伝承を確認。[民話](https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html) L150–152 と一致。現物の材質鑑定はしていない。紙面画像は転載しない。
+- **P15** [県史文学](https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6896) L19–21 で軍記と謡曲の区別、前後の役、名刀の力を確認。[砥部町陶街道](https://www.town.tobe.ehime.jp/gyoseijoho/tobechonoshokai/7/3859.html) L125–129 で重光の伝説地を確認。[太平記巻23](https://ja.wikisource.org/wiki/太平記/巻第二十三) L100（全文が同一抽出行）及び[県史の別節](https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6839) で背負う女性・正成の怨霊を確認。町の伝説地を史実の戦場と扱わない。原稿変更なし。
+- **P08** [一宮の杜](https://ikkunomori.net/ikku/) L102,107–109 に楠の幹周り、鯛・船での変化・茶釜・祠の記述。ブログと別の公開説明を確認。[移住定住ポータル利用規約](https://life.city.niihama.ehime.jp/terms/) L82–91 はトップへのリンクを原則、個別資料の無断複製・転用禁止、第三者著作権に留意を要求。一宮の杜L116は著作権留保。出典の個別リンク設置条件と二次利用の可否は別の判断であり、実行委員会／市担当への確認は未取得。本文は独自記述、写真・再話原文は使用しない。書誌・出典追跡のためのURL自体も最終確認の対象。
+
+以上は制作側の追加照合であり、正式な第三者承認ではない。P09の「本文再取得」の残課題を解消したが、出典URLリンクの可用性（一般ブラウザ）、原本来歴・権利判断は保留。

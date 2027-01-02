@@ -1,0 +1,334 @@
+{
+  "sourceCommit": "9d154f53ed1e0f11099833d063a673bd34917f48",
+  "runId": 53236426470,
+  "artifactId": 18440188222,
+  "scope": "隔離実候補28 vs 既存11。次の修正後の性能は未測定。Artifactの実測及び比較表から転記。ループバック、各幅5回、同一操作・新規コンテキスト。実端末保証ではない。detail は既存コア記事の同一操作。",
+  "samples": [
+    {
+      "width": 390,
+      "count": 11,
+      "initial": 240.37,
+      "skip": 859.35,
+      "list": 66.18,
+      "search": 28.9,
+      "map": 135.09,
+      "detail": 94.71,
+      "transferBytes": 27312766,
+      "fps": 60
+    },
+    {
+      "width": 390,
+      "count": 28,
+      "initial": 239.96,
+      "skip": 868.14,
+      "list": 84.98,
+      "search": 19.49,
+      "map": 237.88,
+      "detail": 443.34,
+      "transferBytes": 27481811,
+      "fps": 60
+    },
+    {
+      "width": 390,
+      "count": 28,
+      "initial": 236.72,
+      "skip": 857.82,
+      "list": 83.44,
+      "search": 27.46,
+      "map": 244.21,
+      "detail": 442.26,
+      "transferBytes": 27481811,
+      "fps": 60
+    },
+    {
+      "width": 390,
+      "count": 11,
+      "initial": 210.89,
+      "skip": 855.32,
+      "list": 70.39,
+      "search": 26.69,
+      "map": 237.35,
+      "detail": 995.63,
+      "transferBytes": 27312766,
+      "fps": 60
+    },
+    {
+      "width": 390,
+      "count": 11,
+      "initial": 251.38,
+      "skip": 860.57,
+      "list": 60.18,
+      "search": 23.1,
+      "map": 235.45,
+      "detail": 995.36,
+      "transferBytes": 27312766,
+      "fps": 60
+    },
+    {
+      "width": 390,
+      "count": 28,
+      "initial": 210.86,
+      "skip": 849.31,
+      "list": 73.39,
+      "search": 29.96,
+      "map": 236.65,
+      "detail": 444.99,
+      "transferBytes": 27481811,
+      "fps": 60
+    },
+    {
+      "width": 390,
+      "count": 28,
+      "initial": 224.18,
+      "skip": 869.04,
+      "list": 72.31,
+      "search": 26.24,
+      "map": 242.8,
+      "detail": 443.73,
+      "transferBytes": 27481811,
+      "fps": 60
+    },
+    {
+      "width": 390,
+      "count": 11,
+      "initial": 265.8,
+      "skip": 883.16,
+      "list": 56.16,
+      "search": 24.98,
+      "map": 236.79,
+      "detail": 495.2,
+      "transferBytes": 27312766,
+      "fps": 60
+    },
+    {
+      "width": 390,
+      "count": 11,
+      "initial": 200.27,
+      "skip": 868.67,
+      "list": 64.59,
+      "search": 26.95,
+      "map": 235.9,
+      "detail": 444.06,
+      "transferBytes": 27312766,
+      "fps": 60
+    },
+    {
+      "width": 390,
+      "count": 28,
+      "initial": 208.8,
+      "skip": 849.82,
+      "list": 72.51,
+      "search": 50.76,
+      "map": 133.36,
+      "detail": 926.83,
+      "transferBytes": 27481811,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 11,
+      "initial": 254.01,
+      "skip": 877.99,
+      "list": 144.25,
+      "search": 58.14,
+      "map": 47.32,
+      "detail": 478.43,
+      "transferBytes": 37130239,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 28,
+      "initial": 225.67,
+      "skip": 914.06,
+      "list": 145.28,
+      "search": 25.89,
+      "map": 68.6,
+      "detail": 428.11,
+      "transferBytes": 38144984,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 28,
+      "initial": 250.53,
+      "skip": 941.39,
+      "list": 144.73,
+      "search": 48.72,
+      "map": 47.53,
+      "detail": 441.26,
+      "transferBytes": 38144984,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 11,
+      "initial": 221.67,
+      "skip": 909.69,
+      "list": 112.62,
+      "search": 8.45,
+      "map": 104.99,
+      "detail": 107.4,
+      "transferBytes": 20711797,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 11,
+      "initial": 312.7,
+      "skip": 933.46,
+      "list": 127.06,
+      "search": 20.48,
+      "map": 122.46,
+      "detail": 420.02,
+      "transferBytes": 37130239,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 28,
+      "initial": 230.42,
+      "skip": 919.02,
+      "list": 132.29,
+      "search": 34.7,
+      "map": 92.9,
+      "detail": 436.01,
+      "transferBytes": 38144984,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 28,
+      "initial": 248.64,
+      "skip": 880.44,
+      "list": 137.93,
+      "search": 23.56,
+      "map": 70.26,
+      "detail": 431.17,
+      "transferBytes": 38144984,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 11,
+      "initial": 248.16,
+      "skip": 880.7,
+      "list": 162.41,
+      "search": 49.56,
+      "map": 43.77,
+      "detail": 495.14,
+      "transferBytes": 37130239,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 11,
+      "initial": 245.6,
+      "skip": 917.51,
+      "list": 67.31,
+      "search": 37.98,
+      "map": 94.74,
+      "detail": 444.36,
+      "transferBytes": 37130239,
+      "fps": 60
+    },
+    {
+      "width": 1280,
+      "count": 28,
+      "initial": 226.73,
+      "skip": 942.49,
+      "list": 136.34,
+      "search": 46.26,
+      "map": 62.63,
+      "detail": 430.36,
+      "transferBytes": 38144984,
+      "fps": 60
+    }
+  ],
+  "comparison": {
+    "390": {
+      "initial": {
+        "base": 240.37,
+        "preview": 224.18,
+        "ratio": 0.9326
+      },
+      "skip": {
+        "base": 860.57,
+        "preview": 857.82,
+        "ratio": 0.9968
+      },
+      "list": {
+        "base": 64.59,
+        "preview": 73.39,
+        "ratio": 1.1362
+      },
+      "search": {
+        "base": 26.69,
+        "preview": 27.46,
+        "ratio": 1.0288
+      },
+      "map": {
+        "base": 235.9,
+        "preview": 237.88,
+        "ratio": 1.0084
+      },
+      "detail": {
+        "base": 495.2,
+        "preview": 443.73,
+        "ratio": 0.8961
+      },
+      "transferBytes": {
+        "base": 27312766,
+        "preview": 27481811,
+        "ratio": 1.0062
+      },
+      "fps": {
+        "base": 60,
+        "preview": 60,
+        "ratio": 1
+      }
+    },
+    "1280": {
+      "initial": {
+        "base": 248.16,
+        "preview": 230.42,
+        "ratio": 0.9285
+      },
+      "skip": {
+        "base": 909.69,
+        "preview": 919.02,
+        "ratio": 1.0103
+      },
+      "list": {
+        "base": 127.06,
+        "preview": 137.93,
+        "ratio": 1.0856
+      },
+      "search": {
+        "base": 37.98,
+        "preview": 34.7,
+        "ratio": 0.9136
+      },
+      "map": {
+        "base": 94.74,
+        "preview": 68.6,
+        "ratio": 0.7241
+      },
+      "detail": {
+        "base": 444.36,
+        "preview": 431.17,
+        "ratio": 0.9703
+      },
+      "transferBytes": {
+        "base": 37130239,
+        "preview": 38144984,
+        "ratio": 1.0273
+      },
+      "fps": {
+        "base": 60,
+        "preview": 60,
+        "ratio": 1
+      }
+    }
+  }
+}

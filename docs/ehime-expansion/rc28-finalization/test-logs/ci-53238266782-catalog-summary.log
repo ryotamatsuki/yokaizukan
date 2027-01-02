@@ -1,0 +1,188 @@
+2027-01-02T02:51:51.5175383Z OK: Ehime geographic hard gate: municipalities=20, offices=20, point-in-polygon=20/20
+2027-01-02T02:52:00.2269532Z OK: Ehime Phase A static contract validated (municipalities=20, P05 offices=20, point-in-polygon=20/20, local N03 runtime source).
+2027-01-02T02:52:00.3263691Z Ehime Literary Editing QA: 11/11 articles, lead limits, literary sections, sourceIds, exact research_note preservation, protected research files OK; meta-language count=1
+2027-01-02T02:52:00.5820792Z National Yokai Literary Phase 3 QA: 11/11 edited; literary total=36/50; untouched=14; batches=A,B,C; protected base/research/Phase1/Phase2 unchanged; meta-language=0
+2027-01-02T02:52:00.6192837Z PASS Phase 4 Research Deepening: 6 targets, 4 Literary Ready, 2 Research Continue
+2027-01-02T02:52:21.8604503Z Running 35 tests using 2 workers
+2027-01-02T02:53:07.9961195Z   35 passed (46.4s)
+2027-01-02T02:53:09.3596077Z PASS: rights state/use matrix 54 cases
+2027-01-02T02:53:09.3683252Z PASS: rights element/use matrix 66 cases
+2027-01-02T02:53:09.4107955Z PASS: combined rights state/element/use matrix 594 cases
+2027-01-02T02:53:09.4109464Z PASS reject: pending rights
+2027-01-02T02:53:09.4110842Z PASS reject: blocked rights
+2027-01-02T02:53:09.4112453Z PASS reject: facts_only cannot copy image
+2027-01-02T02:53:09.4114450Z PASS reject: discovery not evidence
+2027-01-02T02:53:09.4116092Z PASS reject: unread source
+2027-01-02T02:53:09.4117897Z PASS reject: missing locator
+2027-01-02T02:53:09.4121152Z PASS reject: unknown source
+2027-01-02T02:53:09.4123099Z PASS reject: unapproved candidate
+2027-01-02T02:53:09.4124603Z PASS reject: missing approval
+2027-01-02T02:53:09.4126138Z PASS reject: unreviewed claim
+2027-01-02T02:53:09.4136358Z PASS reject: unregistered rights
+2027-01-02T02:53:09.4137374Z PASS reject: duplicate claim id
+2027-01-02T02:53:09.4139072Z PASS reject: office as site
+2027-01-02T02:53:09.4140775Z PASS reject: location without evidence
+2027-01-02T02:53:09.4141681Z PASS reject: unrecognized publication status
+2027-01-02T02:53:09.4142633Z PASS reject: duplicate manifest claim
+2027-01-02T02:53:09.4146885Z PASS reject: unlisted rights record
+2027-01-02T02:53:09.4148572Z PASS reject: missing selection review
+2027-01-02T02:53:09.4149541Z PASS reject: self selection review
+2027-01-02T02:53:09.4151870Z PASS reject: failed candidate decision
+2027-01-02T02:53:09.4153377Z PASS reject: editorial score under 8
+2027-01-02T02:53:09.4154309Z PASS reject: zero editorial rubric
+2027-01-02T02:53:09.4155870Z PASS reject: mismatched approval article
+2027-01-02T02:53:09.4157443Z PASS reject: self claim review
+2027-01-02T02:53:09.4159166Z PASS reject: self rights review
+2027-01-02T02:53:09.4160625Z PASS reject: unreviewed location
+2027-01-02T02:53:09.4162320Z PASS reject: unknown location pin
+2027-01-02T02:53:09.4163449Z PASS reject: draft dangling source
+2027-01-02T02:53:09.4199078Z PASS: positive synthetic fixture and 28 rejection tests
+2027-01-02T02:53:10.8428045Z PASS ledger structure pilot-ledger.json {'candidates': 5, 'sources': 7, 'claims': 22, 'rights': 35, 'locations': 5, 'publication': 5}
+2027-01-02T02:53:10.8431410Z PASS ledger structure priority-draft-ledger.json {'candidates': 14, 'sources': 20, 'claims': 53, 'rights': 98, 'locations': 14, 'publication': 14}
+2027-01-02T02:53:10.9492011Z PASS official municipality code/name: 54 candidates, 20 municipalities
+2027-01-02T02:53:10.9497181Z PASS derived progress JSON and Markdown: {'candidates': {'preliminary': 54, 'accepted': 0, 'pending': 54, 'priorityForResearch': 19, 'regionalOrMergeReview': 6, 'holdForMoreEvidence': 29, 'withRecordedObservation': 35, 'withDirectSourceOrNameObservation': 34}, 'pilotCounts': {'drafts': 5, 'sources': 7, 'extractedClaimsPendingIndependentReview': 22, 'rightsPending': 35, 'locationProposals': 5}, 'allDraftCounts': {'drafts': 19, 'sources': 27, 'claimRows': 75, 'rightsElements': 133, 'locationProposals': 19, 'approved': 0}, 'municipalities': 20, 'firstPassScreened': 54, 'publicCount': 11}
+2027-01-02T02:53:10.9501755Z PASS reject: same wrong code in forward and reverse indexes — official code/name mismatch: ehime-azukiarai
+2027-01-02T02:53:10.9503917Z PASS reject: code and municipality name both changed — candidate geography preflight changed: ehime-azukiarai
+2027-01-02T02:53:10.9505559Z PASS reject: unknown code — invalid codes: matsuyama-yugafuchi
+2027-01-02T02:53:10.9506775Z PASS reject: missing reverse index row — missing/unknown municipality
+2027-01-02T02:53:10.9507902Z PASS reject: duplicate reverse candidate — duplicate reverse index: 38201
+2027-01-02T02:53:10.9509223Z PASS reject: ledger location code changed — ledger location code mismatch: matsuyama-yugafuchi
+2027-01-02T02:53:10.9510596Z PASS reject: priority municipality name changed — priority municipality differs
+2027-01-02T02:53:10.9511790Z PASS reject: review coverage missing — candidate geography audit coverage
+2027-01-02T02:53:10.9513245Z PASS reject: stale candidate count — progress.json stale derived values; run --refresh
+2027-01-02T02:53:10.9514828Z PASS reject: stale pilot claim count — progress.json stale derived values; run --refresh
+2027-01-02T02:53:10.9516202Z PASS reject: stale all-draft claim count — progress.json stale derived values; run --refresh
+2027-01-02T02:53:10.9517638Z PASS reject: stale candidate KPI denominator — progress.json stale derived values; run --refresh
+2027-01-02T02:53:10.9518962Z PASS reject: fabricated approval — RC2 cannot infer a real approval from ledger flags
+2027-01-02T02:53:10.9519769Z PASS reject: stale Markdown count
+2027-01-02T02:53:10.9520649Z PASS negative tests: 14
+2027-01-02T02:53:11.0090958Z PASS 14 additional draft ledger records and publication rejection 14/14
+2027-01-02T02:53:11.0134080Z PASS RC2 utilization separation and alt/caption, negative tests 3/3
+2027-01-02T02:53:11.0135510Z PASS provisional discovery pathways 20/20, extra drafts 14/14, draft image integrity 5/5
+2027-01-02T02:53:11.0141364Z PASS reject premature publishing: pilot-seiyo-enko-komainu
+2027-01-02T02:53:11.0145896Z PASS reject premature publishing: pilot-kumakogen-yamanba
+2027-01-02T02:53:11.0150706Z PASS reject premature publishing: pilot-tobe-donko
+2027-01-02T02:53:11.0156543Z PASS reject premature publishing: pilot-kihoku-tanukiiwa
+2027-01-02T02:53:11.0161393Z PASS reject premature publishing: pilot-masaki-takihime
+2027-01-02T02:53:11.0162250Z PASS draft integrity: 54 candidates, 20 municipal records, 19 research priorities, 5 pilot drafts; no public candidates
+2027-01-02T02:53:11.1171524Z PASS synthetic positive in memory: 11 core unchanged + 19 fixture articles = 30; no file output
+2027-01-02T02:53:11.1342441Z PASS reject and retain 11: missing manifest
+2027-01-02T02:53:11.1506020Z PASS reject and retain 11: manifest short
+2027-01-02T02:53:11.1686320Z PASS reject and retain 11: duplicate manifest
+2027-01-02T02:53:11.1843949Z PASS reject and retain 11: legacy audit ID reintroduced
+2027-01-02T02:53:11.2020082Z PASS reject and retain 11: candidate counted twice
+2027-01-02T02:53:11.2216052Z PASS reject and retain 11: candidate draft
+2027-01-02T02:53:11.2372940Z PASS reject and retain 11: unapproved candidate
+2027-01-02T02:53:11.2567894Z PASS reject and retain 11: rights pending
+2027-01-02T02:53:11.2717535Z PASS reject and retain 11: not independently reviewed
+2027-01-02T02:53:11.2878485Z PASS reject and retain 11: approval not matching article
+2027-01-02T02:53:11.3040884Z PASS reject and retain 11: approval not matching manifest
+2027-01-02T02:53:11.3181758Z PASS reject and retain 11: unapproved legend inserted
+2027-01-02T02:53:11.3316072Z PASS reject and retain 11: core overwrite attempted
+2027-01-02T02:53:11.3446585Z PASS reject and retain 11: orphan article
+2027-01-02T02:53:11.3590951Z PASS reject and retain 11: missing research
+2027-01-02T02:53:11.3729569Z PASS reject and retain 11: missing evidence
+2027-01-02T02:53:11.3949142Z PASS reject and retain 11: missing location
+2027-01-02T02:53:11.4166104Z PASS reject and retain 11: orphan location
+2027-01-02T02:53:11.4383277Z PASS reject and retain 11: orphan source
+2027-01-02T02:53:11.4520866Z PASS reject and retain 11: source unapproved
+2027-01-02T02:53:11.4699634Z PASS reject and retain 11: source changed URL
+2027-01-02T02:53:11.4841971Z PASS reject and retain 11: private review metadata leak
+2027-01-02T02:53:11.4980949Z PASS reject and retain 11: hidden legend
+2027-01-02T02:53:11.5110773Z PASS reject and retain 11: child item accidentally published
+2027-01-02T02:53:11.5258426Z PASS reject and retain 11: new unreviewed course
+2027-01-02T02:53:11.5417850Z PASS reject and retain 11: quiz wrong answer
+2027-01-02T02:53:11.5591454Z PASS reject and retain 11: missing mission
+2027-01-02T02:53:11.5743236Z PASS reject and retain 11: image path escape
+2027-01-02T02:53:11.5890777Z PASS reject and retain 11: image missing alt
+2027-01-02T02:53:11.6053377Z PASS reject and retain 11: image missing data
+2027-01-02T02:53:11.6190428Z PASS reject and retain 11: image bytes changed
+2027-01-02T02:53:11.6412580Z PASS reject and retain 11: orphan image
+2027-01-02T02:53:11.6546730Z PASS reject and retain 11: office pin
+2027-01-02T02:53:11.6711324Z PASS reject and retain 11: site coordinate changed
+2027-01-02T02:53:11.6885280Z PASS reject and retain 11: unknown pin
+2027-01-02T02:53:11.7041935Z PASS reject and retain 11: regional legacy fallback
+2027-01-02T02:53:11.7173357Z PASS reject and retain 11: precision change
+2027-01-02T02:53:11.7314006Z PASS reject and retain 11: text after approval changed
+2027-01-02T02:53:11.7460130Z PASS reject and retain 11: review hash missing
+2027-01-02T02:53:11.7625091Z PASS reject and retain 11: user approval hash missing
+2027-01-02T02:53:11.7767058Z PASS reject and retain 11: rights element omitted
+2027-01-02T02:53:11.7899721Z PASS reject and retain 11: C1 reviewer image labeled as text
+2027-01-02T02:53:11.8044488Z PASS reject and retain 11: C1 image rights path mismatch
+2027-01-02T02:53:11.8176083Z PASS reject and retain 11: C1 image rights hash mismatch
+2027-01-02T02:53:11.8316933Z PASS reject and retain 11: C1 image rights asset missing
+2027-01-02T02:53:11.8455470Z PASS reject and retain 11: C2 reviewer claim statement changed
+2027-01-02T02:53:11.8612416Z PASS reject and retain 11: C2 reviewer municipality code changed
+2027-01-02T02:53:11.8746043Z PASS reject and retain 11: C2 reviewer approver changed
+2027-01-02T02:53:11.8879448Z PASS reject and retain 11: C2 source evidence locator changed
+2027-01-02T02:53:11.9023597Z PASS reject and retain 11: C2 rights basis changed
+2027-01-02T02:53:11.9157515Z PASS reject and retain 11: C2 candidate municipality changed
+2027-01-02T02:53:11.9300773Z PASS reject and retain 11: C2 review score changed
+2027-01-02T02:53:11.9434857Z PASS reject and retain 11: C2 manifest bundle hash altered
+2027-01-02T02:53:11.9577990Z PASS reject and retain 11: C2 caller rehashes changed claim
+2027-01-02T02:53:11.9713035Z PASS reject and retain 11: C2 caller rehashes both payload and approval
+2027-01-02T02:53:11.9853585Z PASS reject and retain 11: no trusted registry
+2027-01-02T02:53:11.9984028Z PASS reject and retain 11: empty registry
+2027-01-02T02:53:12.0111009Z PASS reject corrupt core: no data returned
+2027-01-02T02:53:12.0256071Z PASS real 19 draft records cannot activate release
+2027-01-02T02:53:12.0257319Z PASS synthetic rejection cases 55/55 plus missing/empty trusted registry 2/2, corrupted core and real draft rejection
+2027-01-02T02:53:12.0653881Z PASS signed synthetic positive, no real approvals
+2027-01-02T02:53:12.0842041Z PASS signed rejection: missing external trust
+2027-01-02T02:53:12.1043641Z PASS signed rejection: missing envelope
+2027-01-02T02:53:12.1251627Z PASS signed rejection: fake owner signature
+2027-01-02T02:53:12.1441786Z PASS signed rejection: fake reviewer signature
+2027-01-02T02:53:12.1739729Z PASS signed rejection: wrong reviewed commit
+2027-01-02T02:53:12.1935652Z PASS signed rejection: same role keys
+2027-01-02T02:53:12.2123740Z PASS signed rejection: wrong article
+2027-01-02T02:53:12.2361298Z PASS signed rejection: wrong date
+2027-01-02T02:53:12.2600876Z PASS signed rejection: tamper claim
+2027-01-02T02:53:12.2829100Z PASS signed rejection: tamper geography
+2027-01-02T02:53:12.3063170Z PASS signed rejection: tamper rights ID
+2027-01-02T02:53:12.3301679Z PASS signed rejection: tamper rights state
+2027-01-02T02:53:12.3530633Z PASS signed rejection: tamper asset
+2027-01-02T02:53:12.3531967Z PASS signed rejections 13/13
+2027-01-02T02:53:12.3701577Z PASS independent core digest rejects forged fallback
+2027-01-02T02:53:12.4004497Z PASS synthetic signed partial28 selection, 11 unchanged, 2 held IDs excluded, default 30 contract still rejects 28
+2027-01-02T02:53:12.4187989Z PASS partial28 rejects no mode
+2027-01-02T02:53:12.4376697Z PASS partial28 rejects wrong mode
+2027-01-02T02:53:12.4613765Z PASS partial28 rejects missing signature
+2027-01-02T02:53:12.4823819Z PASS partial28 rejects P04 injection
+2027-01-02T02:53:12.5034775Z PASS partial28 rejects P18 injection
+2027-01-02T02:53:12.5265032Z PASS partial28 rejects claim edit
+2027-01-02T02:53:12.5491009Z PASS partial28 rejects image edit
+2027-01-02T02:53:12.5661643Z PASS partial28 rejects short manifest
+2027-01-02T02:53:12.5816431Z PASS partial28 without trust returns 11
+2027-01-02T02:53:13.8791772Z PASS audit inventory 19 articles, 75 claim rows, 133 rights rows, 19 planned map rows, 20/54/19 code matches, 5 decoded images; no semantic approvals
+2027-01-02T02:53:13.8792640Z PASS acceptance/progress/ledger/log counts and five-state status contract
+2027-01-02T02:53:13.9299215Z PASS: producer preflight bindings and coverage; independent approvals 0
+2027-01-02T02:53:13.9749597Z PASS reject public flag
+2027-01-02T02:53:13.9759686Z PASS reject article approval
+2027-01-02T02:53:13.9768224Z PASS reject user approval
+2027-01-02T02:53:13.9781328Z PASS reject quotation
+2027-01-02T02:53:13.9792032Z PASS reject image
+2027-01-02T02:53:13.9802915Z PASS reject coordinates
+2027-01-02T02:53:13.9855413Z PASS reject source URL substitution
+2027-01-02T02:53:13.9863118Z PASS reject claim edit
+2027-01-02T02:53:13.9873191Z PASS reject original unread promotion
+2027-01-02T02:53:13.9885611Z PASS reject duplicate hold promotion
+2027-01-02T02:53:13.9892661Z PASS reject missing legacy right
+2027-01-02T02:53:13.9908973Z PASS reject map approval
+2027-01-02T02:53:13.9918685Z PASS reject missing article
+2027-01-02T02:53:13.9919684Z PASS 19 IDs; 133 legacy elements; 19 map dispositions; 18 draft texts; 17 pending, 2 held; 0 approvals; 13/13 negative tests
+2027-01-02T02:53:15.2605543Z PASS original and delivery actual image decoding 34/34
+2027-01-02T02:53:15.2643145Z PASS reject release toggle
+2027-01-02T02:53:15.2676906Z PASS reject held injection
+2027-01-02T02:53:15.2773471Z PASS reject fake approval
+2027-01-02T02:53:15.2803283Z PASS reject altered claim
+2027-01-02T02:53:15.2870161Z PASS reject altered image hash
+2027-01-02T02:53:15.2891463Z PASS reject coordinate injection
+2027-01-02T02:53:15.2915780Z PASS reject missing rights
+2027-01-02T02:53:15.2936378Z PASS reject missing story
+2027-01-02T02:53:15.3003757Z PASS reject unbound story claim
+2027-01-02T02:53:15.3235378Z PASS reject missing parallel source
+2027-01-02T02:53:15.3320621Z PASS reject altered title rights
+2027-01-02T02:53:15.3339419Z PASS reject fake user approval
+2027-01-02T02:53:15.3340851Z PASS 17 article revisions, 79 claim rows, 136 rights, 17 images/locations, 2 holds, 0 approvals, 12 rejection cases. Structural only; not independent semantic/legal judgment.
+2027-01-02T02:53:16.3757557Z Running 4 tests using 1 worker
+2027-01-02T02:53:34.2160464Z   4 passed (18.1s)
+2027-01-02T02:53:59.1104550Z   1 passed (22.0s)

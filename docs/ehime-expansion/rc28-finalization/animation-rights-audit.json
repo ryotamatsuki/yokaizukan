@@ -31,7 +31,7 @@
     {
       "id": "matsuyama_tanuki_cluster",
       "element": "path",
-      "value": "M5 38Q4 24 10 22Q5 10 17 18Q25 16 28 23Q37 10 48 16Q60 6 57 22Q65 20 70 16Q80 16 74 26L78 38ZM31 27h5m9 0h5",
+      "value": "M7 35V23L7 13L18 20L28 13V23V35ZM28 39V25L31 13L40 20L49 13L52 25V39ZM52 35V23L52 13L62 20L73 13V23V35ZM13 25h4M20 25h4M35 27h4M42 27h4M58 25h4M65 25h4",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
@@ -395,21 +395,21 @@
     {
       "id": "pilot-masaki-takihime",
       "element": "path",
-      "value": "M3 35Q12 12 21 35Q30 12 39 35Q48 12 57 35Q66 12 75 35M5 14Q17 6 29 14T53 14T77 14",
+      "value": "M13 20H67L60 43H20ZM19 20Q23 8 40 8Q57 8 61 20M29 26V36M40 25V38M51 26V36M20 18Q27 10 35 15L40 18L45 13V22L40 18",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
     {
       "id": "pilot-masaki-takihime",
       "element": "profile",
-      "value": "trace",
+      "value": "rise",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
     {
       "id": "pilot-masaki-takihime",
       "element": "motif",
-      "value": "四つの塚を数える",
+      "value": "浜辺で魚を売る",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
@@ -479,21 +479,21 @@
     {
       "id": "draft-niihama-kojoro",
       "element": "path",
-      "value": "M10 39Q13 5 66 6Q70 42 10 39ZM4 43L61 11M25 31L26 18M35 25L50 28",
+      "value": "M26 12Q26 4 40 4Q54 4 54 12M19 15H61L67 23Q69 39 56 42H24Q11 39 13 23ZM13 23H5Q2 30 13 32M67 23H75Q78 30 67 32M28 42L25 46M52 42L55 46",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
     {
       "id": "draft-niihama-kojoro",
       "element": "profile",
-      "value": "dive",
+      "value": "crowd",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
     {
       "id": "draft-niihama-kojoro",
       "element": "motif",
-      "value": "根もとへ舞う葉",
+      "value": "金の茶釜に化ける",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
@@ -619,21 +619,21 @@
     {
       "id": "draft-saijo-hyotan",
       "element": "path",
-      "value": "M4 36Q10 13 19 36M61 36Q70 13 77 36M18 29Q40 5 62 29M18 35Q40 11 62 35M29 21V27M51 21V27",
+      "value": "M4 40Q20 21 40 29Q60 21 76 40M10 40H70M36 28V13H44V28M40 12Q33 8 40 2Q46 8 40 12Z",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
     {
       "id": "draft-saijo-hyotan",
       "element": "profile",
-      "value": "rise",
+      "value": "glow",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
     {
       "id": "draft-saijo-hyotan",
       "element": "motif",
-      "value": "橋の両側に残る塚",
+      "value": "橋に灯す小さなろうそく",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
@@ -731,7 +731,7 @@
     {
       "id": "draft-ehime-nureonago",
       "element": "path",
-      "value": "M13 25Q18 35 40 39Q62 35 67 25M23 21Q22 7 36 7Q45 10 43 18Q61 14 58 25Q40 36 23 21ZM7 10L12 18L17 10",
+      "value": "M42 3A8 8 0 1 0 42 19A8 8 0 1 0 42 3ZM33 18Q25 18 21 28L32 44Q48 48 59 31L51 20Z M27 23L53 35M34 40L52 22",
       "origin": "自作の線画・動き・表示名。第三者素材の取り込みなし",
       "approved": false
     },
@@ -885,7 +885,7 @@
     {
       "id": "pilot-masaki-takihime",
       "element": "storyHeading",
-      "value": "四人、そして四つ",
+      "value": "浜で始まった暮らし",
       "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
       "approved": false
     },
@@ -906,7 +906,7 @@
     {
       "id": "draft-niihama-kojoro",
       "element": "storyHeading",
-      "value": "土地と伝承",
+      "value": "またしても鯛",
       "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
       "approved": false
     },
@@ -941,7 +941,7 @@
     {
       "id": "draft-saijo-hyotan",
       "element": "storyHeading",
-      "value": "土地と伝承",
+      "value": "橋で待つ娘",
       "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
       "approved": false
     },
@@ -979,8 +979,372 @@
       "value": "欲しがるのは足もとに",
       "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
       "approved": false
+    },
+    {
+      "id": "uwajima_ushioni_cluster",
+      "element": "atmosphere",
+      "value": {
+        "kind": "dust",
+        "x": 63,
+        "y": 83,
+        "label": "祭りの足もとに舞う淡い光",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "matsuyama_tanuki_cluster",
+      "element": "atmosphere",
+      "value": {
+        "kind": "spark",
+        "x": 57,
+        "y": 59,
+        "label": "夜の灯りの揺らぎ",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "iyo_basan_cluster",
+      "element": "atmosphere",
+      "value": {
+        "kind": "spark",
+        "x": 27,
+        "y": 34,
+        "label": "火を思わせる小さな光",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "ishizuchi_tengu_cluster",
+      "element": "atmosphere",
+      "value": {
+        "kind": "mist",
+        "x": 71,
+        "y": 38,
+        "label": "山の稜線の霧",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "dogo_myth_cluster",
+      "element": "atmosphere",
+      "value": {
+        "kind": "ripple",
+        "x": 52,
+        "y": 72,
+        "label": "湯の水面",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "ishiteji_emon_saburo_cluster",
+      "element": "atmosphere",
+      "value": {
+        "kind": "trail",
+        "x": 51,
+        "y": 81,
+        "label": "参道に続く淡い道筋",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "uwakai_sea_mystery_cluster",
+      "element": "atmosphere",
+      "value": {
+        "kind": "ripple",
+        "x": 68,
+        "y": 73,
+        "label": "舟の周りの水面",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "kihoku_oni_cluster",
+      "element": "atmosphere",
+      "value": {
+        "kind": "mist",
+        "x": 69,
+        "y": 32,
+        "label": "山の稜線の霧",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "yosuzume",
+      "element": "atmosphere",
+      "value": {
+        "kind": "echo",
+        "x": 72,
+        "y": 34,
+        "label": "鳴き声を表す二つの輪",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "nobiagari",
+      "element": "atmosphere",
+      "value": {
+        "kind": "mist",
+        "x": 47,
+        "y": 72,
+        "label": "夜道を流れる霧",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "kane_no_kami_no_hi",
+      "element": "atmosphere",
+      "value": {
+        "kind": "spark",
+        "x": 66,
+        "y": 42,
+        "label": "灯りの揺らぎ",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu",
+      "element": "atmosphere",
+      "value": {
+        "kind": "ripple",
+        "x": 68,
+        "y": 82,
+        "label": "浜辺の水面",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "pilot-kumakogen-yamanba",
+      "element": "atmosphere",
+      "value": {
+        "kind": "snow",
+        "x": 74,
+        "y": 25,
+        "label": "山里に舞う雪",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "pilot-tobe-donko",
+      "element": "atmosphere",
+      "value": {
+        "kind": "ripple",
+        "x": 46,
+        "y": 72,
+        "label": "池の波紋",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "pilot-masaki-takihime",
+      "element": "atmosphere",
+      "value": {
+        "kind": "ripple",
+        "x": 79,
+        "y": 49,
+        "label": "浜辺の波",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi",
+      "element": "atmosphere",
+      "value": {
+        "kind": "ripple",
+        "x": 50,
+        "y": 65,
+        "label": "淵の水面",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-imabari-taizakihana",
+      "element": "atmosphere",
+      "value": {
+        "kind": "ripple",
+        "x": 79,
+        "y": 48,
+        "label": "海面の波紋",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-niihama-kojoro",
+      "element": "atmosphere",
+      "value": {
+        "kind": "leaf",
+        "x": 45,
+        "y": 38,
+        "label": "大楠の葉",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-kizaemon",
+      "element": "atmosphere",
+      "value": {
+        "kind": "dust",
+        "x": 65,
+        "y": 81,
+        "label": "行列を思わせる路面の光",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-ikigi",
+      "element": "atmosphere",
+      "value": {
+        "kind": "glint",
+        "x": 62,
+        "y": 45,
+        "label": "木と彫り跡を思わせる光",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-yagedani",
+      "element": "atmosphere",
+      "value": {
+        "kind": "glint",
+        "x": 52,
+        "y": 61,
+        "label": "ふたに映る光",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-ema",
+      "element": "atmosphere",
+      "value": {
+        "kind": "glint",
+        "x": 46,
+        "y": 43,
+        "label": "墨の線をなぞる光",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-hyotan",
+      "element": "atmosphere",
+      "value": {
+        "kind": "ripple",
+        "x": 50,
+        "y": 54,
+        "label": "池の波紋",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-kumakogen-nue",
+      "element": "atmosphere",
+      "value": {
+        "kind": "mist",
+        "x": 71,
+        "y": 27,
+        "label": "雲の流れ",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-tobe-omori-oni",
+      "element": "atmosphere",
+      "value": {
+        "kind": "glint",
+        "x": 42,
+        "y": 57,
+        "label": "刃の光を象徴",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-ehime-headless-horse",
+      "element": "atmosphere",
+      "value": {
+        "kind": "mist",
+        "x": 44,
+        "y": 74,
+        "label": "夜の山道の霧",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-ehime-nureonago",
+      "element": "atmosphere",
+      "value": {
+        "kind": "ripple",
+        "x": 66,
+        "y": 74,
+        "label": "川の水面",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
+    },
+    {
+      "id": "draft-ainan-notsugo",
+      "element": "atmosphere",
+      "value": {
+        "kind": "trail",
+        "x": 56,
+        "y": 75,
+        "label": "足もとの淡い光",
+        "basis": "創作的な雰囲気・象徴演出。史料記述の追加ではない。"
+      },
+      "origin": "自作CSSグラデーション・図形・アニメーション。外部素材なし。雰囲気の創作。",
+      "approved": false
     }
   ],
-  "shared": "自作コード。既存音源・フォント・外部ライブラリ追加なし。既存図版は再利用として別計数。独立確認前。",
+  "shared": "自作コード。既存音源・フォント・外部ライブラリ追加なし。既存図版は再利用として別計数。独立確認前。 追加場面光は自作CSS・Web Animations APIで生成。",
   "approved": 0
 }

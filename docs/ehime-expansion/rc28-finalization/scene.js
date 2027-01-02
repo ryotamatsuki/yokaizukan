@@ -33,10 +33,9 @@ function study(article,x) {
   const panel=element('details','detail-section rc-study');
   panel.append(element('summary','','Research　語りと資料を照らす'),element('p','',x.research.limits));
   const loc=x.research.location;
-  const precision={locality:'地域レベル',multiple_locations:'複数地域'}[loc.precision]||'地点未確定';
   panel.append(element('h3','','伝承地'),
     element('p','rc-location',loc.municipalities.join('・')+' ／ '+loc.historicalPlace),
-    element('small','','地点精度：'+precision+'。座標未確認のため地図上の新規ピンは表示しません。'),
+    element('small','','地点精度：'+(loc.precision==='locality'?'地域レベル':loc.precision)+'。座標未確認のため地図上の新規ピンは表示しません。'),
     element('h3','','出典・記録'));
   const sources=element('ul','rc-sources');
   for(const s of x.research.sourceRecords){
@@ -99,6 +98,18 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
   svg.setAttribute('viewBox','0 0 80 48');svg.setAttribute('aria-hidden','true');
   const line=document.createElementNS(ns,'path');
   for(const [key,val] of Object.entries({d:p.path,stroke:p.color,'stroke-width':2.2,'stroke-linecap':'round','stroke-linejoin':'round',fill:'#092a3244',pathLength:100}))line.setAttribute(key,val);
+  // Composited lightweight atmosphere. Shapes are original atmosphere, not additional folklore facts.
+  const atmosphere=element('span','rc-atmosphere rc-'+p.atmosphere.kind);
+  atmosphere.setAttribute('aria-hidden','true');
+  atmosphere.dataset.kind=p.atmosphere.kind;
+  const particles=Array.from({length:4},(_,i)=>{
+    const dot=element('i','rc-atmosphere-particle');
+    const centered=['ripple','echo','mist'].includes(p.atmosphere.kind);
+    dot.style.left=(p.atmosphere.x+(centered?0:(i-1.5)*7))+'%';
+    dot.style.top=(p.atmosphere.y+(centered?0:(i%2?5:-4)))+'%';
+    atmosphere.append(dot);return dot;
+  });
+  stage.append(atmosphere);
   svg.append(line);stage.append(svg);
   const dots=Array.from({length:5},(_,i)=>{
     const dot=document.createElementNS(ns,'circle');
@@ -107,7 +118,7 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
   });
   const tools=element('div','rc-tools'),play=element('button','','場面を再生'),stop=element('button','','停止');
   tools.append(play,stop);
-  const note=element('div','rc-note','絵の演出 ・ '+p.motif);
+  const note=element('div','rc-note','絵の演出 ・ '+p.motif+' ／ '+p.atmosphere.label+'（雰囲気の創作）');
   stage.after(tools,note);
   const link=element('button','rc-link','この場面を見る　›　'+p.motif);
   const sections=article.querySelectorAll(':scope > section.detail-section');
@@ -120,11 +131,28 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
     for(const a of animations){a.onfinish=null;a.cancel()}
     animations=[];stage.dataset.state='static';
   }
+  const atmosphereMoves={
+    ripple:['translate(-50%,-50%) scale(.35)','translate(-50%,-50%) scale(1.1)','translate(-50%,-50%) scale(1.65)'],
+    echo:['translate(-50%,-50%) scale(.4)','translate(-50%,-50%) scale(1.2)','translate(-50%,-50%) scale(1.8)'],
+    mist:['translate(-85%,-50%) scale(.8)','translate(-50%,-50%) scale(1)','translate(-15%,-50%) scale(1.15)'],
+    sparkle:['translate(-50%,0) scale(.4)','translate(-55%,-100%) scale(1.3)','translate(-65%,-210%) scale(.55)'],
+    leaf:['translate(-100%,-80%) rotate(-20deg)','translate(-25%,85%) rotate(55deg)','translate(85%,230%) rotate(120deg)'],
+    snow:['translate(-70%,-150%)','translate(-30%,65%)','translate(60%,200%)'],
+    dust:['translate(-50%,35%) scale(.5)','translate(-45%,-20%) scale(1.1)','translate(-15%,-80%) scale(1.6)'],
+    glint:['translate(-100%,-50%) scale(.4)','translate(-50%,-50%) scale(1.15)','translate(30%,-50%) scale(.4)'],
+    trail:['translate(-50%,15%) scale(.3)','translate(-50%,-20%) scale(1)','translate(-50%,-60%) scale(.7)']
+  };
+  function atmosphereFrames(strength){
+    const key=p.atmosphere.kind==='spark'?'sparkle':p.atmosphere.kind;
+    const transforms=atmosphereMoves[key];
+    return [{transform:transforms[0],opacity:0},{transform:transforms[1],opacity:strength,offset:.58},{transform:transforms[2],opacity:0}];
+  }
   function idle(){
     clear();
     if(paused || document.hidden || reduce.matches || !line.animate)return;
     stage.dataset.state='idle';
     animations.push(line.animate([{opacity:.75},{opacity:1},{opacity:.75}],{duration:p.idleMs,iterations:Infinity}));
+    animations.push(particles[0].animate(atmosphereFrames(.38),{duration:p.idleMs,iterations:Infinity,easing:'ease-in-out'}));
   }
   function run(tap=false){
     clear();paused=false;play.textContent='もう一度';
@@ -136,6 +164,12 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
     stage.dataset.label=p.motif;
     const draw=line.animate([{strokeDasharray:'0 100',opacity:.3},{strokeDasharray:'100 100',opacity:1,offset:.63},{strokeDasharray:'100 100',opacity:1}],{duration});
     animations.push(draw);
+    for(const [i,particle] of particles.entries()){
+      if(tap && i>0)break;
+      animations.push(particle.animate(atmosphereFrames(tap ? .65 : .9),{
+        duration:duration*.87,delay:i*duration*.035,easing:'ease-in-out'
+      }));
+    }
     if(!tap){
       animations.push(line.animate(moves[p.profile].map(transform=>({transform})),{duration,easing:'ease-in-out'}));
       dots.forEach((d,i)=>animations.push(d.animate([{opacity:0,transform:'translateY(6px)'},{opacity:1},{opacity:0,transform:'translateY(-8px)'}],{delay:i*duration*.07,duration:duration*.6})));

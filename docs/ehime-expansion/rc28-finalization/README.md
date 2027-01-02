@@ -19,3 +19,8 @@ bash docs/ehime-expansion/rc28-finalization/run-qualification.sh performance
 ## 公開停止条件
 
 記事・演出の品質、全固有主張の意味照合、独立権利・地理審査、版を固定した承認、最新mainとの統合、全必須CI、実配信集合の回帰を個別に満たすこと。CI成功のみでは解除しない。
+
+## 成果物と規約
+- [最終判定](release-readiness.md)／[達成基準](acceptance-matrix.json)／[指摘対応表](issue-resolution-matrix.md)／[残事項](unresolved-items.md)
+- [演出暫定評点](animation-quality-scores.json)・[性能](performance-comparison.json)・[回帰記録](regression-results.md) は固定SHAごとに判定。次版を根拠なしに合格にしない。
+- [補足品質規約](../production-quality-standard.md) を次の拡張へ適用する。既存AGENTS.mdの公開固定11・全国版50とロードマップの承認条件を優先。

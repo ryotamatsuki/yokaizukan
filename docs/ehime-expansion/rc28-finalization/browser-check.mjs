@@ -40,8 +40,12 @@ async function inspect(width,mode){
    await click('.rc-stage');
    const state=()=>stage.getAttribute('data-state');
    assert.equal(await state(),mode==='reduce'?'static':'tap');
-   await click('.rc-tools button:nth-child(2)');assert.equal(await state(),'static');
+   await click('.rc-tools button:nth-child(2)');assert.equal(await state(),'static');assert.equal(await stage.evaluate(e=>e.getAnimations({subtree:true}).length),0);
    await click('.rc-tools button:first-child');assert.equal(await state(),mode==='reduce'?'static':'playing');
+   assert.equal(await stage.locator('.rc-atmosphere').getAttribute('data-kind'),r.atmosphere.kind);
+   assert.equal(await stage.locator('.rc-atmosphere-particle').count(),4);
+   const effects=await stage.locator('.rc-atmosphere').evaluate(el=>el.getAnimations({subtree:true}).length);
+   assert.equal(effects,mode==='reduce'?0:4);
    if(mode==="full")await page.waitForFunction(()=>document.querySelector(".rc-stage").dataset.state==="idle");
    if(mode==="full")assert.equal(await state(),"idle");
    if(mode==="full")await stage.screenshot({path:'screenshots/'+width+'-'+r.id+'.jpg',type:'jpeg',quality:76});
@@ -98,3 +102,4 @@ try{
  for(const arg of process.argv.slice(2)){const [width,mode]=arg.split('-');await inspect(+width,mode)}
  assert.deepEqual(issues,[]);console.log('PASS zero page or resource errors');
 }finally{await browser.close()}
+

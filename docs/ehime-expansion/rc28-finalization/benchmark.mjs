@@ -27,12 +27,30 @@ async function collect(width,port){
  await measure('map',async()=>{await nav('map');await l('#ehimeMap .map-marker').waitFor();assert.equal(await page.locator('#mapLegendList button').count(),count)});
  // Retain the historical combined detail+Research interaction; additionally
  // record its two components without changing the user click sequence.
+ // Capture the real pointer event and detail event on the same page clock.
+ // This distinguishes Playwright's natural actionability/scroll wait from app rendering.
+ await page.evaluate(()=>{
+   const timing=window.__rc28DetailTiming={start:performance.now()};
+   document.addEventListener('click',e=>{
+     if(e.target.closest?.('#ehimeMap .map-marker'))timing.click=performance.now();
+   },{capture:true,once:true});
+   document.addEventListener('ehime:detail-opened',()=>{
+     timing.event=performance.now();
+     requestAnimationFrame(()=>requestAnimationFrame(()=>timing.paint=performance.now()));
+   },{once:true});
+ });
  const detailStart=performance.now();
  await measure('detailOpen',async()=>{await l('#ehimeMap .map-marker').click();await l('#detailTitle').waitFor()});
  await measure('researchExpand',async()=>{await l('.ehime-research-v2 summary').click();await page.locator('.ehime-research-v2').getByRole('link',{name:'資料を見る'}).first().waitFor()});
  row.detail=+(performance.now()-detailStart).toFixed(2);
  await l('.detail-media img').evaluate(i=>i.decode());
  row.detailWithImage=+(performance.now()-detailStart).toFixed(2);
+ await page.waitForFunction(()=>window.__rc28DetailTiming?.paint!=null);
+ const timing=await page.evaluate(()=>window.__rc28DetailTiming);
+ assert.ok(Number.isFinite(timing.click)&&timing.event>=timing.click&&timing.paint>=timing.event);
+ row.detailPressWait=+(timing.click-timing.start).toFixed(2);
+ row.detailRender=+(timing.event-timing.click).toFixed(2);
+ row.detailPaint=+(timing.paint-timing.click).toFixed(2);
  row.transferBytes=await page.evaluate(()=>[...performance.getEntriesByType('navigation'),...performance.getEntriesByType('resource')].reduce((n,e)=>n+e.transferSize,0));
  if(count===28)await l('.rc-tools button').click();
  row.fps=await page.evaluate(()=>new Promise(resolve=>{
@@ -44,10 +62,11 @@ try{
  for(const w of [390,1280]){
   for(let i=0;i<9;i++)for(const port of i%2?[4174,4175]:[4175,4174])await collect(w,port);
   const table=result.comparison[w]={};
-  for(const key of ['initial','skip','list','search','map','detail','detailOpen','researchExpand','detailWithImage','transferBytes','fps']){
+  for(const key of ['initial','skip','list','search','map','detail','detailOpen','researchExpand','detailWithImage','detailPressWait','detailRender','detailPaint','transferBytes','fps']){
    const [base,preview]=[11,28].map(n=>median(result.samples.filter(r=>r.width===w&&r.count===n).map(r=>r[key])));
    table[key]={base,preview,ratio:+(preview/base).toFixed(4)};
   }
  }
  fs.writeFileSync('performance-comparison.json',JSON.stringify(result,null,2)+'\n');
 }finally{await browser.close()}
+

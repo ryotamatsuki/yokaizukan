@@ -16,3 +16,20 @@
 .rc-stage:focus-visible,.rc-tools button:focus-visible,.rc-link:focus-visible{outline:3px solid #c26d21;outline-offset:2px}
 @media(max-width:420px){.detail-layout{padding:14px;grid-template-columns:minmax(0,1fr)}.rc-stage{max-width:310px;margin:auto}}
 .rc-sources{padding-left:20px}.rc-sources strong{display:block}.rc-source-link{display:inline-flex;align-items:center;min-height:44px;color:#174a43;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}.rc-source-link:focus-visible{outline:3px solid #c26d21;outline-offset:2px}
+
+/* Composited original visual atmosphere; no external resources. The artwork remains static and unobscured. */
+.rc-stage:before{z-index:1;pointer-events:none;background:linear-gradient(transparent 68%,#071c2e91)}
+.rc-stage svg{z-index:3;pointer-events:none}
+.rc-stage:after{z-index:4;pointer-events:none}
+.rc-atmosphere{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none}
+.rc-atmosphere-particle{position:absolute;display:block;opacity:0;transform:translate(-50%,-50%);border-radius:50%}
+.rc-ripple i,.rc-echo i{width:29%;height:8%;border:1.5px solid #d1f5ffb8;box-shadow:0 0 5px #c3f4ef9c}
+.rc-echo i{width:15%;height:15%;border-color:#f6e9c4ac}
+.rc-mist i{width:60%;height:19%;background:radial-gradient(ellipse,#d1e6e4b8 0%,#dcece64d 35%,transparent 72%)}
+.rc-spark i{width:3%;aspect-ratio:1;background:#ffe7a6;box-shadow:0 0 8px 2px #ffbe4dba}
+.rc-leaf i{width:4%;height:6%;border-radius:75% 0 75% 0;background:linear-gradient(135deg,#c9dd82,#77934d)}
+.rc-snow i{width:2%;aspect-ratio:1;background:#fff;box-shadow:0 0 6px #e7f6ff}
+.rc-dust i{width:18%;height:12%;background:radial-gradient(ellipse,#e4c389a8 0%,transparent 70%)}
+.rc-glint i{width:7%;height:8%;background:radial-gradient(ellipse,#fff8d7 5%,#ffe898a8 28%,transparent 65%);clip-path:polygon(50% 0,62% 37%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 37%)}
+.rc-trail i{width:4%;height:6%;background:radial-gradient(ellipse,#f4deb1c4 0%,transparent 70%)}
+@media(prefers-reduced-motion:reduce){.rc-atmosphere{display:none}}

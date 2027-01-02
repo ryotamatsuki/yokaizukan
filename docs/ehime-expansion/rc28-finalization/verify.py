@@ -58,7 +58,7 @@ def verify_animation(profiles, animation_uses, dataset, core):
     assert {x['id'] for x in profiles}==set(candidates)|set(core_by_id)
     allowed={'stomp','crowd','wings','drift','rise','trace','halt','follow','stretch','glow','echo','dive'}
     table={(row['id'],row['element']):row for row in animation_uses['uses']}
-    expected={(x['id'],field) for x in profiles for field in ('path','profile','motif','asset','storyHeading')}
+    expected={(x['id'],field) for x in profiles for field in ('path','profile','motif','asset','storyHeading','atmosphere')}
     assert len(table)==len(animation_uses['uses']) and set(table)==expected
     assert animation_uses['approved']==0
     for x in profiles:
@@ -72,7 +72,11 @@ def verify_animation(profiles, animation_uses, dataset, core):
         else:
             headings=[s['heading'] for s in core_by_id[x['id']]['sections']]
         assert x['storyHeading'] in headings
-        for field in ('path','profile','motif','asset','storyHeading'):
+        a=x['atmosphere']
+        assert set(a)=={'kind','x','y','label','basis'}
+        assert a['kind'] in {'dust','spark','mist','ripple','trail','echo','snow','leaf','glint'}
+        assert 0<=a['x']<=100 and 0<=a['y']<=100 and a['label'] and a['basis']
+        for field in ('path','profile','motif','asset','storyHeading','atmosphere'):
             row=table[x['id'],field]
             assert row['value']==x[field] and not row['approved']
 profiles=read('animation-manifest.json')
@@ -80,12 +84,13 @@ animation_uses=read('animation-rights-audit.json')
 core=read('../../../public/data/articles.json')
 verify_animation(profiles,animation_uses,data,core)
 print('PASS animation IDs, headings, profiles, rights inventory')
-for case in ['missing','duplicate','wrong_heading','unknown_profile','rights_approved']:
+for case in ['missing','duplicate','wrong_heading','unknown_profile','bad_atmosphere','rights_approved']:
     q=copy.deepcopy(profiles); u=copy.deepcopy(animation_uses)
     if case=='missing':q.pop()
     if case=='duplicate':q[-1]['id']=q[0]['id']
     if case=='wrong_heading':q[0]['storyHeading']='存在しない'
     if case=='unknown_profile':q[0]['profile']='unknown'
+    if case=='bad_atmosphere':q[0]['atmosphere']['kind']='unsupported'
     if case=='rights_approved':u['uses'][0]['approved']=True
     try:verify_animation(q,u,data,core)
     except AssertionError:print('PASS reject animation',case)
