@@ -1,0 +1,87 @@
+PASS synthetic positive in memory: 11 core unchanged + 19 fixture articles = 30; no file output
+PASS reject and retain 11: missing manifest
+PASS reject and retain 11: manifest short
+PASS reject and retain 11: duplicate manifest
+PASS reject and retain 11: legacy audit ID reintroduced
+PASS reject and retain 11: candidate counted twice
+PASS reject and retain 11: candidate draft
+PASS reject and retain 11: unapproved candidate
+PASS reject and retain 11: rights pending
+PASS reject and retain 11: not independently reviewed
+PASS reject and retain 11: approval not matching article
+PASS reject and retain 11: approval not matching manifest
+PASS reject and retain 11: unapproved legend inserted
+PASS reject and retain 11: core overwrite attempted
+PASS reject and retain 11: orphan article
+PASS reject and retain 11: missing research
+PASS reject and retain 11: missing evidence
+PASS reject and retain 11: missing location
+PASS reject and retain 11: orphan location
+PASS reject and retain 11: orphan source
+PASS reject and retain 11: source unapproved
+PASS reject and retain 11: source changed URL
+PASS reject and retain 11: private review metadata leak
+PASS reject and retain 11: hidden legend
+PASS reject and retain 11: child item accidentally published
+PASS reject and retain 11: new unreviewed course
+PASS reject and retain 11: quiz wrong answer
+PASS reject and retain 11: missing mission
+PASS reject and retain 11: image path escape
+PASS reject and retain 11: image missing alt
+PASS reject and retain 11: image missing data
+PASS reject and retain 11: image bytes changed
+PASS reject and retain 11: orphan image
+PASS reject and retain 11: office pin
+PASS reject and retain 11: site coordinate changed
+PASS reject and retain 11: unknown pin
+PASS reject and retain 11: regional legacy fallback
+PASS reject and retain 11: precision change
+PASS reject and retain 11: text after approval changed
+PASS reject and retain 11: review hash missing
+PASS reject and retain 11: user approval hash missing
+PASS reject and retain 11: rights element omitted
+PASS reject and retain 11: C1 reviewer image labeled as text
+PASS reject and retain 11: C1 image rights path mismatch
+PASS reject and retain 11: C1 image rights hash mismatch
+PASS reject and retain 11: C1 image rights asset missing
+PASS reject and retain 11: C2 reviewer claim statement changed
+PASS reject and retain 11: C2 reviewer municipality code changed
+PASS reject and retain 11: C2 reviewer approver changed
+PASS reject and retain 11: C2 source evidence locator changed
+PASS reject and retain 11: C2 rights basis changed
+PASS reject and retain 11: C2 candidate municipality changed
+PASS reject and retain 11: C2 review score changed
+PASS reject and retain 11: C2 manifest bundle hash altered
+PASS reject and retain 11: C2 caller rehashes changed claim
+PASS reject and retain 11: C2 caller rehashes both payload and approval
+PASS reject and retain 11: no trusted registry
+PASS reject and retain 11: empty registry
+PASS reject corrupt core: no data returned
+PASS real 19 draft records cannot activate release
+PASS synthetic rejection cases 55/55 plus missing/empty trusted registry 2/2, corrupted core and real draft rejection
+PASS signed synthetic positive, no real approvals
+PASS signed rejection: missing external trust
+PASS signed rejection: missing envelope
+PASS signed rejection: fake owner signature
+PASS signed rejection: fake reviewer signature
+PASS signed rejection: wrong reviewed commit
+PASS signed rejection: same role keys
+PASS signed rejection: wrong article
+PASS signed rejection: wrong date
+PASS signed rejection: tamper claim
+PASS signed rejection: tamper geography
+PASS signed rejection: tamper rights ID
+PASS signed rejection: tamper rights state
+PASS signed rejection: tamper asset
+PASS signed rejections 13/13
+PASS independent core digest rejects forged fallback
+PASS synthetic signed partial28 selection, 11 unchanged, 2 held IDs excluded, default 30 contract still rejects 28
+PASS partial28 rejects no mode
+PASS partial28 rejects wrong mode
+PASS partial28 rejects missing signature
+PASS partial28 rejects P04 injection
+PASS partial28 rejects P18 injection
+PASS partial28 rejects claim edit
+PASS partial28 rejects image edit
+PASS partial28 rejects short manifest
+PASS partial28 without trust returns 11

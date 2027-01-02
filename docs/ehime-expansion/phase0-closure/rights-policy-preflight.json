@@ -1,0 +1,2522 @@
+{
+  "date": "2026-12-31",
+  "role": "制作担当・許諾または権利審査ではない",
+  "bindings": {
+    "pilot-drafts.md": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+    "priority-drafts.md": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+    "pilot-ledger.json": "e0d24e5c5662945b38c2fbc446daafcedb86274ae6124c6d534549de83b83635",
+    "priority-draft-ledger.json": "b028acfa6fae6965cbe5b8dcbc585b6c906be132273692fd76cddea4194f9410",
+    "rc2-final/claim-audit.json": "3aaf7f972234cd68131df392e6198a622d557797e0f6ec63c93a62db92ff269b",
+    "rc2-final/rights-audit.json": "483649f4275861328b466de4ffdbc6e084784397feca580f7f14c5c583501f99"
+  },
+  "counts": {
+    "elements": 133,
+    "approvals": 0
+  },
+  "discoveryOnly": "https://j-folklore.com/about",
+  "elements": [
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-body",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-seiyo-enko-komainu",
+          "sourceUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "policyUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+          "observation": "著作権・利用条件：法定範囲外の利用には手続が必要",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+          "sourceUrl": "https://online.bunka.go.jp/heritages/detail/288693",
+          "policyUrl": "https://online.bunka.go.jp/about",
+          "observation": "サイト利用条件：リンクと複製・改変を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-lead",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-seiyo-enko-komainu",
+          "sourceUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "policyUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+          "observation": "著作権・利用条件：法定範囲外の利用には手続が必要",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+          "sourceUrl": "https://online.bunka.go.jp/heritages/detail/288693",
+          "policyUrl": "https://online.bunka.go.jp/about",
+          "observation": "サイト利用条件：リンクと複製・改変を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-quiz",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-seiyo-enko-komainu",
+          "sourceUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "policyUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+          "observation": "著作権・利用条件：法定範囲外の利用には手続が必要",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+          "sourceUrl": "https://online.bunka.go.jp/heritages/detail/288693",
+          "policyUrl": "https://online.bunka.go.jp/about",
+          "observation": "サイト利用条件：リンクと複製・改変を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-mission",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-seiyo-enko-komainu",
+          "sourceUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "policyUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+          "observation": "著作権・利用条件：法定範囲外の利用には手続が必要",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+          "sourceUrl": "https://online.bunka.go.jp/heritages/detail/288693",
+          "policyUrl": "https://online.bunka.go.jp/about",
+          "observation": "サイト利用条件：リンクと複製・改変を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-location",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-seiyo-enko-komainu",
+          "sourceUrl": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "policyUrl": "https://www.city.seiyo.ehime.jp/about_site/1932.html",
+          "observation": "著作権・利用条件：法定範囲外の利用には手続が必要",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+          "sourceUrl": "https://online.bunka.go.jp/heritages/detail/288693",
+          "policyUrl": "https://online.bunka.go.jp/about",
+          "observation": "サイト利用条件：リンクと複製・改変を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-image",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-rights-image-caption",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-body",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-yamanba",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-lead",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-yamanba",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-quiz",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-yamanba",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-mission",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-yamanba",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-location",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-yamanba",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-image",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-rights-image-caption",
+      "articleId": "pilot-kumakogen-yamanba",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-tobe-donko-rights-body",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-donko",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-tobe-donko-rights-lead",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-donko",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-tobe-donko-rights-quiz",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-donko",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-tobe-donko-rights-mission",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-donko",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-tobe-donko-rights-location",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-donko",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-tobe-donko-rights-image",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-tobe-donko-rights-image-caption",
+      "articleId": "pilot-tobe-donko",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-body",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kihoku-tanukiiwa",
+          "sourceUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "policyUrl": "https://www.nichibun.ac.jp/ja/information/policy/",
+          "observation": "サイトポリシー著作権。DB利用案内と転載許諾は別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-lead",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kihoku-tanukiiwa",
+          "sourceUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "policyUrl": "https://www.nichibun.ac.jp/ja/information/policy/",
+          "observation": "サイトポリシー著作権。DB利用案内と転載許諾は別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-quiz",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kihoku-tanukiiwa",
+          "sourceUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "policyUrl": "https://www.nichibun.ac.jp/ja/information/policy/",
+          "observation": "サイトポリシー著作権。DB利用案内と転載許諾は別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-mission",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kihoku-tanukiiwa",
+          "sourceUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "policyUrl": "https://www.nichibun.ac.jp/ja/information/policy/",
+          "observation": "サイトポリシー著作権。DB利用案内と転載許諾は別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-location",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kihoku-tanukiiwa",
+          "sourceUrl": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "policyUrl": "https://www.nichibun.ac.jp/ja/information/policy/",
+          "observation": "サイトポリシー著作権。DB利用案内と転載許諾は別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-image",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-rights-image-caption",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-body",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-masaki-takihime",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-masaki-takihime-town-variant",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-lead",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-masaki-takihime",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-masaki-takihime-town-variant",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-quiz",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-masaki-takihime",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-masaki-takihime-town-variant",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-mission",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-masaki-takihime",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-masaki-takihime-town-variant",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-location",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-masaki-takihime",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-masaki-takihime-town-variant",
+          "sourceUrl": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "policyUrl": null,
+          "observation": "リンク案内は確認したが本文の利用に適用する条件は未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-image",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "pilot-masaki-takihime-rights-image-caption",
+      "articleId": "pilot-masaki-takihime",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-body",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-matsuyama-yugafuchi-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/4249",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-lead",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-matsuyama-yugafuchi-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/4249",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-quiz",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-matsuyama-yugafuchi-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/4249",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-mission",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-matsuyama-yugafuchi-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/4249",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-location",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-matsuyama-yugafuchi-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/4249",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-image",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-image-caption",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-body",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-imabari-taizakihana-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-imabari-taizakihana-2",
+          "sourceUrl": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "policyUrl": null,
+          "observation": "SNS規約は本文利用の根拠としない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-lead",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-imabari-taizakihana-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-imabari-taizakihana-2",
+          "sourceUrl": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "policyUrl": null,
+          "observation": "SNS規約は本文利用の根拠としない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-quiz",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-imabari-taizakihana-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-imabari-taizakihana-2",
+          "sourceUrl": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "policyUrl": null,
+          "observation": "SNS規約は本文利用の根拠としない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-mission",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-imabari-taizakihana-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-imabari-taizakihana-2",
+          "sourceUrl": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "policyUrl": null,
+          "observation": "SNS規約は本文利用の根拠としない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-location",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-imabari-taizakihana-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-imabari-taizakihana-2",
+          "sourceUrl": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "policyUrl": null,
+          "observation": "SNS規約は本文利用の根拠としない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-image",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-image-caption",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-body",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-niihama-kojoro-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-niihama-kojoro-2",
+          "sourceUrl": "https://www.iyokannet.jp/spot/1808",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-lead",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-niihama-kojoro-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-niihama-kojoro-2",
+          "sourceUrl": "https://www.iyokannet.jp/spot/1808",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-quiz",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-niihama-kojoro-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-niihama-kojoro-2",
+          "sourceUrl": "https://www.iyokannet.jp/spot/1808",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-mission",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-niihama-kojoro-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-niihama-kojoro-2",
+          "sourceUrl": "https://www.iyokannet.jp/spot/1808",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-location",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-niihama-kojoro-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-niihama-kojoro-2",
+          "sourceUrl": "https://www.iyokannet.jp/spot/1808",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-image",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-image-caption",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-body",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-kizaemon-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-kizaemon-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-lead",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-kizaemon-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-kizaemon-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-quiz",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-kizaemon-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-kizaemon-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-mission",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-kizaemon-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-kizaemon-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-location",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-kizaemon-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-kizaemon-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-image",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-image-caption",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-body",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ikigi-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-ikigi-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-lead",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ikigi-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-ikigi-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-quiz",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ikigi-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-ikigi-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-mission",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ikigi-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-ikigi-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-location",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ikigi-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-saijo-ikigi-2",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-image",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-image-caption",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-body",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-yagedani-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-lead",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-yagedani-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-quiz",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-yagedani-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-mission",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-yagedani-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-location",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-yagedani-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-image",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-image-caption",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ema-rights-body",
+      "articleId": "draft-saijo-ema",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ema-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ema-rights-lead",
+      "articleId": "draft-saijo-ema",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ema-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ema-rights-quiz",
+      "articleId": "draft-saijo-ema",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ema-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ema-rights-mission",
+      "articleId": "draft-saijo-ema",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ema-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ema-rights-location",
+      "articleId": "draft-saijo-ema",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-ema-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ema-rights-image",
+      "articleId": "draft-saijo-ema",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-ema-rights-image-caption",
+      "articleId": "draft-saijo-ema",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-body",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-hyotan-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-lead",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-hyotan-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-quiz",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-hyotan-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-mission",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-hyotan-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-location",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-saijo-hyotan-1",
+          "sourceUrl": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "policyUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+          "observation": "リンク・著作権：リンク許容と転載許諾を区別",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-image",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-image-caption",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-body",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-nue-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/3690",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-kumakogen-nue-2",
+          "sourceUrl": "https://kuma-kanko.com/spot/spot451/",
+          "policyUrl": null,
+          "observation": "通販規約は観光記事利用に適用しない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-lead",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-nue-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/3690",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-kumakogen-nue-2",
+          "sourceUrl": "https://kuma-kanko.com/spot/spot451/",
+          "policyUrl": null,
+          "observation": "通販規約は観光記事利用に適用しない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-quiz",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-nue-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/3690",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-kumakogen-nue-2",
+          "sourceUrl": "https://kuma-kanko.com/spot/spot451/",
+          "policyUrl": null,
+          "observation": "通販規約は観光記事利用に適用しない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-mission",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-nue-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/3690",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-kumakogen-nue-2",
+          "sourceUrl": "https://kuma-kanko.com/spot/spot451/",
+          "policyUrl": null,
+          "observation": "通販規約は観光記事利用に適用しない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-location",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-kumakogen-nue-1",
+          "sourceUrl": "https://www.iyokannet.jp/spot/3690",
+          "policyUrl": "https://www.iyokannet.jp/site",
+          "observation": "サイト利用案内・著作権：保護対象の無断複製不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-kumakogen-nue-2",
+          "sourceUrl": "https://kuma-kanko.com/spot/spot451/",
+          "policyUrl": null,
+          "observation": "通販規約は観光記事利用に適用しない。適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-image",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-image-caption",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-body",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-omori-oni-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-tobe-omori-oni-2",
+          "sourceUrl": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "policyUrl": null,
+          "observation": "当該PDF・文化財解説への適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-lead",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-omori-oni-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-tobe-omori-oni-2",
+          "sourceUrl": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "policyUrl": null,
+          "observation": "当該PDF・文化財解説への適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-quiz",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-omori-oni-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-tobe-omori-oni-2",
+          "sourceUrl": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "policyUrl": null,
+          "observation": "当該PDF・文化財解説への適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-mission",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-omori-oni-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-tobe-omori-oni-2",
+          "sourceUrl": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "policyUrl": null,
+          "observation": "当該PDF・文化財解説への適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-location",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-tobe-omori-oni-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        },
+        {
+          "sourceId": "source-tobe-omori-oni-2",
+          "sourceUrl": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "policyUrl": null,
+          "observation": "当該PDF・文化財解説への適用条件未特定",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-image",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-image-caption",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-body",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-headless-horse-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-lead",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-headless-horse-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-quiz",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-headless-horse-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-mission",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-headless-horse-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-location",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-headless-horse-1",
+          "sourceUrl": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-image",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-image-caption",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-body",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-nureonago-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-lead",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-nureonago-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-quiz",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-nureonago-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-mission",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-nureonago-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-location",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-nureonago-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-image",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-image-caption",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-body",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-azukiarai-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-lead",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-azukiarai-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-quiz",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-azukiarai-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-mission",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-azukiarai-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-location",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ehime-azukiarai-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-image",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-image-caption",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-body",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "body",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ainan-notsugo-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-lead",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ainan-notsugo-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-quiz",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ainan-notsugo-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-mission",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ainan-notsugo-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-location",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "location",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [
+        {
+          "sourceId": "source-ainan-notsugo-1",
+          "sourceUrl": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "policyUrl": "https://www.i-manabi.jp/system/regionals/",
+          "observation": "地域資料案内の著作権表示：無断転載不可",
+          "grantConfirmed": false
+        }
+      ],
+      "purpose": "保護表現・翻案類似性と出典の個別比較",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-image",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "image",
+      "useKind": "original_image",
+      "sourcePolicyResearch": [],
+      "purpose": "画像原版・配信版・生成記録・類似性の独立確認",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-image-caption",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "sourcePolicyResearch": [],
+      "purpose": "図版現物との創作表示照合",
+      "status": "pending",
+      "approval": false,
+      "reviewer": null
+    }
+  ]
+}

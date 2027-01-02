@@ -1,0 +1,31 @@
++ for f in scripts/build_detailed_articles.mjs scripts/enrich_tradition_history.mjs js/app.js js/research.js js/ehime.js scripts/validate_yokai_research_pilot.mjs scripts/validate_ehime_11_traditions.mjs
++ node --check scripts/build_detailed_articles.mjs
++ for f in scripts/build_detailed_articles.mjs scripts/enrich_tradition_history.mjs js/app.js js/research.js js/ehime.js scripts/validate_yokai_research_pilot.mjs scripts/validate_ehime_11_traditions.mjs
++ node --check scripts/enrich_tradition_history.mjs
++ for f in scripts/build_detailed_articles.mjs scripts/enrich_tradition_history.mjs js/app.js js/research.js js/ehime.js scripts/validate_yokai_research_pilot.mjs scripts/validate_ehime_11_traditions.mjs
++ node --check js/app.js
++ for f in scripts/build_detailed_articles.mjs scripts/enrich_tradition_history.mjs js/app.js js/research.js js/ehime.js scripts/validate_yokai_research_pilot.mjs scripts/validate_ehime_11_traditions.mjs
++ node --check js/research.js
++ for f in scripts/build_detailed_articles.mjs scripts/enrich_tradition_history.mjs js/app.js js/research.js js/ehime.js scripts/validate_yokai_research_pilot.mjs scripts/validate_ehime_11_traditions.mjs
++ node --check js/ehime.js
++ for f in scripts/build_detailed_articles.mjs scripts/enrich_tradition_history.mjs js/app.js js/research.js js/ehime.js scripts/validate_yokai_research_pilot.mjs scripts/validate_ehime_11_traditions.mjs
++ node --check scripts/validate_yokai_research_pilot.mjs
++ for f in scripts/build_detailed_articles.mjs scripts/enrich_tradition_history.mjs js/app.js js/research.js js/ehime.js scripts/validate_yokai_research_pilot.mjs scripts/validate_ehime_11_traditions.mjs
++ node --check scripts/validate_ehime_11_traditions.mjs
++ node scripts/validate_yokai_research_pilot.mjs
+Yokai research validation passed: 10 items / 23 evidence sources.
++ node scripts/validate_ehime_11_traditions.mjs
+愛媛版11伝承: 固定本文・メタデータ・確認度・クイズ・参照・画像・禁止語・旧JS検証 OK
++ node -e 'for (const f of ["yokai","yokai_research_pilot","legends","articles","child_articles","locations","courses","sources","evidence_check_table"]) { JSON.parse(require("fs").readFileSync("public/data/"+f+".json")); console.log("JSON OK",f); }'
+JSON OK yokai
+JSON OK yokai_research_pilot
+JSON OK legends
+JSON OK articles
+JSON OK child_articles
+JSON OK locations
+JSON OK courses
+JSON OK sources
+JSON OK evidence_check_table
++ python scripts/build_ehime_rc2_final_audit.py --check
+PASS audit inventory 19 articles, 75 claim rows, 133 rights rows, 19 planned map rows, 20/54/19 code matches, 5 decoded images; no semantic approvals
++ git diff --exit-code -- public/data public/assets AGENTS.md EHIME_TRADITION_EXPANSION_ROADMAP.md

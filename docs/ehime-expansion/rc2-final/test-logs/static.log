@@ -1,0 +1,197 @@
++ node --check js/ehime.js
++ node --check scripts/verify_ehime_approval_attestations.mjs
++ node --check tests/e2e/ehime-rc2-publication.spec.mjs
++ npm run validate:data
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> validate:data
+> node scripts/run_data_integrity_compact.mjs && node scripts/validate_ehime_11_traditions.mjs && node scripts/validate_ehime_geographic_base.mjs && node scripts/validate_ehime_research_v2.mjs && node scripts/validate_ehime_ui_contract.mjs && node scripts/validate_ehime_literary_editing_v1.mjs && node scripts/validate_yokai_research_pilot.mjs && node scripts/validate_yokai_research_expansions.mjs && node scripts/validate_yokai_literary_editing_v1.mjs && node scripts/validate_yokai_literary_phase2_audit.mjs && node scripts/validate_yokai_literary_phase2.mjs && node scripts/validate_yokai_literary_phase3.mjs && node scripts/validate_yokai_research_deepening_phase4.mjs
+
+Data integrity check passed.
+
+Data integrity warnings:
+- public/data/effect_assets.json [snow_magic_circle]: WebP effect asset is over 150KB: public/assets/effects/snow/snow_magic_circle.webp (180KB)
+Optional sound references: 100 total.
+Optional sound assets missing: 100. Detailed paths are intentionally suppressed from CI output.
+愛媛版11伝承: 固定本文・メタデータ・確認度・クイズ・参照・画像・禁止語・旧JS検証 OK
+OK: Ehime Phase A static contract validated (municipalities=20, P05 offices=20, point-in-polygon=20/20, local N03 runtime source).
+Ehime Research v2: 11-item coverage, single-source follow-up, tradition type, locality, source links, nested source contract OK
+Ehime UI contract: app-state integration, semantic section roles, all-path detail event, progressive disclosure, source links OK
+Ehime Literary Editing QA: 11/11 articles, lead limits, literary sections, sourceIds, exact research_note preservation, protected research files OK; meta-language count=1
+Yokai research validation passed: 10 items / 23 evidence sources.
+Yokai research expansion validation passed: 40/40 expansion items, 5/5 batches populated, cross-batch source dependencies forbidden.
+National Yokai Literary Editing QA: 15/15 edited items; base=50; untouched=35; batches=A,B,C; protected base/research files unchanged; meta-language count=0
+National Yokai Phase 2 Audit QA: base=50; phase1=15; remaining=35; A=21; B=4; C=10; Phase2 recommended=10; Research source/coverage/evidence contracts unchanged; A sceneAnchors required; recommended Memory Hooks required.
+National Yokai Phase 2 Literary QA: 10/10 edited; batches=A,B,C; base=50; Phase1=15 protected; outside=25; Research/base/Phase1 hashes protected; meta-language=0
+National Yokai Literary Phase 3 QA: 11/11 edited; literary total=36/50; untouched=14; batches=A,B,C; protected base/research/Phase1/Phase2 unchanged; meta-language=0
+PASS Phase 4 Research Deepening: 6 targets, 4 Literary Ready, 2 Research Continue
++ npm run validate:map
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> validate:map
+> node scripts/validate_ehime_geographic_base.mjs
+
+OK: Ehime Phase A static contract validated (municipalities=20, P05 offices=20, point-in-polygon=20/20, local N03 runtime source).
++ npm run validate:research
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> validate:research
+> node scripts/validate_ehime_research_v2.mjs && node scripts/validate_ehime_ui_contract.mjs && node scripts/validate_ehime_literary_editing_v1.mjs && node scripts/validate_yokai_research_pilot.mjs && node scripts/validate_yokai_research_expansions.mjs && node scripts/validate_yokai_literary_editing_v1.mjs && node scripts/validate_yokai_literary_phase2_audit.mjs && node scripts/validate_yokai_literary_phase2.mjs && node scripts/validate_yokai_literary_phase3.mjs && node scripts/validate_yokai_research_deepening_phase4.mjs
+
+Ehime Research v2: 11-item coverage, single-source follow-up, tradition type, locality, source links, nested source contract OK
+Ehime UI contract: app-state integration, semantic section roles, all-path detail event, progressive disclosure, source links OK
+Ehime Literary Editing QA: 11/11 articles, lead limits, literary sections, sourceIds, exact research_note preservation, protected research files OK; meta-language count=1
+Yokai research validation passed: 10 items / 23 evidence sources.
+Yokai research expansion validation passed: 40/40 expansion items, 5/5 batches populated, cross-batch source dependencies forbidden.
+National Yokai Literary Editing QA: 15/15 edited items; base=50; untouched=35; batches=A,B,C; protected base/research files unchanged; meta-language count=0
+National Yokai Phase 2 Audit QA: base=50; phase1=15; remaining=35; A=21; B=4; C=10; Phase2 recommended=10; Research source/coverage/evidence contracts unchanged; A sceneAnchors required; recommended Memory Hooks required.
+National Yokai Phase 2 Literary QA: 10/10 edited; batches=A,B,C; base=50; Phase1=15 protected; outside=25; Research/base/Phase1 hashes protected; meta-language=0
+National Yokai Literary Phase 3 QA: 11/11 edited; literary total=36/50; untouched=14; batches=A,B,C; protected base/research/Phase1/Phase2 unchanged; meta-language=0
+PASS Phase 4 Research Deepening: 6 targets, 4 Literary Ready, 2 Research Continue
++ python scripts/validate_ehime_geographic_base.py
+OK: Ehime geographic hard gate: municipalities=20, offices=20, point-in-polygon=20/20
+OK: Polygon components preserved: 4778 -> 4778
+OK: Island MultiPolygon controls preserved: 松山市, 今治市, 宇和島市, 上島町
++ python scripts/validate_ehime_expansion_schema.py
+PASS ledger structure pilot-ledger.json {'candidates': 5, 'sources': 7, 'claims': 22, 'rights': 35, 'locations': 5, 'publication': 5}
+PASS ledger structure priority-draft-ledger.json {'candidates': 14, 'sources': 20, 'claims': 53, 'rights': 98, 'locations': 14, 'publication': 14}
++ python scripts/validate_ehime_expansion_progress.py --self-test
+PASS official municipality code/name: 54 candidates, 20 municipalities
+PASS derived progress JSON and Markdown: {'candidates': {'preliminary': 54, 'accepted': 0, 'pending': 54, 'priorityForResearch': 19, 'regionalOrMergeReview': 6, 'holdForMoreEvidence': 29, 'withRecordedObservation': 35, 'withDirectSourceOrNameObservation': 34}, 'pilotCounts': {'drafts': 5, 'sources': 7, 'extractedClaimsPendingIndependentReview': 22, 'rightsPending': 35, 'locationProposals': 5}, 'allDraftCounts': {'drafts': 19, 'sources': 27, 'claimRows': 75, 'rightsElements': 133, 'locationProposals': 19, 'approved': 0}, 'municipalities': 20, 'firstPassScreened': 54, 'publicCount': 11}
+PASS reject: same wrong code in forward and reverse indexes — official code/name mismatch: ehime-azukiarai
+PASS reject: code and municipality name both changed — candidate geography preflight changed: ehime-azukiarai
+PASS reject: unknown code — invalid codes: matsuyama-yugafuchi
+PASS reject: missing reverse index row — missing/unknown municipality
+PASS reject: duplicate reverse candidate — duplicate reverse index: 38201
+PASS reject: ledger location code changed — ledger location code mismatch: matsuyama-yugafuchi
+PASS reject: priority municipality name changed — priority municipality differs
+PASS reject: review coverage missing — candidate geography audit coverage
+PASS reject: stale candidate count — progress.json stale derived values; run --refresh
+PASS reject: stale pilot claim count — progress.json stale derived values; run --refresh
+PASS reject: stale all-draft claim count — progress.json stale derived values; run --refresh
+PASS reject: stale candidate KPI denominator — progress.json stale derived values; run --refresh
+PASS reject: fabricated approval — RC2 cannot infer a real approval from ledger flags
+PASS reject: stale Markdown count
+PASS negative tests: 14
++ node scripts/validate_ehime_expansion_ledger.mjs --self-test
+PASS: rights state/use matrix 54 cases
+PASS: rights element/use matrix 66 cases
+PASS: combined rights state/element/use matrix 594 cases
+PASS reject: pending rights
+PASS reject: blocked rights
+PASS reject: facts_only cannot copy image
+PASS reject: discovery not evidence
+PASS reject: unread source
+PASS reject: missing locator
+PASS reject: unknown source
+PASS reject: unapproved candidate
+PASS reject: missing approval
+PASS reject: unreviewed claim
+PASS reject: unregistered rights
+PASS reject: duplicate claim id
+PASS reject: office as site
+PASS reject: location without evidence
+PASS reject: unrecognized publication status
+PASS reject: duplicate manifest claim
+PASS reject: unlisted rights record
+PASS reject: missing selection review
+PASS reject: self selection review
+PASS reject: failed candidate decision
+PASS reject: editorial score under 8
+PASS reject: zero editorial rubric
+PASS reject: mismatched approval article
+PASS reject: self claim review
+PASS reject: self rights review
+PASS reject: unreviewed location
+PASS reject: unknown location pin
+PASS reject: draft dangling source
+PASS: positive synthetic fixture and 28 rejection tests
++ node scripts/validate_ehime_expansion_drafts.mjs
+PASS 14 additional draft ledger records and publication rejection 14/14
+PASS RC2 utilization separation and alt/caption, negative tests 3/3
+PASS provisional discovery pathways 20/20, extra drafts 14/14, draft image integrity 5/5
+PASS reject premature publishing: pilot-seiyo-enko-komainu
+PASS reject premature publishing: pilot-kumakogen-yamanba
+PASS reject premature publishing: pilot-tobe-donko
+PASS reject premature publishing: pilot-kihoku-tanukiiwa
+PASS reject premature publishing: pilot-masaki-takihime
+PASS draft integrity: 54 candidates, 20 municipal records, 19 research priorities, 5 pilot drafts; no public candidates
++ node scripts/test_ehime_release_pack_prototype.mjs
+PASS synthetic positive in memory: 11 core unchanged + 19 fixture articles = 30; no file output
+PASS reject and retain 11: missing manifest
+PASS reject and retain 11: manifest short
+PASS reject and retain 11: duplicate manifest
+PASS reject and retain 11: legacy audit ID reintroduced
+PASS reject and retain 11: candidate counted twice
+PASS reject and retain 11: candidate draft
+PASS reject and retain 11: unapproved candidate
+PASS reject and retain 11: rights pending
+PASS reject and retain 11: not independently reviewed
+PASS reject and retain 11: approval not matching article
+PASS reject and retain 11: approval not matching manifest
+PASS reject and retain 11: unapproved legend inserted
+PASS reject and retain 11: core overwrite attempted
+PASS reject and retain 11: orphan article
+PASS reject and retain 11: missing research
+PASS reject and retain 11: missing evidence
+PASS reject and retain 11: missing location
+PASS reject and retain 11: orphan location
+PASS reject and retain 11: orphan source
+PASS reject and retain 11: source unapproved
+PASS reject and retain 11: source changed URL
+PASS reject and retain 11: private review metadata leak
+PASS reject and retain 11: hidden legend
+PASS reject and retain 11: child item accidentally published
+PASS reject and retain 11: new unreviewed course
+PASS reject and retain 11: quiz wrong answer
+PASS reject and retain 11: missing mission
+PASS reject and retain 11: image path escape
+PASS reject and retain 11: image missing alt
+PASS reject and retain 11: image missing data
+PASS reject and retain 11: image bytes changed
+PASS reject and retain 11: orphan image
+PASS reject and retain 11: office pin
+PASS reject and retain 11: site coordinate changed
+PASS reject and retain 11: unknown pin
+PASS reject and retain 11: regional legacy fallback
+PASS reject and retain 11: precision change
+PASS reject and retain 11: text after approval changed
+PASS reject and retain 11: review hash missing
+PASS reject and retain 11: user approval hash missing
+PASS reject and retain 11: rights element omitted
+PASS reject and retain 11: C1 reviewer image labeled as text
+PASS reject and retain 11: C1 image rights path mismatch
+PASS reject and retain 11: C1 image rights hash mismatch
+PASS reject and retain 11: C1 image rights asset missing
+PASS reject and retain 11: C2 reviewer claim statement changed
+PASS reject and retain 11: C2 reviewer municipality code changed
+PASS reject and retain 11: C2 reviewer approver changed
+PASS reject and retain 11: C2 source evidence locator changed
+PASS reject and retain 11: C2 rights basis changed
+PASS reject and retain 11: C2 candidate municipality changed
+PASS reject and retain 11: C2 review score changed
+PASS reject and retain 11: C2 manifest bundle hash altered
+PASS reject and retain 11: C2 caller rehashes changed claim
+PASS reject and retain 11: C2 caller rehashes both payload and approval
+PASS reject and retain 11: no trusted registry
+PASS reject and retain 11: empty registry
+PASS reject corrupt core: no data returned
+PASS real 19 draft records cannot activate release
+PASS synthetic rejection cases 55/55 plus missing/empty trusted registry 2/2, corrupted core and real draft rejection
+PASS signed synthetic positive, no real approvals
+PASS signed rejection: missing external trust
+PASS signed rejection: missing envelope
+PASS signed rejection: fake owner signature
+PASS signed rejection: fake reviewer signature
+PASS signed rejection: wrong reviewed commit
+PASS signed rejection: same role keys
+PASS signed rejection: wrong article
+PASS signed rejection: wrong date
+PASS signed rejection: tamper claim
+PASS signed rejection: tamper geography
+PASS signed rejection: tamper rights ID
+PASS signed rejection: tamper rights state
+PASS signed rejection: tamper asset
+PASS signed rejections 13/13
+PASS independent core digest rejects forged fallback
++ git diff --check

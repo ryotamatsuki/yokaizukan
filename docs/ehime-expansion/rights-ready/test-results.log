@@ -1,0 +1,15 @@
+PASS reject public flag
+PASS reject article approval
+PASS reject user approval
+PASS reject quotation
+PASS reject image
+PASS reject coordinates
+PASS reject source URL substitution
+PASS reject claim edit
+PASS reject original unread promotion
+PASS reject duplicate hold promotion
+PASS reject missing legacy right
+PASS reject map approval
+PASS reject missing article
+PASS 19 IDs; 133 legacy elements; 19 map dispositions; 18 draft texts; 17 pending, 2 held; 0 approvals; 13/13 negative tests
+Scope: structural and revision checks only; not legal clearance, semantic review, or release approval.

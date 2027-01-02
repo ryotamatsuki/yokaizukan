@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-31",
+  "baselineCommit": "77e19739f68951e6914e18bc76ac3cf141b2129c",
+  "lastVerifiedCICommit": "0687b9191522eae38b0b3c7317b1aad3dd309b3d",
+  "milestones": [
+    {
+      "id": "M0.1",
+      "stage": 0,
+      "status": "incomplete",
+      "owner": "implementation",
+      "dependsOn": [],
+      "startedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [
+        "baseline.md",
+        "baseline.json",
+        "baseline-validate-data.log",
+        "baseline-validate-research.log",
+        "baseline-performance.json",
+        "acceptance-verification-rc2.md",
+        "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md"
+      ],
+      "next": "T1: 独立ブラウザ試験29/32、別条件30/32。固定環境でmain/HEADを比較し原因切分け。",
+      "previousDecision": {
+        "status": "complete",
+        "decisionAt": "2026-12-30",
+        "supersededBy": "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md"
+      }
+    },
+    {
+      "id": "M0.2",
+      "stage": 0,
+      "status": "incomplete",
+      "owner": "implementation",
+      "dependsOn": [
+        "M0.1"
+      ],
+      "startedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [
+        "ledger-contract.md",
+        "ledger.schema.json",
+        "ledger-self-test.log",
+        "pilot-ledger.json",
+        "pilot-ledger-check.log",
+        "acceptance-verification-rc2.md",
+        "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md",
+        "rc2-critical-gates.md",
+        "rc2-critical-gates.log"
+      ],
+      "next": "C1/C2の反例4/4を制作担当ローカルで拒否。独立再査読、実運用の承認真正性・画像実質審査、CI確認が必要。",
+      "previousDecision": {
+        "status": "complete",
+        "decisionAt": "2026-12-30",
+        "supersededBy": "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md"
+      }
+    },
+    {
+      "id": "M0.3",
+      "stage": 0,
+      "status": "incomplete",
+      "owner": "implementation",
+      "dependsOn": [
+        "M0.2"
+      ],
+      "startedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
+      "decisionAt": null,
+      "evidence": [
+        "candidate-discovery.json",
+        "municipality-research.json",
+        "priority-research.json",
+        "acceptance-verification-rc2.md",
+        "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md",
+        "municipality-code-reference.json",
+        "candidate-municipality-preflight.json",
+        "rc2-data-correction.md",
+        "rc2-data-correction.log"
+      ],
+      "next": "G1/D1: 制作担当の公的コード照合54件、逆引き20市町、正本集計自動化。実質地理審査・独立再査読は未完了。",
+      "previousDecision": {
+        "status": "complete",
+        "decisionAt": "2026-12-30",
+        "supersededBy": "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md"
+      }
+    },
+    {
+      "id": "M0.4",
+      "stage": 0,
+      "status": "incomplete",
+      "owner": "implementation",
+      "dependsOn": [
+        "M0.3"
+      ],
+      "startedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [
+        "pilot-drafts.md",
+        "pilot-ledger.json",
+        "pilot-ledger-check.log",
+        "pilot-image-manifest.json",
+        "review-preflight.md"
+      ],
+      "next": "画像5件制作・デコード済み。原資料・画像・地理・権利・全主張独立確認、独立編集採点"
+    },
+    {
+      "id": "M0.5",
+      "stage": 0,
+      "status": "incomplete",
+      "owner": "implementation",
+      "dependsOn": [
+        "M0.4"
+      ],
+      "startedAt": "2026-12-30",
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [
+        "phase1-migration-review.md",
+        "priority-research.json",
+        "priority-drafts.md",
+        "phase1-pack-prototype-test.log"
+      ],
+      "next": "非公開結合試作を設計レビューに追加。M0.4の独立審査、ユーザー明示承認後に本番統合を検討。"
+    },
+    {
+      "id": "M1.1",
+      "stage": 1,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M0.5"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M1.2",
+      "stage": 1,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M1.1"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M1.3",
+      "stage": 1,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M1.2"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M1.4",
+      "stage": 1,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M1.3"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M1.5",
+      "stage": 1,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M1.4"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M1.6",
+      "stage": 1,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M1.5"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M1.7",
+      "stage": 1,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M1.6"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M1.8",
+      "stage": 1,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M1.7"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M2.1",
+      "stage": 2,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M1.8"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M2.2",
+      "stage": 2,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M2.1"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M2.3",
+      "stage": 2,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M2.2"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M2.4",
+      "stage": 2,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M2.3"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M2.5",
+      "stage": 2,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M2.4"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M2.6",
+      "stage": 2,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M2.5"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M2.7",
+      "stage": 2,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M2.6"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    },
+    {
+      "id": "M2.8",
+      "stage": 2,
+      "status": "not_started",
+      "owner": "implementation",
+      "dependsOn": [
+        "M2.7"
+      ],
+      "startedAt": null,
+      "checkedAt": "2026-12-30",
+      "decisionAt": null,
+      "evidence": [],
+      "next": "前段の達成・承認後に着手"
+    }
+  ],
+  "kpis": {
+    "K01": {
+      "status": "baseline_only",
+      "numerator": 11,
+      "denominator": 30,
+      "coreBaseline": 11
+    },
+    "K02": {
+      "status": "search_records_only",
+      "numerator": 20,
+      "denominator": 20,
+      "completeDualPathAudit": null
+    },
+    "K03": {
+      "status": "preliminary_records_screened_not_adoption",
+      "numerator": 54,
+      "denominator": 54,
+      "pending": 54,
+      "firstPassScreened": 54
+    },
+    "K04": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K05": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K06": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K07": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K08": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K09": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K10": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K11": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K12": {
+      "status": "independent_review_failed",
+      "numerator": null,
+      "denominator": null,
+      "note": "旧CI E2E 31/31 は過去結果。独立レビュー 29/32、別条件30/32。不合格を合算しない。全適用検査の分母確定・再実行が必要。"
+    },
+    "K13": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K14": {
+      "status": "baseline_verified",
+      "numerator": 20,
+      "denominator": 20,
+      "note": "Phase A baseline; Phase B compatibility pending"
+    },
+    "K15": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K16": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K17": {
+      "status": "unverified",
+      "numerator": null,
+      "denominator": null
+    },
+    "K18": {
+      "status": "baseline_measured",
+      "numerator": 10,
+      "denominator": 10,
+      "note": "11件版・2画面×5回の初回計測。30件・50件の比較は未計測。",
+      "evidence": "baseline-performance.json"
+    }
+  },
+  "publication": {
+    "current": 11,
+    "stage1Target": 30,
+    "stage2Target": 50,
+    "newApproved": 0,
+    "userApproval": null
+  },
+  "candidates": {
+    "preliminary": 54,
+    "accepted": 0,
+    "pending": 54,
+    "priorityForResearch": 19,
+    "regionalOrMergeReview": 6,
+    "holdForMoreEvidence": 29,
+    "withRecordedObservation": 35,
+    "withDirectSourceOrNameObservation": 34
+  },
+  "pilot": {
+    "drafts": 5,
+    "sources": 7,
+    "extractedClaimsPendingIndependentReview": 22,
+    "rightsPending": 35,
+    "locationProposals": 5,
+    "publicationDenials": 5,
+    "independentReviews": 5,
+    "independentApprovals": 0
+  },
+  "corePreflight": {
+    "record": "core-preflight.json",
+    "summary": "core-preflight.md",
+    "status": "preflight_only",
+    "articles": 11,
+    "registeredSources": 22,
+    "directRetrieved": 15,
+    "directRetrievalFailed": 7,
+    "failedWithIndexedRecordMatch": 5,
+    "imagesDecoded": 11,
+    "imagesBytes": 29892639,
+    "independentApprovalsCreated": 0
+  },
+  "coreReviewInventory": {
+    "record": "core-review-inventory.md",
+    "summary": "core-review-inventory-summary.json",
+    "generator": "scripts/inventory_ehime_core_review.py",
+    "fieldOccurrenceCount": 666,
+    "sentenceOccurrenceCount": 765,
+    "status": "pending_split_and_independent_review",
+    "K05Denominator": null
+  },
+  "independentReview": {
+    "report": "https://github.com/ryotamatsuki/yokaizukan/blob/06c2d8a8b8f65e22001a0a32fd1f394895aea63e/docs/ehime-expansion/independent-review/README.md",
+    "reviewCommit": "06c2d8a8b8f65e22001a0a32fd1f394895aea63e",
+    "reviewedCommits": [
+      "58262d1d1dcc189424fc32a7f008fa4f5fb75a1f",
+      "e527b563e0168f6b516c7f855a2153f1fc39c50f"
+    ],
+    "phase0Gate": "incomplete",
+    "newArticlesApproved": 0,
+    "qualityPass": 3,
+    "qualityTotal": 19,
+    "ledgerClaimRowsReviewed": 56,
+    "rightsPassed": 0,
+    "rightsElements": 133,
+    "browserRuns": [
+      {
+        "passed": 29,
+        "total": 32
+      },
+      {
+        "passed": 30,
+        "total": 32
+      }
+    ],
+    "rule": "acceptance-verification-rc2.md"
+  },
+  "rc2CriticalGates": {
+    "status": "implementation_tested_pending_independent_review",
+    "evidence": [
+      "rc2-critical-gates.md",
+      "rc2-critical-gates.log"
+    ],
+    "reviewerProbeRejections": 4,
+    "reviewerProbeTotal": 4,
+    "rightsStateUseCases": 54,
+    "rightsElementUseCases": 66,
+    "packNegativeCases": 55,
+    "trustedRegistryAbsenceCases": 2,
+    "realDraftRejections": 19,
+    "actualApprovals": 0,
+    "combinedRightsCases": 594
+  },
+  "allDraftCounts": {
+    "drafts": 19,
+    "sources": 27,
+    "claimRows": 75,
+    "rightsElements": 133,
+    "locationProposals": 19,
+    "approved": 0
+  },
+  "rc2DataCorrection": {
+    "status": "implementation_tested_pending_independent_review",
+    "correctedCandidates": 4,
+    "codeNameMatched": 54,
+    "municipalityRows": 20,
+    "negativeTests": 14,
+    "evidence": [
+      "rc2-data-correction.md",
+      "rc2-data-correction.log"
+    ],
+    "sourceGeographyVerification": "4 changed candidates source preflight; all underlying locations still pending"
+  },
+  "rc2Final": {
+    "acceptanceMatrix": "rc2-final/acceptance-matrix.json",
+    "judgment": {
+      "A": "未達",
+      "B": "未確認",
+      "C": "未達"
+    },
+    "counts": {
+      "drafts": 19,
+      "sources": 27,
+      "claimRows": 75,
+      "rightsElements": 133,
+      "locationProposals": 19,
+      "approved": 0
+    },
+    "browserExisting": {
+      "passed": 36,
+      "total": 36
+    },
+    "browserAdded": {
+      "passed": 2,
+      "total": 2
+    },
+    "rightsMatrix": {
+      "passed": 594,
+      "total": 594
+    },
+    "bindingNegative": {
+      "passed": 55,
+      "total": 55
+    },
+    "signatureNegative": {
+      "passed": 13,
+      "total": 13
+    },
+    "officialCodes": 20,
+    "candidateCodeMatches": 54,
+    "priorityLocationRecords": 19,
+    "independentApproval": 0,
+    "userApproval": 0
+  }
+}

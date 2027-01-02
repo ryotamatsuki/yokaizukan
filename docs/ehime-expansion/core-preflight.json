@@ -1,0 +1,1021 @@
+{
+  "checkedAt": "2026-12-30",
+  "auditedCommit": "6ad3f3bd5276c2e77311ecfb8e99e9f90affd2b2",
+  "reviewerRole": "implementation preflight; not independent review",
+  "scope": "existing 11 articles, direct source retrieval and image integrity, not claim-level or rights approval",
+  "counts": {
+    "articles": 11,
+    "registeredSources": 22,
+    "directRetrieved": 15,
+    "directRetrievalFailed": 7,
+    "failedWithIndexedRecordMatch": 5,
+    "imagesDecoded": 11,
+    "imagesBytes": 29892639,
+    "independentApprovalsCreated": 0
+  },
+  "sources": [
+    {
+      "sourceId": "SRC_UWAJIMA_CITY_2026",
+      "url": "https://www.city.uwajima.ehime.jp/soshiki/3/mirai-kiji2026-6-12.html",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "6/12配信 - 宇和島市ホームページ　｜　四国・愛媛　伊達十万石の城下町（企画課） (https://www.city.uwajima.ehime.jp/soshiki/3/mirai-kiji2026-6-12.html)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "60年目のうわじま牛鬼まつり",
+        "organization": "宇和島市",
+        "type": "official_webpage",
+        "sourceQuality": "official",
+        "articleOrSection": "牛鬼の形態、祭礼での役割、市民祭りの開始年",
+        "authorOrEditor": null,
+        "publicationYear": 2026,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": "2026061803"
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_IYO_MINZOKU_0200004",
+      "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200004",
+      "status": "direct retrieval failed",
+      "observedTitle": "Internal Error ()",
+      "date": "2026-12-30",
+      "alternativeScope": "search only, not a direct page verification",
+      "repositoryMetadata": {
+        "title": "牛鬼",
+        "organization": "伊予民俗の会",
+        "type": "folklore_article",
+        "sourceQuality": "folklore_publication",
+        "articleOrSection": "牛鬼",
+        "authorOrEditor": "執筆者不明",
+        "publicationYear": 1975,
+        "volumeIssue": "『伊予の民俗』通巻4号",
+        "pages": "52-53",
+        "recordId": "0200004"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "alternativeFinding": "検索インデックスで該当個別記録の識別情報を確認。代替ホストからも直接取得不可。原誌・カード本文は今回未確認。"
+    },
+    {
+      "sourceId": "SRC_IYO_MINZOKU_0200265",
+      "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200265",
+      "status": "direct retrieval failed",
+      "observedTitle": "Internal Error ()",
+      "date": "2026-12-30",
+      "alternativeScope": "search only, not a direct page verification",
+      "repositoryMetadata": {
+        "title": "祭り盛り上げ牛鬼",
+        "organization": "伊予民俗の会",
+        "type": "folklore_article",
+        "sourceQuality": "folklore_publication",
+        "articleOrSection": "南予の祭りの牛鬼",
+        "authorOrEditor": "秋田忠俊",
+        "publicationYear": 1975,
+        "volumeIssue": "『伊予の民俗』通巻5号",
+        "pages": "20",
+        "recordId": "0200265"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "alternativeFinding": "検索インデックスで該当個別記録の識別情報を確認。代替ホストからも直接取得不可。原誌・カード本文は今回未確認。"
+    },
+    {
+      "sourceId": "SRC_NDL_TANUKI_REFERENCE",
+      "url": "https://crd.ndl.go.jp/reference/entry/reference/show?id=1000101469&page=ref_view",
+      "status": "direct retrieval failed",
+      "observedTitle": "Internal Error ()",
+      "date": "2026-12-30",
+      "alternativeScope": "search only, not a direct page verification",
+      "repositoryMetadata": {
+        "title": "八百八狸について知りたい。",
+        "organization": "国立国会図書館 レファレンス協同データベース",
+        "type": "library_reference_record",
+        "sourceQuality": "public_library_reference",
+        "articleOrSection": "愛媛県立図書館レファレンス事例",
+        "authorOrEditor": "愛媛県立図書館",
+        "publicationYear": 2012,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": "1000101469"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "alternativeFinding": "代替URLからも直接取得不可。新たな関連文献候補は別記、当該レコードの代用として承認していない。"
+    },
+    {
+      "sourceId": "SRC_MATSUYAMA_TANUKI_OFFICIAL",
+      "url": "https://info-faq.city.matsuyama.ehime.jp/faq/show/595",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "たぬき伝説について教えてください | 松山市　よくある質問と回答集 (https://info-faq.city.matsuyama.ehime.jp/faq/show/595 ; rewritten summary of https://info-faq.city.matsuyama.ehime.jp/faq/show/595?site_domain=default)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "たぬき伝説について教えてください",
+        "organization": "松山市 産業経済部 観光・国際交流課",
+        "type": "official_webpage",
+        "sourceQuality": "official",
+        "articleOrSection": "お袖狸、毘沙門狸、金平狸、刑部狸",
+        "authorOrEditor": null,
+        "publicationYear": 2022,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": "FAQ-595"
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_EHON_HYAKU_MONOGATARI_1841",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000136-I1460024478581640320",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "絵本百物語 | NDLサーチ | 国立国会図書館 (https://ndlsearch.ndl.go.jp/books/R100000136-I1460024478581640320)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "絵本百物語（桃山人夜話）",
+        "organization": "江戸後期刊本",
+        "type": "early_modern_book",
+        "sourceQuality": "historical_primary_text",
+        "articleOrSection": "波山",
+        "authorOrEditor": "桃花園三千麿（桃山人）",
+        "publicationYear": 1841,
+        "volumeIssue": "巻三",
+        "pages": null,
+        "recordId": "DOI:10.20730/300103733"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "retrievalScope": "書誌ページの取得のみ。原資料本文の確認には数えない。"
+    },
+    {
+      "sourceId": "SRC_ASHINAKA_116_TENGU",
+      "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0030258",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "天狗 | テング | 怪異・妖怪伝承データベース (https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0030258)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "伊予路の天狗噺",
+        "organization": "山村民俗の会",
+        "type": "folklore_article",
+        "sourceQuality": "folklore_publication",
+        "articleOrSection": "石鎚山の天狗",
+        "authorOrEditor": "末広昌雄",
+        "publicationYear": 1969,
+        "volumeIssue": "『あしなか』通巻116号",
+        "pages": "5-7",
+        "recordId": "0030258 / 0030259"
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_ISHIZUCHI_OFFICIAL",
+      "url": "https://ishizuchisan.jp/mountain/about/",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "石鎚山について | 石鎚神社 (https://ishizuchisan.jp/mountain/about/)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "石鎚山について",
+        "organization": "石鎚神社",
+        "type": "official_webpage",
+        "sourceQuality": "official",
+        "articleOrSection": "天狗岳、山岳信仰、修験道",
+        "authorOrEditor": null,
+        "publicationYear": null,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": null
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_YOYOGUN_GORIGENSHU_1710",
+      "url": "https://ci.nii.ac.jp/ncid/BA34165774",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "CiNii 図書 - 豫陽郡郷俚諺集 (https://ci.nii.ac.jp/ncid/BA34165774)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "予陽郡郷俚諺集",
+        "organization": "松山藩領の地誌",
+        "type": "local_topography",
+        "sourceQuality": "historical_local_text",
+        "articleOrSection": "道後温泉・白鷺伝説",
+        "authorOrEditor": "奥平貞虎編とする書誌があるが、著者不詳説もある",
+        "publicationYear": 1710,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": "CiNii BA34165774"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "retrievalScope": "書誌ページの取得のみ。原資料本文の確認には数えない。"
+    },
+    {
+      "sourceId": "SRC_IYOKOKU_FUDOKI_DOGO",
+      "url": "https://online.bunka.go.jp/heritages/detail/421806",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "釈日本紀（伊予国風土記逸文） 文化遺産オンライン (https://online.bunka.go.jp/heritages/detail/421806)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "伊予国風土記逸文",
+        "organization": "古代伊予国の風土記逸文",
+        "type": "ancient_text_fragment",
+        "sourceQuality": "historical_primary_fragment",
+        "articleOrSection": "道後温泉・少彦名命と大国主命",
+        "authorOrEditor": "原編者不明",
+        "publicationYear": null,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": "文化遺産オンライン 421806"
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_DOGO_OFFICIAL",
+      "url": "https://dogo.jp/about",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "道後温泉の歴史・泉質・風情 | 〖公式サイト〗道後温泉 (https://dogo.jp/about)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "道後温泉の歴史・泉質・風情",
+        "organization": "道後温泉公式サイト",
+        "type": "official_webpage",
+        "sourceQuality": "official_secondary_summary",
+        "articleOrSection": "白鷺伝説、玉の石説話",
+        "authorOrEditor": null,
+        "publicationYear": null,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": null
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_EMON_SABURO_REFERENCE",
+      "url": "https://crd.ndl.go.jp/reference/entry/reference/show?id=1000061903&page=ref_view",
+      "status": "direct retrieval failed",
+      "observedTitle": "Internal Error ()",
+      "date": "2026-12-30",
+      "alternativeScope": "search only, not a direct page verification",
+      "repositoryMetadata": {
+        "title": "衛門三郎伝説の成立はどこまで遡れるか。",
+        "organization": "国立国会図書館 レファレンス協同データベース",
+        "type": "library_reference_record",
+        "sourceQuality": "public_library_reference",
+        "articleOrSection": "石手寺刻板と衛門三郎伝説",
+        "authorOrEditor": "愛媛県立図書館",
+        "publicationYear": 2006,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": "1000061903"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "alternativeFinding": "代替URLからも直接取得不可。新たな関連文献候補は別記、当該レコードの代用として承認していない。"
+    },
+    {
+      "sourceId": "SRC_EHIME_PREF_FOLKLORE_1983",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "データベース『えひめの記憶』｜生涯学習情報提供システム (https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556 ; rewritten summary of https://www.i-manabi.jp/system/regionals/regionals/ecode:2/49/view/6556)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "愛媛県史 民俗 上",
+        "organization": "愛媛県",
+        "type": "prefectural_history",
+        "sourceQuality": "prefectural_history",
+        "articleOrSection": "第五章 第三節 二 憑きもの・妖怪伝承",
+        "authorOrEditor": "佐々木正興",
+        "publicationYear": 1983,
+        "volumeIssue": "民俗上巻",
+        "pages": "812-834",
+        "recordId": "C3820084ほか"
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_IYO_MINZOKU_0200237",
+      "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200237",
+      "status": "direct retrieval failed",
+      "observedTitle": "Internal Error ()",
+      "date": "2026-12-30",
+      "alternativeScope": "search only, not a direct page verification",
+      "repositoryMetadata": {
+        "title": "怪談ばなし",
+        "organization": "伊予民俗の会",
+        "type": "folklore_article",
+        "sourceQuality": "folklore_publication",
+        "articleOrSection": "船幽霊",
+        "authorOrEditor": "橋村寿",
+        "publicationYear": 1985,
+        "volumeIssue": "『伊予の民俗』通巻39号",
+        "pages": "21-24（該当23頁）",
+        "recordId": "0200237"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "alternativeFinding": "検索インデックスで該当個別記録の識別情報を確認。代替ホストからも直接取得不可。原誌・カード本文は今回未確認。"
+    },
+    {
+      "sourceId": "SRC_KIHOKU_ONI_LEGEND",
+      "url": "https://www.town.kihoku.ehime.jp/site/toumyo-jitemple/27320.html",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "等妙寺旧境内と鬼北の鬼伝説 - 奈良山等妙寺史跡公園 - 鬼北町ホームページ | き（ほ）おくにのこるまち (https://www.town.kihoku.ehime.jp/site/toumyo-jitemple/27320.html)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "等妙寺旧境内と鬼北の鬼伝説",
+        "organization": "鬼北町",
+        "type": "official_webpage",
+        "sourceQuality": "official_secondary_summary",
+        "articleOrSection": "等妙寺縁起、鬼王段三郎、鬼ヶ城",
+        "authorOrEditor": "鬼北町教育委員会",
+        "publicationYear": 2024,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": "0027320"
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_YOSUZUME_1100055",
+      "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1100055",
+      "status": "direct retrieval failed",
+      "observedTitle": "Internal Error ()",
+      "date": "2026-12-30",
+      "alternativeScope": "search only, not a direct page verification",
+      "repositoryMetadata": {
+        "title": "伊予の怪異談",
+        "organization": "女性民俗研究会",
+        "type": "folklore_article",
+        "sourceQuality": "folklore_publication",
+        "articleOrSection": "山犬・夜雀",
+        "authorOrEditor": "和田正洲",
+        "publicationYear": 1957,
+        "volumeIssue": "『女性と経験』2巻2号",
+        "pages": "10-12（該当11頁）",
+        "recordId": "1100055"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "alternativeFinding": "検索インデックスで該当個別記録の識別情報を確認。代替ホストからも直接取得不可。原誌・カード本文は今回未確認。"
+    },
+    {
+      "sourceId": "SRC_NOBIAGARI_0200015",
+      "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200015",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "伸び上り | ノビアガリ | 怪異・妖怪伝承データベース (https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200015)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "北宇和郡下波村聞書",
+        "organization": "伊予民俗の会",
+        "type": "folklore_article",
+        "sourceQuality": "folklore_publication",
+        "articleOrSection": "伸び上り",
+        "authorOrEditor": "山口常助",
+        "publicationYear": 1975,
+        "volumeIssue": "『伊予の民俗』通巻11号",
+        "pages": "23-30",
+        "recordId": "0200015"
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_NOBIAGARI_0200232",
+      "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200232",
+      "status": "direct retrieval failed",
+      "observedTitle": "Internal Error ()",
+      "date": "2026-12-30",
+      "alternativeScope": "search only, not a direct page verification",
+      "repositoryMetadata": {
+        "title": "怪談ばなし",
+        "organization": "伊予民俗の会",
+        "type": "folklore_article",
+        "sourceQuality": "folklore_publication",
+        "articleOrSection": "のびあがり",
+        "authorOrEditor": "橋村寿",
+        "publicationYear": 1985,
+        "volumeIssue": "『伊予の民俗』通巻39号",
+        "pages": "21-24",
+        "recordId": "0200232"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "alternativeFinding": "検索インデックスで該当個別記録の識別情報を確認。代替ホストからも直接取得不可。原誌・カード本文は今回未確認。"
+    },
+    {
+      "sourceId": "SRC_SOGO_NIHON_MINZOKU_GOI_1955",
+      "url": "https://ci.nii.ac.jp/ncid/BN05729787/",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "CiNii 図書 - 綜合日本民俗語彙 (https://ci.nii.ac.jp/ncid/BN05729787/)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "綜合日本民俗語彙",
+        "organization": "平凡社",
+        "type": "folklore_dictionary",
+        "sourceQuality": "folklore_dictionary",
+        "articleOrSection": "カネノカミノヒ",
+        "authorOrEditor": "民俗学研究所 編",
+        "publicationYear": 1955,
+        "volumeIssue": "全4巻",
+        "pages": null,
+        "recordId": "CiNii BN05729787"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "retrievalScope": "書誌ページの取得のみ。原資料本文の確認には数えない。"
+    },
+    {
+      "sourceId": "SRC_ISHIZUCHI_SHAHO_765_HOKIBO",
+      "url": "https://ishizuchisan.jp/ishizuchi_wp/wp-content/uploads/2023/11/7fc65113730ce1c8bb49b0598854c507.pdf",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": " (https://ishizuchisan.jp/ishizuchi_wp/wp-content/uploads/2023/11/7fc65113730ce1c8bb49b0598854c507.pdf)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "石鎚社報 第765号",
+        "organization": "石鎚神社",
+        "type": "official_periodical_pdf",
+        "sourceQuality": "official",
+        "articleOrSection": "石鎚山法起坊・天狗経・八大天狗・役小角",
+        "authorOrEditor": null,
+        "publicationYear": 2023,
+        "volumeIssue": "第765号",
+        "pages": "9",
+        "recordId": "ISHIZUCHI-SHAHO-765"
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_JAC_ISHIZUCHI_HOKIBO",
+      "url": "https://kodo.jac1.or.jp/kodo120_detail/106_isiduti/",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "石鎚山表参道 – 日本山岳会が選ぶ「日本の山岳古道120選」 (https://kodo.jac1.or.jp/kodo120_detail/106_isiduti/)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "石鎚山表参道",
+        "organization": "公益社団法人日本山岳会",
+        "type": "institutional_webpage",
+        "sourceQuality": "institutional",
+        "articleOrSection": "石鎚山大天狗法起坊堂",
+        "authorOrEditor": null,
+        "publicationYear": null,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": "JAC-KODO120-106"
+      },
+      "semanticVerification": "not_completed_in_this_audit"
+    },
+    {
+      "sourceId": "SRC_TENGUKYO_MIYAKE_2023",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033065211",
+      "status": "direct page retrieved (not semantic validation)",
+      "observedTitle": "修験道の経・講式・和讃・唱言 | NDLサーチ | 国立国会図書館 (https://ndlsearch.ndl.go.jp/books/R100000002-I033065211)",
+      "date": "2026-12-30",
+      "repositoryMetadata": {
+        "title": "修験道の経・講式・和讃・唱言",
+        "organization": "春秋社",
+        "type": "scholarly_monograph",
+        "sourceQuality": "scholarly_monograph",
+        "articleOrSection": "第二章 修験道独自の経 6 天狗経",
+        "authorOrEditor": "宮家準",
+        "publicationYear": 2023,
+        "volumeIssue": null,
+        "pages": null,
+        "recordId": "NDLBibID:033065211"
+      },
+      "semanticVerification": "not_completed_in_this_audit",
+      "retrievalScope": "書誌ページの取得のみ。原資料本文の確認には数えない。"
+    }
+  ],
+  "alternateDirectAttempts": [
+    {
+      "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200004",
+      "status": "failed"
+    },
+    {
+      "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200265",
+      "status": "failed"
+    },
+    {
+      "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200237",
+      "status": "failed"
+    },
+    {
+      "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1100055",
+      "status": "failed"
+    },
+    {
+      "url": "https://sekiei.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200232",
+      "status": "failed"
+    },
+    {
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000101469",
+      "status": "failed"
+    },
+    {
+      "url": "https://crd.ndl.go.jp/reference/detail?page=ref_view&id=1000061903",
+      "status": "failed"
+    }
+  ],
+  "additionalDiscovery": [
+    {
+      "subject": "松山騒動・八百八狸",
+      "citation": "斎藤喬「南龍口演『八百八狸』にみる憑依と守護」『宗教研究』95巻別冊（2022）p.286",
+      "url": "https://jpars.org/journal/bulletin/backnumber/vol_95.pdf#page=287",
+      "scope": "PDFの該当テキストを取得。現行記事全主張の再審査には未使用。"
+    },
+    {
+      "subject": "衛門三郎",
+      "citation": "寺内浩「衛門三郎伝説と熊野信仰」",
+      "url": "https://henro.ll.ehime-u.ac.jp/wp-content/uploads/2017/03/a7fdf2fb471279ecc59471421749b59a.pdf#page=1",
+      "scope": "関連文献の所在のみ。本文未読。"
+    }
+  ],
+  "articles": [
+    {
+      "articleId": "uwajima_ushioni_cluster",
+      "title": "宇和島・南予の牛鬼",
+      "legendSourceIds": [
+        "SRC_UWAJIMA_CITY_2026",
+        "SRC_IYO_MINZOKU_0200004",
+        "SRC_IYO_MINZOKU_0200265"
+      ],
+      "articleSourceIds": [
+        "SRC_UWAJIMA_CITY_2026",
+        "SRC_IYO_MINZOKU_0200004",
+        "SRC_IYO_MINZOKU_0200265"
+      ],
+      "sourceIdsDirectRetrieved": [
+        "SRC_UWAJIMA_CITY_2026"
+      ],
+      "sourceIdsDirectFailed": [
+        "SRC_IYO_MINZOKU_0200004",
+        "SRC_IYO_MINZOKU_0200265"
+      ],
+      "location": {
+        "id": "uwajima",
+        "name": "宇和島市中心部・和霊神社周辺",
+        "municipality": "宇和島市",
+        "lat": 33.2289,
+        "lng": 132.5662
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 6,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/uwajima_ushioni_cluster.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 3392626,
+        "sha256": "09fb86e12961a6e832a9ade56e69c96982fd61f6b9d13570233d199e1ffe5b83",
+        "gitBlobSha": "0847b890b11a6d8962e5fe53c73a438443cdffe2",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "matsuyama_tanuki_cluster",
+      "title": "松山騒動八百八狸",
+      "legendSourceIds": [
+        "SRC_NDL_TANUKI_REFERENCE",
+        "SRC_MATSUYAMA_TANUKI_OFFICIAL"
+      ],
+      "articleSourceIds": [
+        "SRC_NDL_TANUKI_REFERENCE",
+        "SRC_MATSUYAMA_TANUKI_OFFICIAL"
+      ],
+      "sourceIdsDirectRetrieved": [
+        "SRC_MATSUYAMA_TANUKI_OFFICIAL"
+      ],
+      "sourceIdsDirectFailed": [
+        "SRC_NDL_TANUKI_REFERENCE"
+      ],
+      "location": {
+        "id": "matsuyama_castle",
+        "name": "松山市・松山城下",
+        "municipality": "松山市",
+        "lat": 33.8456,
+        "lng": 132.7656
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 5,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/matsuyama_tanuki_cluster.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 3254698,
+        "sha256": "77f7b4c3f28b550ea5ad697e5e8e2fbbb36c5a6623baf46e20bf1311f5ccf983",
+        "gitBlobSha": "34e1af2109f25c2e265ee8dfe0a6b781255826e9",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "iyo_basan_cluster",
+      "title": "『絵本百物語』の伊予の怪鳥・波山",
+      "legendSourceIds": [
+        "SRC_EHON_HYAKU_MONOGATARI_1841"
+      ],
+      "articleSourceIds": [
+        "SRC_EHON_HYAKU_MONOGATARI_1841"
+      ],
+      "sourceIdsDirectRetrieved": [
+        "SRC_EHON_HYAKU_MONOGATARI_1841"
+      ],
+      "sourceIdsDirectFailed": [],
+      "location": {
+        "id": "iyo_general",
+        "name": "『絵本百物語』に記された伊予の山中",
+        "municipality": "特定の市町村は記録されていない",
+        "lat": null,
+        "lng": null
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 5,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/iyo_basan_cluster.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 3350814,
+        "sha256": "87b1d6edf22c3c03b340b620c4a142f757c09e925d46b7e668b811903f516823",
+        "gitBlobSha": "cc8aca30b2309247bcf25fad7b03f6af8ec9d192",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "ishizuchi_tengu_cluster",
+      "title": "石鎚山をすみかとする天狗",
+      "legendSourceIds": [
+        "SRC_ISHIZUCHI_SHAHO_765_HOKIBO",
+        "SRC_ASHINAKA_116_TENGU",
+        "SRC_ISHIZUCHI_OFFICIAL",
+        "SRC_JAC_ISHIZUCHI_HOKIBO",
+        "SRC_TENGUKYO_MIYAKE_2023"
+      ],
+      "articleSourceIds": [
+        "SRC_ISHIZUCHI_SHAHO_765_HOKIBO",
+        "SRC_ASHINAKA_116_TENGU",
+        "SRC_ISHIZUCHI_OFFICIAL",
+        "SRC_JAC_ISHIZUCHI_HOKIBO",
+        "SRC_TENGUKYO_MIYAKE_2023"
+      ],
+      "sourceIdsDirectRetrieved": [
+        "SRC_ASHINAKA_116_TENGU",
+        "SRC_ISHIZUCHI_OFFICIAL",
+        "SRC_ISHIZUCHI_SHAHO_765_HOKIBO",
+        "SRC_JAC_ISHIZUCHI_HOKIBO",
+        "SRC_TENGUKYO_MIYAKE_2023"
+      ],
+      "sourceIdsDirectFailed": [],
+      "location": {
+        "id": "ishizuchi",
+        "name": "石鎚山・天狗岳",
+        "municipality": "西条市・久万高原町",
+        "lat": 33.767778,
+        "lng": 133.115
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 7,
+        "paragraphCount": 11,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/ishizuchi_tengu_cluster.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 3478159,
+        "sha256": "f2b180bdbb2a7b0eff750fe04e34eeb38664f14b20559c62a60b6ffda69256be",
+        "gitBlobSha": "f1ba766ece835ed795111972394a469cbbb207b4",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "dogo_myth_cluster",
+      "title": "道後温泉の白鷺と玉の石",
+      "legendSourceIds": [
+        "SRC_YOYOGUN_GORIGENSHU_1710",
+        "SRC_IYOKOKU_FUDOKI_DOGO",
+        "SRC_DOGO_OFFICIAL"
+      ],
+      "articleSourceIds": [
+        "SRC_YOYOGUN_GORIGENSHU_1710",
+        "SRC_IYOKOKU_FUDOKI_DOGO",
+        "SRC_DOGO_OFFICIAL"
+      ],
+      "sourceIdsDirectRetrieved": [
+        "SRC_DOGO_OFFICIAL",
+        "SRC_IYOKOKU_FUDOKI_DOGO",
+        "SRC_YOYOGUN_GORIGENSHU_1710"
+      ],
+      "sourceIdsDirectFailed": [],
+      "location": {
+        "id": "dogo_onsen",
+        "name": "道後温泉",
+        "municipality": "松山市",
+        "lat": 33.8521,
+        "lng": 132.7863
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 4,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/dogo_myth_cluster.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 3284414,
+        "sha256": "4ba1c25e5a13d1b9bdc13a1a9eb3f5297c6443c799faab1ca2caa5d1f947e394",
+        "gitBlobSha": "ab1668781832544c30755f40e945ace515692319",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "ishiteji_emon_saburo_cluster",
+      "title": "石手寺の衛門三郎",
+      "legendSourceIds": [
+        "SRC_EMON_SABURO_REFERENCE"
+      ],
+      "articleSourceIds": [
+        "SRC_EMON_SABURO_REFERENCE"
+      ],
+      "sourceIdsDirectRetrieved": [],
+      "sourceIdsDirectFailed": [
+        "SRC_EMON_SABURO_REFERENCE"
+      ],
+      "location": {
+        "id": "ishiteji",
+        "name": "石手寺",
+        "municipality": "松山市",
+        "lat": 33.8469,
+        "lng": 132.7967
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 5,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/ishiteji_emon_saburo_cluster.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 3315955,
+        "sha256": "819bd053773ba16af7a1fb2916afa3debdbb8900b4d2444ff2fc745ee7ed59db",
+        "gitBlobSha": "077fcad54db66520401161e76bcc32542270fa46",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "uwakai_sea_mystery_cluster",
+      "title": "宇和海と日振島の船幽霊",
+      "legendSourceIds": [
+        "SRC_EHIME_PREF_FOLKLORE_1983",
+        "SRC_IYO_MINZOKU_0200237"
+      ],
+      "articleSourceIds": [
+        "SRC_EHIME_PREF_FOLKLORE_1983",
+        "SRC_IYO_MINZOKU_0200237"
+      ],
+      "sourceIdsDirectRetrieved": [
+        "SRC_EHIME_PREF_FOLKLORE_1983"
+      ],
+      "sourceIdsDirectFailed": [
+        "SRC_IYO_MINZOKU_0200237"
+      ],
+      "location": {
+        "id": "uwakai",
+        "name": "宇和海沿岸・日振島方面",
+        "municipality": "大洲市・宇和島市・日振島方面",
+        "lat": 33.1414,
+        "lng": 132.4225
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 4,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/uwakai_sea_mystery_cluster.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 3230668,
+        "sha256": "2261892fc847c352adb2a6dce906a7b75a0887a5ef73853150ec89594c6bab4a",
+        "gitBlobSha": "c6b079faaef2a3aa832373cccab2c7fe3155af98",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "kihoku_oni_cluster",
+      "title": "鬼王段三郎と鬼ヶ城",
+      "legendSourceIds": [
+        "SRC_KIHOKU_ONI_LEGEND"
+      ],
+      "articleSourceIds": [
+        "SRC_KIHOKU_ONI_LEGEND"
+      ],
+      "sourceIdsDirectRetrieved": [
+        "SRC_KIHOKU_ONI_LEGEND"
+      ],
+      "sourceIdsDirectFailed": [],
+      "location": {
+        "id": "kihoku",
+        "name": "鬼北町等妙寺旧境内・松野町古鬼ヶ城山周辺",
+        "municipality": "鬼北町・松野町",
+        "lat": 33.242,
+        "lng": 132.703
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 5,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/kihoku_oni_cluster.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 3401849,
+        "sha256": "c44785977e8b48d25a5a45b8565f91888aded9fee8b0f9afcb1232513e9817fb",
+        "gitBlobSha": "3702ee09c44e64a1612d3e5417f6c1b9f03a4b0a",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "yosuzume",
+      "title": "南宇和の夜雀",
+      "legendSourceIds": [
+        "SRC_YOSUZUME_1100055"
+      ],
+      "articleSourceIds": [
+        "SRC_YOSUZUME_1100055"
+      ],
+      "sourceIdsDirectRetrieved": [],
+      "sourceIdsDirectFailed": [
+        "SRC_YOSUZUME_1100055"
+      ],
+      "location": {
+        "id": "minamiuwa_ainan",
+        "name": "南宇和・愛南町周辺",
+        "municipality": "愛南町周辺・旧南宇和郡",
+        "lat": null,
+        "lng": null
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 5,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/children/yosuzume.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 627,
+        "height": 627,
+        "bytes": 1056521,
+        "sha256": "232fccb763d12e8fab0a69040b2dd1a922cbffe0961e9cbf3b8a14c548034cc4",
+        "gitBlobSha": "63cd916bff5ebe186cf821c5c9262049bfa1d432",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "nobiagari",
+      "title": "北宇和の伸上り",
+      "legendSourceIds": [
+        "SRC_NOBIAGARI_0200015",
+        "SRC_NOBIAGARI_0200232"
+      ],
+      "articleSourceIds": [
+        "SRC_NOBIAGARI_0200015",
+        "SRC_NOBIAGARI_0200232"
+      ],
+      "sourceIdsDirectRetrieved": [
+        "SRC_NOBIAGARI_0200015"
+      ],
+      "sourceIdsDirectFailed": [
+        "SRC_NOBIAGARI_0200232"
+      ],
+      "location": {
+        "id": "kitauwa_nanyo",
+        "name": "北宇和・南予の伸上り伝承地",
+        "municipality": "宇和島市下波・西予市城川町",
+        "lat": null,
+        "lng": null
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 4,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/children/nobiagari.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 627,
+        "height": 627,
+        "bytes": 1060092,
+        "sha256": "1d64ac572472dc9666253a782a9e536aabf49099cb5b729419c2ad6901437ed1",
+        "gitBlobSha": "94323acfe1807d081df298d10a68a2874b5a1f03",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    },
+    {
+      "articleId": "kane_no_kami_no_hi",
+      "title": "怒和島・大みそかの氏神の火",
+      "legendSourceIds": [
+        "SRC_SOGO_NIHON_MINZOKU_GOI_1955"
+      ],
+      "articleSourceIds": [
+        "SRC_SOGO_NIHON_MINZOKU_GOI_1955"
+      ],
+      "sourceIdsDirectRetrieved": [
+        "SRC_SOGO_NIHON_MINZOKU_GOI_1955"
+      ],
+      "sourceIdsDirectFailed": [],
+      "location": {
+        "id": "nuwa_island",
+        "name": "怒和島",
+        "municipality": "松山市",
+        "lat": null,
+        "lng": null
+      },
+      "locationReview": "legacy coordinate; not independently reverified; not a precision classification approval",
+      "structuralInventory": {
+        "lead": true,
+        "sectionCount": 4,
+        "paragraphCount": 5,
+        "quizCount": 1,
+        "missionCount": 2
+      },
+      "image": {
+        "path": "public/assets/ehime/generated/children/kane_no_kami_no_hi.png",
+        "decoded": true,
+        "format": "PNG",
+        "width": 627,
+        "height": 627,
+        "bytes": 1066843,
+        "sha256": "fe6b226156402e91ee443ecbdd36f95a7d4edb564243afe86418d05f294065d2",
+        "gitBlobSha": "2ae31eb0a5efee28fbbec8c80d82a06dfaeda1fd",
+        "baselineUnchanged": true,
+        "provenance": "legacy generated path and common generated illustration note; individual generation history, rights and independent visual review pending"
+      },
+      "independentReview": "not_performed"
+    }
+  ]
+}

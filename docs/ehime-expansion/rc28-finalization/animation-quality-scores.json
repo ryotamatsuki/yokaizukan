@@ -1,0 +1,407 @@
+{
+  "commit": "df276c017c48d6ee5a6668de7103fbd91fc2e411",
+  "scope": "制作担当の暫定評価。実28件の操作・静止画と描画中スナップショットを390/1280で目視、実装のkeyframesとモチーフを照合。連続再生の動画を目視した独立査読ではない。次版で改修し再評価。",
+  "axes": [
+    "伝承との関連性",
+    "記事固有の個性",
+    "視覚的な美しさ",
+    "読者体験への貢献",
+    "操作性・快適さ"
+  ],
+  "officialApproval": false,
+  "items": [
+    {
+      "articleId": "uwajima_ushioni_cluster",
+      "title": "祭りの牛鬼",
+      "scores": [
+        5,
+        4,
+        3,
+        4,
+        5
+      ],
+      "total": 21,
+      "provisionalPass": true,
+      "note": "牛鬼の角と足取りは祭りに合う。紋の動きに足もとの演出が不足。"
+    },
+    {
+      "articleId": "matsuyama_tanuki_cluster",
+      "title": "松山の狸",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        5
+      ],
+      "total": 18,
+      "provisionalPass": false,
+      "note": "狸の影は見えるが重なりの動きが弱い。夜の灯りを強化。"
+    },
+    {
+      "articleId": "iyo_basan_cluster",
+      "title": "伊予の怪鳥",
+      "scores": [
+        5,
+        4,
+        3,
+        4,
+        5
+      ],
+      "total": 21,
+      "provisionalPass": true,
+      "note": "羽と火で怪鳥の特徴を示す。火の気配を追加。"
+    },
+    {
+      "articleId": "ishizuchi_tengu_cluster",
+      "title": "石鎚の山霧",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        5
+      ],
+      "total": 18,
+      "provisionalPass": false,
+      "note": "山のアイコンは分かりやすいが霧が動かない。"
+    },
+    {
+      "articleId": "dogo_myth_cluster",
+      "title": "道後の湯",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "total": 22,
+      "provisionalPass": true,
+      "note": "白鷺と湯の輪が絵の主題と一致。水面の動きを追加。"
+    },
+    {
+      "articleId": "ishiteji_emon_saburo_cluster",
+      "title": "石手寺の巡礼",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        5
+      ],
+      "total": 18,
+      "provisionalPass": false,
+      "note": "巡礼の道と社の輪郭。道を辿る感覚を強めたい。"
+    },
+    {
+      "articleId": "uwakai_sea_mystery_cluster",
+      "title": "宇和海の陰火",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "total": 22,
+      "provisionalPass": true,
+      "note": "舟と火の別要素が明快。水面を補う。"
+    },
+    {
+      "articleId": "kihoku_oni_cluster",
+      "title": "鬼王と岩",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        5
+      ],
+      "total": 18,
+      "provisionalPass": false,
+      "note": "大岩を示すが山の奥行きが弱い。"
+    },
+    {
+      "articleId": "yosuzume",
+      "title": "夜すずめ",
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        5
+      ],
+      "total": 19,
+      "provisionalPass": false,
+      "note": "二声の図案。視覚の反響を強くする必要。"
+    },
+    {
+      "articleId": "nobiagari",
+      "title": "のびあがり",
+      "scores": [
+        5,
+        4,
+        3,
+        4,
+        5
+      ],
+      "total": 21,
+      "provisionalPass": true,
+      "note": "伸びる図案と本文の怪異が明快。夜道の雰囲気を補う。"
+    },
+    {
+      "articleId": "kane_no_kami_no_hi",
+      "title": "大みそかの火",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "total": 22,
+      "provisionalPass": true,
+      "note": "社と火が本文と明確に対応。灯りの揺らぎを付ける。"
+    },
+    {
+      "articleId": "pilot-seiyo-enko-komainu",
+      "title": "エンコのお礼",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "total": 22,
+      "provisionalPass": true,
+      "note": "鯛が恩返しを想起させる。海辺の波が加わると良い。"
+    },
+    {
+      "articleId": "pilot-kumakogen-yamanba",
+      "title": "高山のお正月",
+      "scores": [
+        5,
+        4,
+        3,
+        4,
+        5
+      ],
+      "total": 21,
+      "provisionalPass": true,
+      "note": "臼杵と止まる動作が正月の核心。雪の気配を追加。"
+    },
+    {
+      "articleId": "pilot-tobe-donko",
+      "title": "峠での返事",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "total": 22,
+      "provisionalPass": true,
+      "note": "魚と声を視覚化。池の波紋が合う。"
+    },
+    {
+      "articleId": "pilot-masaki-takihime",
+      "title": "松前の浜",
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        5
+      ],
+      "total": 19,
+      "provisionalPass": false,
+      "note": "四つの塚は記事固有だが山形の紋だけでは分かりにくい。"
+    },
+    {
+      "articleId": "draft-matsuyama-yugafuchi",
+      "title": "湧ヶ淵",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "total": 22,
+      "provisionalPass": true,
+      "note": "蛇の線が淵に合う。水面の動きを追加。"
+    },
+    {
+      "articleId": "draft-imabari-taizakihana",
+      "title": "鯨の親子",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "total": 22,
+      "provisionalPass": true,
+      "note": "鯨の尾と波を明確に示す。実際の波紋を追加。"
+    },
+    {
+      "articleId": "draft-niihama-kojoro",
+      "title": "一番楠",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        5
+      ],
+      "total": 18,
+      "provisionalPass": false,
+      "note": "葉は場所に対応するが小女郎の物語とは間接的。"
+    },
+    {
+      "articleId": "draft-saijo-kizaemon",
+      "title": "大名行列",
+      "scores": [
+        5,
+        4,
+        3,
+        4,
+        5
+      ],
+      "total": 21,
+      "provisionalPass": true,
+      "note": "本物の籠を形にしたモチーフが明快。"
+    },
+    {
+      "articleId": "draft-saijo-ikigi",
+      "title": "地蔵の右耳",
+      "scores": [
+        4,
+        4,
+        3,
+        4,
+        5
+      ],
+      "total": 20,
+      "provisionalPass": true,
+      "note": "声と彫刻を結びつける。木に馴染む光を補う。"
+    },
+    {
+      "articleId": "draft-saijo-yagedani",
+      "title": "茶釜のふた",
+      "scores": [
+        5,
+        4,
+        3,
+        4,
+        5
+      ],
+      "total": 21,
+      "provisionalPass": true,
+      "note": "ふたと輝きの形が物語と一致。光を加える。"
+    },
+    {
+      "articleId": "draft-saijo-ema",
+      "title": "絵馬堂",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "total": 22,
+      "provisionalPass": true,
+      "note": "手綱の線を描くことが話と結びつく。"
+    },
+    {
+      "articleId": "draft-saijo-hyotan",
+      "title": "ひょうたん池",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        5
+      ],
+      "total": 18,
+      "provisionalPass": false,
+      "note": "橋と塚が地域説明と対応するが物語体験は弱い。"
+    },
+    {
+      "articleId": "draft-kumakogen-nue",
+      "title": "赤蔵ヶ池",
+      "scores": [
+        4,
+        3,
+        3,
+        3,
+        5
+      ],
+      "total": 18,
+      "provisionalPass": false,
+      "note": "雲の図案は本文に対応するが動きが不足。"
+    },
+    {
+      "articleId": "draft-tobe-omori-oni",
+      "title": "彦七の刀",
+      "scores": [
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "total": 22,
+      "provisionalPass": true,
+      "note": "刀の輪郭が能の場面を明確に想起。刃の光を追加。"
+    },
+    {
+      "articleId": "draft-ehime-headless-horse",
+      "title": "東門寺",
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        5
+      ],
+      "total": 19,
+      "provisionalPass": false,
+      "note": "寺の扉は場面に対応。夜の空気の動きを補う。"
+    },
+    {
+      "articleId": "draft-ehime-nureonago",
+      "title": "駄場川の飛び石",
+      "scores": [
+        4,
+        4,
+        3,
+        3,
+        5
+      ],
+      "total": 19,
+      "provisionalPass": false,
+      "note": "赤子の輪郭は簡略的。川の水面の動きを加える。"
+    },
+    {
+      "articleId": "draft-ainan-notsugo",
+      "title": "油袋の夜道",
+      "scores": [
+        5,
+        4,
+        3,
+        4,
+        5
+      ],
+      "total": 21,
+      "provisionalPass": true,
+      "note": "鼻緒の形と変化の動きがノツゴ固有。"
+    }
+  ],
+  "provisionalPassCount": 17
+}

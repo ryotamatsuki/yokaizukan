@@ -1,0 +1,155 @@
+job 164861391789
+2027-01-02T02:34:13.0095341Z PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+2027-01-02T02:34:13.0096222Z PASS reject published
+2027-01-02T02:34:13.0096729Z PASS reject coordinate
+2027-01-02T02:34:13.0097197Z PASS reject story
+2027-01-02T02:34:13.0097614Z PASS reject held
+2027-01-02T02:34:13.0098202Z PASS reject source
+2027-01-02T02:34:13.0098651Z PASS reject image
+2027-01-02T02:34:19.6496389Z PASS 1280 full uwajima_ushioni_cluster
+2027-01-02T02:34:22.5984093Z PASS 1280 full matsuyama_tanuki_cluster
+2027-01-02T02:34:25.6980567Z PASS 1280 full iyo_basan_cluster
+2027-01-02T02:34:28.9841231Z PASS 1280 full ishizuchi_tengu_cluster
+2027-01-02T02:34:31.7986409Z PASS 1280 full dogo_myth_cluster
+2027-01-02T02:34:34.7479298Z PASS 1280 full ishiteji_emon_saburo_cluster
+2027-01-02T02:34:37.8472450Z PASS 1280 full uwakai_sea_mystery_cluster
+2027-01-02T02:34:41.0976063Z PASS 1280 full kihoku_oni_cluster
+2027-01-02T02:34:43.8973229Z PASS 1280 full yosuzume
+2027-01-02T02:34:46.8469224Z PASS 1280 full nobiagari
+2027-01-02T02:34:49.9479035Z PASS 1280 full kane_no_kami_no_hi
+2027-01-02T02:34:53.2982538Z PASS 1280 full pilot-seiyo-enko-komainu
+2027-01-02T02:34:56.1492089Z PASS 1280 full pilot-kumakogen-yamanba
+2027-01-02T02:34:59.1473597Z PASS 1280 full pilot-tobe-donko
+2027-01-02T02:35:02.2971507Z PASS 1280 full pilot-masaki-takihime
+2027-01-02T02:35:05.5972872Z PASS 1280 full draft-matsuyama-yugafuchi
+2027-01-02T02:35:08.4471531Z PASS 1280 full draft-imabari-taizakihana
+2027-01-02T02:35:11.4483910Z PASS 1280 full draft-niihama-kojoro
+2027-01-02T02:35:14.6138971Z PASS 1280 full draft-saijo-kizaemon
+2027-01-02T02:35:17.9329609Z PASS 1280 full draft-saijo-ikigi
+2027-01-02T02:35:20.7794646Z PASS 1280 full draft-saijo-yagedani
+2027-01-02T02:35:23.7822377Z PASS 1280 full draft-saijo-ema
+2027-01-02T02:35:26.9306240Z PASS 1280 full draft-saijo-hyotan
+2027-01-02T02:35:30.2295182Z PASS 1280 full draft-kumakogen-nue
+2027-01-02T02:35:33.0793949Z PASS 1280 full draft-tobe-omori-oni
+2027-01-02T02:35:36.0797793Z PASS 1280 full draft-ehime-headless-horse
+2027-01-02T02:35:39.2309990Z PASS 1280 full draft-ehime-nureonago
+2027-01-02T02:35:42.5306334Z PASS 1280 full draft-ainan-notsugo
+2027-01-02T02:35:43.4909681Z PASS navigation full 1280
+2027-01-02T02:35:43.4929066Z PASS zero page or resource errors
+
+job 164861391857
+2027-01-02T02:34:04.3441868Z PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+2027-01-02T02:34:04.3442140Z PASS reject published
+2027-01-02T02:34:04.3442292Z PASS reject coordinate
+2027-01-02T02:34:04.3442428Z PASS reject story
+2027-01-02T02:34:04.3442556Z PASS reject held
+2027-01-02T02:34:04.3442683Z PASS reject source
+2027-01-02T02:34:04.3442809Z PASS reject image
+2027-01-02T02:34:13.9743501Z PASS 390 full uwajima_ushioni_cluster
+2027-01-02T02:34:17.1077195Z PASS 390 full matsuyama_tanuki_cluster
+2027-01-02T02:34:21.2245602Z PASS 390 full iyo_basan_cluster
+2027-01-02T02:34:24.6404194Z PASS 390 full ishizuchi_tengu_cluster
+2027-01-02T02:34:28.4569138Z PASS 390 full dogo_myth_cluster
+2027-01-02T02:34:31.5730855Z PASS 390 full ishiteji_emon_saburo_cluster
+2027-01-02T02:34:35.6894763Z PASS 390 full uwakai_sea_mystery_cluster
+2027-01-02T02:34:39.1068168Z PASS 390 full kihoku_oni_cluster
+2027-01-02T02:34:42.9224794Z PASS 390 full yosuzume
+2027-01-02T02:34:46.0387643Z PASS 390 full nobiagari
+2027-01-02T02:34:50.1554223Z PASS 390 full kane_no_kami_no_hi
+2027-01-02T02:34:53.6222108Z PASS 390 full pilot-seiyo-enko-komainu
+2027-01-02T02:34:57.4724310Z PASS 390 full pilot-kumakogen-yamanba
+2027-01-02T02:35:00.6218673Z PASS 390 full pilot-tobe-donko
+2027-01-02T02:35:04.7712314Z PASS 390 full pilot-masaki-takihime
+2027-01-02T02:35:08.2213965Z PASS 390 full draft-matsuyama-yugafuchi
+2027-01-02T02:35:12.0711290Z PASS 390 full draft-imabari-taizakihana
+2027-01-02T02:35:15.2209437Z PASS 390 full draft-niihama-kojoro
+2027-01-02T02:35:19.3710647Z PASS 390 full draft-saijo-kizaemon
+2027-01-02T02:35:22.8206879Z PASS 390 full draft-saijo-ikigi
+2027-01-02T02:35:26.6704122Z PASS 390 full draft-saijo-yagedani
+2027-01-02T02:35:29.8204425Z PASS 390 full draft-saijo-ema
+2027-01-02T02:35:33.9702004Z PASS 390 full draft-saijo-hyotan
+2027-01-02T02:35:37.4036991Z PASS 390 full draft-kumakogen-nue
+2027-01-02T02:35:41.2538217Z PASS 390 full draft-tobe-omori-oni
+2027-01-02T02:35:44.3861728Z PASS 390 full draft-ehime-headless-horse
+2027-01-02T02:35:48.5359854Z PASS 390 full draft-ehime-nureonago
+2027-01-02T02:35:51.9704988Z PASS 390 full draft-ainan-notsugo
+2027-01-02T02:35:54.7229160Z PASS navigation full 390
+2027-01-02T02:35:54.7235388Z PASS zero page or resource errors
+
+job 164861391745
+2027-01-02T02:34:14.6879293Z PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+2027-01-02T02:34:14.6880026Z PASS reject published
+2027-01-02T02:34:14.6880363Z PASS reject coordinate
+2027-01-02T02:34:14.6880665Z PASS reject story
+2027-01-02T02:34:14.6881011Z PASS reject held
+2027-01-02T02:34:14.6881324Z PASS reject source
+2027-01-02T02:34:14.6881637Z PASS reject image
+2027-01-02T02:34:18.5345726Z PASS 390 reduce uwajima_ushioni_cluster
+2027-01-02T02:34:19.0181987Z PASS 390 reduce matsuyama_tanuki_cluster
+2027-01-02T02:34:19.5339638Z PASS 390 reduce iyo_basan_cluster
+2027-01-02T02:34:20.0338874Z PASS 390 reduce ishizuchi_tengu_cluster
+2027-01-02T02:34:20.5501617Z PASS 390 reduce dogo_myth_cluster
+2027-01-02T02:34:21.0502949Z PASS 390 reduce ishiteji_emon_saburo_cluster
+2027-01-02T02:34:21.5503314Z PASS 390 reduce uwakai_sea_mystery_cluster
+2027-01-02T02:34:22.0499853Z PASS 390 reduce kihoku_oni_cluster
+2027-01-02T02:34:22.5499318Z PASS 390 reduce yosuzume
+2027-01-02T02:34:23.0499424Z PASS 390 reduce nobiagari
+2027-01-02T02:34:23.5496216Z PASS 390 reduce kane_no_kami_no_hi
+2027-01-02T02:34:24.0499707Z PASS 390 reduce pilot-seiyo-enko-komainu
+2027-01-02T02:34:24.5502765Z PASS 390 reduce pilot-kumakogen-yamanba
+2027-01-02T02:34:25.0338193Z PASS 390 reduce pilot-tobe-donko
+2027-01-02T02:34:25.5327673Z PASS 390 reduce pilot-masaki-takihime
+2027-01-02T02:34:26.0164381Z PASS 390 reduce draft-matsuyama-yugafuchi
+2027-01-02T02:34:26.5163026Z PASS 390 reduce draft-imabari-taizakihana
+2027-01-02T02:34:26.9997624Z PASS 390 reduce draft-niihama-kojoro
+2027-01-02T02:34:27.4995442Z PASS 390 reduce draft-saijo-kizaemon
+2027-01-02T02:34:27.9996983Z PASS 390 reduce draft-saijo-ikigi
+2027-01-02T02:34:28.4994495Z PASS 390 reduce draft-saijo-yagedani
+2027-01-02T02:34:28.9660685Z PASS 390 reduce draft-saijo-ema
+2027-01-02T02:34:29.4663616Z PASS 390 reduce draft-saijo-hyotan
+2027-01-02T02:34:29.9332199Z PASS 390 reduce draft-kumakogen-nue
+2027-01-02T02:34:30.4326696Z PASS 390 reduce draft-tobe-omori-oni
+2027-01-02T02:34:30.8993480Z PASS 390 reduce draft-ehime-headless-horse
+2027-01-02T02:34:31.3990328Z PASS 390 reduce draft-ehime-nureonago
+2027-01-02T02:34:31.8656412Z PASS 390 reduce draft-ainan-notsugo
+2027-01-02T02:34:34.6724832Z PASS navigation reduce 390
+2027-01-02T02:34:34.6729930Z PASS zero page or resource errors
+
+job 164861391848
+2027-01-02T02:34:05.8276297Z PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+2027-01-02T02:34:05.8276635Z PASS reject published
+2027-01-02T02:34:05.8276791Z PASS reject coordinate
+2027-01-02T02:34:05.8276942Z PASS reject story
+2027-01-02T02:34:05.8277083Z PASS reject held
+2027-01-02T02:34:05.8277218Z PASS reject source
+2027-01-02T02:34:05.8277352Z PASS reject image
+2027-01-02T02:34:09.9285127Z PASS 1280 reduce uwajima_ushioni_cluster
+2027-01-02T02:34:10.2452568Z PASS 1280 reduce matsuyama_tanuki_cluster
+2027-01-02T02:34:10.5609642Z PASS 1280 reduce iyo_basan_cluster
+2027-01-02T02:34:10.8942300Z PASS 1280 reduce ishizuchi_tengu_cluster
+2027-01-02T02:34:11.2110330Z PASS 1280 reduce dogo_myth_cluster
+2027-01-02T02:34:11.5276737Z PASS 1280 reduce ishiteji_emon_saburo_cluster
+2027-01-02T02:34:11.8439328Z PASS 1280 reduce uwakai_sea_mystery_cluster
+2027-01-02T02:34:12.1440008Z PASS 1280 reduce kihoku_oni_cluster
+2027-01-02T02:34:12.4626188Z PASS 1280 reduce yosuzume
+2027-01-02T02:34:12.7606226Z PASS 1280 reduce nobiagari
+2027-01-02T02:34:13.0602944Z PASS 1280 reduce kane_no_kami_no_hi
+2027-01-02T02:34:13.4108869Z PASS 1280 reduce pilot-seiyo-enko-komainu
+2027-01-02T02:34:13.7266983Z PASS 1280 reduce pilot-kumakogen-yamanba
+2027-01-02T02:34:14.0264618Z PASS 1280 reduce pilot-tobe-donko
+2027-01-02T02:34:14.3269657Z PASS 1280 reduce pilot-masaki-takihime
+2027-01-02T02:34:14.6268253Z PASS 1280 reduce draft-matsuyama-yugafuchi
+2027-01-02T02:34:14.9265607Z PASS 1280 reduce draft-imabari-taizakihana
+2027-01-02T02:34:15.2433950Z PASS 1280 reduce draft-niihama-kojoro
+2027-01-02T02:34:15.5613105Z PASS 1280 reduce draft-saijo-kizaemon
+2027-01-02T02:34:15.8765513Z PASS 1280 reduce draft-saijo-ikigi
+2027-01-02T02:34:16.1764022Z PASS 1280 reduce draft-saijo-yagedani
+2027-01-02T02:34:16.4764967Z PASS 1280 reduce draft-saijo-ema
+2027-01-02T02:34:16.7764936Z PASS 1280 reduce draft-saijo-hyotan
+2027-01-02T02:34:17.0933011Z PASS 1280 reduce draft-kumakogen-nue
+2027-01-02T02:34:17.3930516Z PASS 1280 reduce draft-tobe-omori-oni
+2027-01-02T02:34:17.7097775Z PASS 1280 reduce draft-ehime-headless-horse
+2027-01-02T02:34:18.0265363Z PASS 1280 reduce draft-ehime-nureonago
+2027-01-02T02:34:18.3263808Z PASS 1280 reduce draft-ainan-notsugo
+2027-01-02T02:34:20.4206005Z PASS navigation reduce 1280
+2027-01-02T02:34:20.4206668Z PASS zero page or resource errors

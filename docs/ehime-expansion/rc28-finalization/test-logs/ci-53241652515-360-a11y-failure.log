@@ -1,0 +1,21 @@
+2027-01-02T03:24:47.7370909Z PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+2027-01-02T03:24:47.7371668Z PASS reject published
+2027-01-02T03:24:47.7372106Z PASS reject coordinate
+2027-01-02T03:24:47.7372484Z PASS reject story
+2027-01-02T03:24:47.7372820Z PASS reject held
+2027-01-02T03:24:47.7373173Z PASS reject source
+2027-01-02T03:24:47.7373528Z PASS reject image
+2027-01-02T03:24:47.7374160Z PASS animation IDs, headings, profiles, rights inventory
+2027-01-02T03:24:47.7374755Z PASS reject animation missing
+2027-01-02T03:24:47.7375254Z PASS reject animation duplicate
+2027-01-02T03:24:47.7375755Z PASS reject animation wrong_heading
+2027-01-02T03:24:47.7376277Z PASS reject animation unknown_profile
+2027-01-02T03:24:47.7376808Z PASS reject animation bad_atmosphere
+2027-01-02T03:24:47.7377318Z PASS reject animation rights_approved
+2027-01-02T03:24:52.1571017Z AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+2027-01-02T03:24:52.1571892Z 'idle' !== 'playing'
+2027-01-02T03:24:52.1573267Z     at inspectAccessibility (file:///home/runner/work/yokaizukan/yokaizukan/docs/ehime-expansion/rc28-finalization/browser-check.mjs:142:9)
+2027-01-02T03:24:52.1577014Z   actual: 'idle',
+2027-01-02T03:24:52.1577420Z   expected: 'playing',
+2027-01-02T03:24:52.1753217Z ##[error]Process completed with exit code 1.
+2027-01-02T03:24:53.6520081Z Artifact download URL: https://github.com/ryotamatsuki/yokaizukan/actions/runs/53241652515/artifacts/18442547578

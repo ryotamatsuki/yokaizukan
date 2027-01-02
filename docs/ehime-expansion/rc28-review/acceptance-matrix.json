@@ -1,0 +1,150 @@
+{
+  "scope": "28 interim review candidate, not phase0 closure",
+  "asOf": "2026-12-31",
+  "metrics": [
+    {
+      "metric": "新規候補原稿",
+      "numerator": 17,
+      "denominator": 17,
+      "status": "達成",
+      "evidence": "articles.json",
+      "scope": "制作原稿の存在のみ"
+    },
+    {
+      "metric": "本文根拠登録",
+      "numerator": 79,
+      "denominator": 79,
+      "status": "達成",
+      "scope": "抽出済み台帳内の構造的結合のみ、全主張抽出と意味確認は未確認",
+      "evidence": "claim-audit.json"
+    },
+    {
+      "metric": "新規利用要素の審査準備",
+      "numerator": 136,
+      "denominator": 136,
+      "status": "達成",
+      "scope": "資料・版・ハッシュ・残存事項の整備のみ",
+      "evidence": "rights-audit.json"
+    },
+    {
+      "metric": "原版と配信候補の実デコード",
+      "numerator": 34,
+      "denominator": 34,
+      "status": "達成",
+      "evidence": "test-logs/editorial-structural.log"
+    },
+    {
+      "metric": "配信画像サイズ",
+      "numerator": 17,
+      "denominator": 17,
+      "status": "達成",
+      "evidence": "image-manifest.json"
+    },
+    {
+      "metric": "審査用データ改変拒否",
+      "numerator": 12,
+      "denominator": 12,
+      "status": "達成",
+      "evidence": "test-logs/editorial-structural.log"
+    },
+    {
+      "metric": "権利組合せ",
+      "numerator": 594,
+      "denominator": 594,
+      "status": "達成",
+      "evidence": "test-logs/static.log",
+      "scope": "（旧査読対象版での実測。改訂後の最新HEADを保証しない）"
+    },
+    {
+      "metric": "既存結合負例",
+      "numerator": 55,
+      "denominator": 55,
+      "status": "達成",
+      "evidence": "test-logs/prototype.log",
+      "scope": "（旧査読対象版での実測。改訂後の最新HEADを保証しない）"
+    },
+    {
+      "metric": "合成署名負例",
+      "numerator": 13,
+      "denominator": 13,
+      "status": "達成",
+      "evidence": "test-logs/prototype.log",
+      "scope": "（旧査読対象版での実測。改訂後の最新HEADを保証しない）"
+    },
+    {
+      "metric": "28合成モード拒否",
+      "numerator": 9,
+      "denominator": 9,
+      "status": "達成",
+      "evidence": "test-logs/prototype.log",
+      "scope": "（旧査読対象版での実測。改訂後の最新HEADを保証しない）"
+    },
+    {
+      "metric": "既存ブラウザ試験",
+      "numerator": 38,
+      "denominator": 38,
+      "status": "達成",
+      "scope": "代替Chromium、既存配信版及び未承認注入（旧査読対象版での実測。改訂後の最新HEADを保証しない）",
+      "evidence": "test-logs/browser.log"
+    },
+    {
+      "metric": "地理基盤Hard Gate",
+      "numerator": 20,
+      "denominator": 20,
+      "status": "達成",
+      "evidence": "test-logs/static.log",
+      "scope": "（旧査読対象版での実測。改訂後の最新HEADを保証しない）"
+    },
+    {
+      "metric": "独立した記事・根拠承認",
+      "numerator": 0,
+      "denominator": 17,
+      "status": "未達",
+      "external": true
+    },
+    {
+      "metric": "独立した権利承認",
+      "numerator": 0,
+      "denominator": 136,
+      "status": "未達",
+      "external": true
+    },
+    {
+      "metric": "独立した位置確認",
+      "numerator": 0,
+      "denominator": 17,
+      "status": "未達",
+      "external": true
+    },
+    {
+      "metric": "GitHub Actions最新HEAD",
+      "numerator": null,
+      "denominator": null,
+      "status": "未確認",
+      "external": true
+    },
+    {
+      "metric": "実28件の統合後回帰",
+      "numerator": null,
+      "denominator": null,
+      "status": "未確認",
+      "reason": "未承認のため統合せず"
+    },
+    {
+      "metric": "M0.5正式承認",
+      "numerator": 0,
+      "denominator": 1,
+      "status": "未達",
+      "external": true
+    },
+    {
+      "metric": "改稿版の児童向け編集品質（K15）",
+      "numerator": null,
+      "denominator": 17,
+      "status": "未確認",
+      "external": true,
+      "reason": "旧版5/17。全17改稿後の独立再評価待ち"
+    }
+  ],
+  "releaseAllowed": false
+}

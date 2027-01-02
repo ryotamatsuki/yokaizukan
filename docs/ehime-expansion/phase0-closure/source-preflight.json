@@ -1,0 +1,1468 @@
+{
+  "date": "2026-12-31",
+  "role": "制作担当・独立審査でない",
+  "bindings": {
+    "pilot-drafts.md": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+    "priority-drafts.md": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+    "pilot-ledger.json": "e0d24e5c5662945b38c2fbc446daafcedb86274ae6124c6d534549de83b83635",
+    "priority-draft-ledger.json": "b028acfa6fae6965cbe5b8dcbc585b6c906be132273692fd76cddea4194f9410",
+    "rc2-final/claim-audit.json": "3aaf7f972234cd68131df392e6198a622d557797e0f6ec63c93a62db92ff269b",
+    "rc2-final/rights-audit.json": "483649f4275861328b466de4ffdbc6e084784397feca580f7f14c5c583501f99"
+  },
+  "counts": {
+    "text_or_visual_observed": 63,
+    "index_only": 9,
+    "limitation": 3
+  },
+  "claims": [
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-1",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "若宮神社に河童形の石像があると市文化財解説が記録する。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "observation": "online_body",
+          "locator": "市指定 河童の狛犬：本文（所在地・指定年月日・恩返し・呼称）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-2",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "市文化財解説の指定年月日は1974年10月1日。指定当時の主体は未確認。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "observation": "online_body",
+          "locator": "市指定 河童の狛犬：本文（所在地・指定年月日・恩返し・呼称）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-3",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "市文化財解説は河童が祭神に恩を返す伝承と石像を結びつけて紹介する。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "observation": "online_body",
+          "locator": "市指定 河童の狛犬：本文（所在地・指定年月日・恩返し・呼称）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-4",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "市文化財解説は高山の人々が石像をエンコ様と呼ぶと説明する。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-seiyo-enko-komainu",
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "observation": "online_body",
+          "locator": "市指定 河童の狛犬：本文（所在地・指定年月日・恩返し・呼称）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-5",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "文化遺産オンラインの所蔵品解説は、若宮神社の原資料が1881年に製作・寄進されたと伝える。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-seiyo-enko-komainu-cultural-heritage",
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "observation": "online_body",
+          "locator": "文化遺産オンライン：所蔵品解説（複製・原資料・1881年・造形）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-6",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "同解説では鯛を抱える河童形の石像を紹介している。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-seiyo-enko-komainu-cultural-heritage",
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "observation": "online_body",
+          "locator": "文化遺産オンライン：所蔵品解説（複製・原資料・1881年・造形）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu-claim-7",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "statement": "文化遺産オンラインの展示資料は若宮神社の石像そのものではなく複製である。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-seiyo-enko-komainu-cultural-heritage",
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "observation": "online_body",
+          "locator": "文化遺産オンライン：所蔵品解説（複製・原資料・1881年・造形）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-claim-1",
+      "articleId": "pilot-kumakogen-yamanba",
+      "statement": "旧美川村高山の山姥と正月の餅の風習を県史が記録する。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-kumakogen-yamanba",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "observation": "online_body",
+          "locator": "県史・山姥の節、事例15（旧美川村高山、正月三日間）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-kumakogen-yamanba-claim-2",
+      "articleId": "pilot-kumakogen-yamanba",
+      "statement": "県史事例15は旧美川村高山の正月三日間の餅断ちに触れている。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-kumakogen-yamanba",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "observation": "online_body",
+          "locator": "県史・山姥の節、事例15（旧美川村高山、正月三日間）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-tobe-donko-claim-1",
+      "articleId": "pilot-tobe-donko",
+      "statement": "県史は砥部町田ノ浦の池に関するドンコの伝承を収録する。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-tobe-donko",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・田ノ浦のドンコの段落。異なる記録を区別",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-tobe-donko-claim-2",
+      "articleId": "pilot-tobe-donko",
+      "statement": "伝承でドンコが人の言葉を発する。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-tobe-donko",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・田ノ浦のドンコの段落。異なる記録を区別",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-tobe-donko-claim-3",
+      "articleId": "pilot-tobe-donko",
+      "statement": "伝承の池の現代名称や現況・生物種の同定は未完了。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-tobe-donko",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・田ノ浦のドンコの段落。異なる記録を区別",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "limitation",
+      "limitation": "現代の池名・現況・生物種の同定なし",
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-1",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "日文研の個別カードは旧日吉地域の川辺の岩と狸の伝承を収録する。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-kihoku-tanukiiwa",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "observation": "index_only",
+          "locator": "カードID 0200072の検索表示。直接再取得失敗、原誌16号31頁未読",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "index_only",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-2",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "日文研カードの検索表示に日吉小学校6年生の話者情報が示される。採集方法と実体験かどうかは未確認。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-kihoku-tanukiiwa",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "observation": "index_only",
+          "locator": "カードID 0200072の検索表示。直接再取得失敗、原誌16号31頁未読",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "index_only",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-3",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "岩の現在位置と原誌本文は未確認。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-kihoku-tanukiiwa",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "observation": "index_only",
+          "locator": "カードID 0200072の検索表示。直接再取得失敗、原誌16号31頁未読",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "limitation",
+      "limitation": "原誌と現位置の確認なし",
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-4",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "日文研のカードには父野川の板巻橋付近の岩が記される。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-kihoku-tanukiiwa",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "observation": "index_only",
+          "locator": "カードID 0200072の検索表示。直接再取得失敗、原誌16号31頁未読",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "index_only",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-kihoku-tanukiiwa-claim-5",
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "statement": "カードでは夜の道で進む方向を惑わす狸の話が示される。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-kihoku-tanukiiwa",
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "observation": "index_only",
+          "locator": "カードID 0200072の検索表示。直接再取得失敗、原誌16号31頁未読",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "index_only",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-1",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "松前町は四ツ黒大権現と瀧姫の伝説を結びつけて紹介する。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-masaki-takihime",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "observation": "online_body",
+          "locator": "四ツ黒大権現本文（渡航、おたた）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-2",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "町の解説はおたたの名称・生活文化との由来伝承を紹介する。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-masaki-takihime",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "observation": "online_body",
+          "locator": "四ツ黒大権現本文（渡航、おたた）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-3",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "姫の実在や語源が独立の史料で確認されたわけではない。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-masaki-takihime",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "observation": "online_body",
+          "locator": "四ツ黒大権現本文（渡航、おたた）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "limitation",
+      "limitation": "実在と語源の独立史料確認なし",
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-4",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "松前町の瀧姫伝説の個別頁には流刑の説明がある。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-masaki-takihime-town-variant",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "observation": "online_body",
+          "locator": "瀧姫伝説本文（流刑）。別系統と混同しない",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "pilot-masaki-takihime-claim-5",
+      "articleId": "pilot-masaki-takihime",
+      "statement": "町の四ツ黒大権現の解説に阿波への渡航の説明がある。流刑と同じ経緯を指すかは未確定。",
+      "draftSha256": "b7f916c4d93e43c59eefbd6937dfab65ca694cf35c46e554c32dc026f4d394c7",
+      "evidence": [
+        {
+          "id": "source-masaki-takihime",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "observation": "online_body",
+          "locator": "四ツ黒大権現本文（渡航、おたた）",
+          "originalEditionVerified": false
+        },
+        {
+          "id": "source-masaki-takihime-town-variant",
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+          "observation": "online_body",
+          "locator": "瀧姫伝説本文（流刑）。別系統と混同しない",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-claim-1",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "松山市の石手川上流の淵である。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "observation": "online_body",
+          "locator": "観光案内：紹介本文・備考（通行禁止記述）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-claim-2",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "人に化ける大蛇の伝承が紹介される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "observation": "online_body",
+          "locator": "観光案内：紹介本文・備考（通行禁止記述）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rc2-claim-1",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "観光案内の備考に一部通行禁止の記載がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "observation": "online_body",
+          "locator": "観光案内：紹介本文・備考（通行禁止記述）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rc2-claim-2",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "観光案内は奥道後の渓谷・花こう岩の岩場を説明する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-matsuyama-yugafuchi-1",
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "observation": "online_body",
+          "locator": "観光案内：紹介本文・備考（通行禁止記述）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-imabari-taizakihana-claim-1",
+      "articleId": "draft-imabari-taizakihana",
+      "statement": "旧宮窪町の鯛崎鼻に関する記録がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-imabari-taizakihana-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・鯛崎鼻の石地蔵の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-imabari-taizakihana-claim-2",
+      "articleId": "draft-imabari-taizakihana",
+      "statement": "石地蔵と鯨の感謝を結びつける伝承がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-imabari-taizakihana-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・鯛崎鼻の石地蔵の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-niihama-kojoro-claim-1",
+      "articleId": "draft-niihama-kojoro",
+      "statement": "新居浜の一宮神社に関する小女郎狸の伝承がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-niihama-kojoro-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・小女郎狸の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-niihama-kojoro-claim-2",
+      "articleId": "draft-niihama-kojoro",
+      "statement": "一番楠と祠について県公式観光案内が紹介する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-niihama-kojoro-2",
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "observation": "online_body",
+          "locator": "観光案内・一宮神社、一番楠と祠の紹介",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-kizaemon-claim-1",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "旧東予市周辺の狸伝承に喜左衛門という名前が出る。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-kizaemon-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・喜左衛門、旧東予市北条、屋島の狸",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-kizaemon-claim-2",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "他地域の狸との競い合いを県史が記録する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-kizaemon-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・喜左衛門、旧東予市北条、屋島の狸",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-kizaemon-rc2-claim-1",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "県史では旧東予市北条の喜左衛門狸と屋島の狸との競争を記録する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-kizaemon-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・喜左衛門、旧東予市北条、屋島の狸",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-kizaemon-rc2-claim-2",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "西条市の民話は大喜味神社と喜左衛門狸を関連づける。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-kizaemon-2",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "observation": "online_body",
+          "locator": "市民話・大喜味神社と喜左衛門の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-1",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "丹原の地蔵に関する民話を市が掲載する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-ikigi-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "observation": "online_body",
+          "locator": "市民話・生木のお地蔵さん本文：楠",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-2",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "弘法大師と、仕事を妨げる天邪鬼が紹介される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-ikigi-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "observation": "online_body",
+          "locator": "市民話・生木のお地蔵さん本文：楠",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-3",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "西条市の地域資料では、四尾山の麓にある正善寺の本尊として生木地蔵を紹介している。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-ikigi-2",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "observation": "pdf_visual",
+          "locator": "PDF第5頁（印刷80頁）第10項：紙面画像で楠と読める。前回の檜は誤読",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-4",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "耳欠け地蔵という別称が西条市の地域資料に記載される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-ikigi-2",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "observation": "pdf_visual",
+          "locator": "PDF第5頁（印刷80頁）第10項：紙面画像で楠と読める。前回の檜は誤読",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-ikigi-rc2-claim-1",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "市民話では楠と記される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-ikigi-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "observation": "online_body",
+          "locator": "市民話・生木のお地蔵さん本文：楠",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-ikigi-rc2-claim-2",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "市の地域資料PDF第5頁（印刷頁80）の伝承では、大師が休んだ木を楠と記す。実物の材質は未確認。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-ikigi-2",
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "observation": "pdf_visual",
+          "locator": "PDF第5頁（印刷80頁）第10項：紙面画像で楠と読める。前回の檜は誤読",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-yagedani-claim-1",
+      "articleId": "draft-saijo-yagedani",
+      "statement": "峯と千原を結ぶ道に関する化け猫の話。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-yagedani-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "observation": "online_body",
+          "locator": "市民話・峯と千原、茶釜のふたの段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-yagedani-claim-2",
+      "articleId": "draft-saijo-yagedani",
+      "statement": "身近な道具のモチーフが含まれる。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-yagedani-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "observation": "online_body",
+          "locator": "市民話・峯と千原、茶釜のふたの段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-yagedani-rc2-claim-1",
+      "articleId": "draft-saijo-yagedani",
+      "statement": "市民話で茶釜のふたが怪異に関わる道具として登場する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-yagedani-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "observation": "online_body",
+          "locator": "市民話・峯と千原、茶釜のふたの段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-ema-claim-1",
+      "articleId": "draft-saijo-ema",
+      "statement": "桑村に関する絵馬の伝承を市が掲載する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-ema-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "observation": "online_body",
+          "locator": "市民話・桑村の畑、絵馬堂の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-ema-claim-2",
+      "articleId": "draft-saijo-ema",
+      "statement": "絵に描かれた馬の話を記録する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-ema-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "observation": "online_body",
+          "locator": "市民話・桑村の畑、絵馬堂の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-ema-rc2-claim-1",
+      "articleId": "draft-saijo-ema",
+      "statement": "市民話は桑村の畑と絵馬堂を結びつける。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-ema-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "observation": "online_body",
+          "locator": "市民話・桑村の畑、絵馬堂の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-hyotan-claim-1",
+      "articleId": "draft-saijo-hyotan",
+      "statement": "国安のひょうたん池に関する伝承を市が掲載する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "observation": "online_body",
+          "locator": "市民話・ひょうたん池、大蛙・大蛇・用水の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-hyotan-claim-2",
+      "articleId": "draft-saijo-hyotan",
+      "statement": "大蛙・大蛇が登場する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "observation": "online_body",
+          "locator": "市民話・ひょうたん池、大蛙・大蛇・用水の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-hyotan-claim-3",
+      "articleId": "draft-saijo-hyotan",
+      "statement": "農業用水をめぐる話が含まれる。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "observation": "online_body",
+          "locator": "市民話・ひょうたん池、大蛙・大蛇・用水の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-saijo-hyotan-rc2-claim-1",
+      "articleId": "draft-saijo-hyotan",
+      "statement": "市民話は大蛙を池の主、大蛇を森の怪異として区別し、稲作の水をめぐる記録を掲載する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-saijo-hyotan-1",
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "observation": "online_body",
+          "locator": "市民話・ひょうたん池、大蛙・大蛇・用水の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-kumakogen-nue-claim-1",
+      "articleId": "draft-kumakogen-nue",
+      "statement": "久万高原町沢渡の池である。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "observation": "online_body",
+          "locator": "観光案内・鵺の造形と京都との関係の伝承",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-kumakogen-nue-claim-2",
+      "articleId": "draft-kumakogen-nue",
+      "statement": "複数の動物の特徴をもつ鵺の伝承を紹介する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "observation": "online_body",
+          "locator": "観光案内・鵺の造形と京都との関係の伝承",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-kumakogen-nue-claim-3",
+      "articleId": "draft-kumakogen-nue",
+      "statement": "京都の鵺との関係を伝承として紹介する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "observation": "online_body",
+          "locator": "観光案内・鵺の造形と京都との関係の伝承",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-kumakogen-nue-rc2-claim-1",
+      "articleId": "draft-kumakogen-nue",
+      "statement": "県観光案内では鵺の手足をトラに似たものとして説明する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-kumakogen-nue-1",
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "observation": "online_body",
+          "locator": "観光案内・鵺の造形と京都との関係の伝承",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-1",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "県史は大森彦七について紹介する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-tobe-omori-oni-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "observation": "online_body",
+          "locator": "県史・大森彦七の段落、太平記巻23と芸能",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-2",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "太平記巻23と芸能の関係が記述される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-tobe-omori-oni-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "observation": "online_body",
+          "locator": "県史・大森彦七の段落、太平記巻23と芸能",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-3",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "砥部町の案内資料は重地地区の鬼女伝承と魔住ヶ窪の地蔵堂を紹介する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-tobe-omori-oni-2",
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "observation": "index_only",
+          "locator": "陶街道第4番。検索表示のみ、今回PDF直接再取得失敗。重地/重光・猟楽/猿楽は原表示再照合",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "index_only",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-4",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "同案内資料には所在地として砥部町重光465が記される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-tobe-omori-oni-2",
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "observation": "index_only",
+          "locator": "陶街道第4番。検索表示のみ、今回PDF直接再取得失敗。重地/重光・猟楽/猿楽は原表示再照合",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "index_only",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-5",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "同案内資料では鬼女をめぐる複数の伝承が紹介される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-tobe-omori-oni-2",
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "observation": "index_only",
+          "locator": "陶街道第4番。検索表示のみ、今回PDF直接再取得失敗。重地/重光・猟楽/猿楽は原表示再照合",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "index_only",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-tobe-omori-oni-rc2-claim-1",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "砥部町の陶街道資料第4番は猟楽への往路と帰路の異伝を別々に載せる。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-tobe-omori-oni-2",
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "observation": "index_only",
+          "locator": "陶街道第4番。検索表示のみ、今回PDF直接再取得失敗。重地/重光・猟楽/猿楽は原表示再照合",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "index_only",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-tobe-omori-oni-rc2-claim-2",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "同資料は地蔵堂の建立を供養と結びつけ、鬼女の正体にも異なる説明を載せる。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-tobe-omori-oni-2",
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "observation": "index_only",
+          "locator": "陶街道第4番。検索表示のみ、今回PDF直接再取得失敗。重地/重光・猟楽/猿楽は原表示再照合",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "index_only",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-headless-horse-claim-1",
+      "articleId": "draft-ehime-headless-horse",
+      "statement": "御幸寺山近くの首なし馬の県史記録がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-headless-horse-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・御幸寺山、大洲春賀の例と異説の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-headless-horse-claim-2",
+      "articleId": "draft-ehime-headless-horse",
+      "statement": "大洲春賀の例が県史に収録される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-headless-horse-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・御幸寺山、大洲春賀の例と異説の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-headless-horse-rc2-claim-1",
+      "articleId": "draft-ehime-headless-horse",
+      "statement": "県史の春賀の段落では馬の通路について異説が記載される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-headless-horse-1",
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "observation": "online_body",
+          "locator": "県史・御幸寺山、大洲春賀の例と異説の段落",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-nureonago-claim-1",
+      "articleId": "draft-ehime-nureonago",
+      "statement": "県史は南予に濡れ女子の伝承を記録する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・ヌレオナゴ節（冨野川、大洲、鬼北、三間、旧御荘・城辺）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-nureonago-claim-2",
+      "articleId": "draft-ehime-nureonago",
+      "statement": "旧野村町冨野川で洗濯する女性の話を紹介する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・ヌレオナゴ節（冨野川、大洲、鬼北、三間、旧御荘・城辺）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-nureonago-claim-3",
+      "articleId": "draft-ehime-nureonago",
+      "statement": "複数地域の例がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・ヌレオナゴ節（冨野川、大洲、鬼北、三間、旧御荘・城辺）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-nureonago-rc2-claim-1",
+      "articleId": "draft-ehime-nureonago",
+      "statement": "県史ヌレオナゴ節には大洲踊庭、旧広見町・三間町、旧御荘町・城辺町桜岡の記録がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-nureonago-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・ヌレオナゴ節（冨野川、大洲、鬼北、三間、旧御荘・城辺）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-azukiarai-claim-1",
+      "articleId": "draft-ehime-azukiarai",
+      "statement": "県史は小豆を洗う音の怪異を記す。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-azukiarai-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・小豆洗い節（広見と丹原の別例）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-azukiarai-claim-2",
+      "articleId": "draft-ehime-azukiarai",
+      "statement": "旧広見町・丹原町に関する記録がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-azukiarai-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・小豆洗い節（広見と丹原の別例）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ehime-azukiarai-rc2-claim-1",
+      "articleId": "draft-ehime-azukiarai",
+      "statement": "広見の例は炊事場、丹原の例は雨夜の道で音が聞こえると記録する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ehime-azukiarai-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・小豆洗い節（広見と丹原の別例）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ainan-notsugo-claim-1",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "県史にノツゴの名が記録される。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・ノツゴ節（油袋、平碆、松山地方の祭）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ainan-notsugo-claim-2",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "旧内海村油袋・平碆の記録がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・ノツゴ節（油袋、平碆、松山地方の祭）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ainan-notsugo-rc2-claim-1",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "旧内海村油袋の記録は歩行・履物、平碆の記録は船の操作の怪異に関係する。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・ノツゴ節（油袋、平碆、松山地方の祭）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    },
+    {
+      "id": "draft-ainan-notsugo-rc2-claim-2",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "同節末尾には松山地方の牛に関わるノツゴ祭の記録がある。",
+      "draftSha256": "c8e759f3128a09b4e7ccb783dbae79d24bf8aed983540c1c670e4df47724c5be",
+      "evidence": [
+        {
+          "id": "source-ainan-notsugo-1",
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "observation": "online_body",
+          "locator": "県史・ノツゴ節（油袋、平碆、松山地方の祭）",
+          "originalEditionVerified": false
+        }
+      ],
+      "status": "text_or_visual_observed",
+      "limitation": null,
+      "semanticReview": "pending",
+      "independentReview": "pending"
+    }
+  ],
+  "additionalResearch": [
+    {
+      "article": "P05",
+      "url": "https://www.town.masaki.ehime.jp/uploaded/attachment/19233.pdf#page=58",
+      "observation": "印刷50頁の抽出本文に大念寺蔵の記念文の記載。紙面画像取得失敗。原文現物未確認、年次差を合成しない。"
+    },
+    {
+      "article": "P15",
+      "url": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechonoshokai/7/3859.html",
+      "observation": "町の文化財情報の追加調査入口。元の陶街道資料・異伝の全文確認を代替しない。"
+    },
+    {
+      "article": "P15",
+      "url": "https://www.town.tobe.ehime.jp/material/files/group/16/23336.pdf#page=53",
+      "observation": "検索表示で重光・猿楽を確認。陶街道資料の表記と原表示対照が必要。"
+    }
+  ]
+}

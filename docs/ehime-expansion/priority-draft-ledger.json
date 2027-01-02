@@ -1,0 +1,3566 @@
+{
+  "candidates": [
+    {
+      "id": "matsuyama-yugafuchi",
+      "title": "湧ヶ淵の蛇伝承",
+      "municipalityCodes": [
+        "38201"
+      ],
+      "municipality": "松山市",
+      "historicalPlace": "湧ヶ淵",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime"
+      ],
+      "sourceHints": [
+        "https://www.iyokannet.jp/spot/4249"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "locator": "湧ヶ淵の個別解説",
+          "observation": "石手川上流の大蛇伝承。通行規制あり。日文研0700483は検索で見つけたが本文取得失敗。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "imabari-taizakihana",
+      "title": "鯛崎鼻の地蔵と鯨",
+      "municipalityCodes": [
+        "38202"
+      ],
+      "municipality": "今治市",
+      "historicalPlace": "旧宮窪町鯛崎鼻",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "宮窪町郷土資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "鯨の礼参り記録",
+          "observation": "旧宮窪町の鯨と地蔵の伝承。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "locator": "文化振興課・鯛崎島の地蔵",
+          "observation": "現代アニメとは権利を分離。地蔵と民話の場所を確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "niihama-kojoro",
+      "title": "小女郎狸",
+      "municipalityCodes": [
+        "38205"
+      ],
+      "municipality": "新居浜市",
+      "historicalPlace": "一宮神社",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://life.city.niihama.ehime.jp/blog/3478/"
+      ],
+      "sourceHints": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki",
+          "inugami_gyobu"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "saijo-kizaemon"
+        ],
+        "note": "松山の講談とは別の新居浜の祭祀・個別伝承。ただし狸テーマ関連。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説",
+          "observation": "一宮神社の小女郎狸の個別説明。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "locator": "一宮神社",
+          "observation": "一番楠と祠、所在地の裏付け。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-kizaemon",
+      "title": "喜左衛門狸",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "大喜味神社",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html"
+      ],
+      "sourceHints": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "niihama-kojoro"
+        ],
+        "note": "西条の固有祭祀・個別記録、松山騒動とは別記事候補。小女郎との関係を統合判断。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説",
+          "observation": "旧東予市の祠と長福寺に結びつく記録。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "locator": "喜左衛門狸",
+          "observation": "西条市による個別伝承の現代再話。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-ikigi",
+      "title": "生木地蔵と天邪鬼",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "丹原・四尾山麓 生木山正善寺",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+        "https://j-folklore.com/ronko/theme/oni/zenkoku"
+      ],
+      "sourceHints": [
+        "日本伝説大系 第12巻",
+        "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+        "福田晃編『日本伝説大系 第12巻 四国編』みずうみ書房1982.9、NDL書誌ID 000001580464／請求記号 KG745-137。原文未読、論考が引く今井の事例は独立閲覧待ち。",
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I000001580464"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "kobodaishi_legend",
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishiteji_emon_saburo_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "kobodaishi_legend",
+          "emon_saburo"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "同じ弘法大師を主題とするが地蔵・天邪鬼の別伝承。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "locator": "生木のお地蔵さん",
+          "observation": "丹原の地蔵と天邪鬼に関する民話。衛門三郎とは筋・対象地が異なる候補。現物確認待ち。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "locator": "PDF 5頁「10 おしぶの森（生木地蔵）」",
+          "observation": "正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。地域資料PDF第5頁（印刷頁80）の紙面を再確認し、市民話ページと同じく楠と読める。伝承内の木であり、実物の材を断定しない。情報の共通原資料は未調査。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-yagedani",
+      "title": "ヤゲ谷の化け猫",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "峯〜千原",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html"
+      ],
+      "sourceHints": [
+        "市公式個別ページ・旧町村誌"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "locator": "ヤゲ谷の化猫退治",
+          "observation": "峯と千原の間の猫伝承。現代再話の全文は使用しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-ema",
+      "title": "桑村の絵馬伝説",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "桑村",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html"
+      ],
+      "sourceHints": [
+        "市公式個別ページ"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "locator": "手綱を付けられた絵馬",
+          "observation": "桑村の絵馬と馬に関する伝承。原物・所在地・年代を未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-hyotan",
+      "title": "ひょうたん池の伝承",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "国安",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html"
+      ],
+      "sourceHints": [
+        "旧町村誌"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "locator": "ひょうたん池の伝説",
+          "observation": "国安の池と大蛙・大蛇、水の重要性に関する伝承。現代の位置・塚の現存は未検証。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "kumakogen-nue",
+      "title": "赤蔵ヶ池の鵺",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "municipality": "久万高原町",
+      "historicalPlace": "赤蔵ヶ池",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://shikoku-tourism.com/spot/12888"
+      ],
+      "sourceHints": [
+        "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1830128"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "locator": "赤蔵ヶ池",
+          "observation": "鵺伝承と沢渡の池。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://kuma-kanko.com/spot/spot451/",
+          "locator": "赤蔵ヶ池",
+          "observation": "物理的地理を補足、鵺については記載なし。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "tobe-omori-oni",
+      "title": "大森彦七と鬼女",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "municipality": "砥部町",
+      "historicalPlace": "砥部町重地地区・魔住ヶ窪（地蔵堂：重光465）",
+      "traditionType": "古典",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6629"
+      ],
+      "sourceHints": [
+        "太平記・地域採集記録",
+        "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "kihoku_oni_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "kihoku_oni"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "太平記を起点とする別系統。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "locator": "三 大森彦七",
+          "observation": "太平記巻23と芸能の関係。原典未確認、鬼北の鬼とは別系統。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "locator": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内",
+          "observation": "重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "ehime-headless-horse",
+      "title": "伊予の首なし馬",
+      "municipalityCodes": [
+        "38201",
+        "38207"
+      ],
+      "municipality": "松山市・大洲市",
+      "historicalPlace": "松山市御幸寺山付近・大洲市春賀（その他の記録は統合検討）",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "予陽郡郷俚諺集・大洲妖怪録"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "ozu-ubagai",
+          "toon-tonosanmichi"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "首なし馬",
+          "observation": "松山と大洲を含む複数の個別伝承。ナワメ筋との関係を県史が考察。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38201"
+        ],
+        "sourceUrls": [
+          "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗下「首なし馬」御幸寺山・春賀の段落を確認。",
+        "independentRecheck": "pending"
+      }
+    },
+    {
+      "id": "ehime-nureonago",
+      "title": "南予の濡れ女子",
+      "municipalityCodes": [
+        "38214",
+        "38207",
+        "38506",
+        "38488",
+        "38203"
+      ],
+      "municipality": "西予市・大洲市・愛南町・鬼北町・宇和島市",
+      "historicalPlace": "旧野村町冨野川・大洲市菅田・旧広見町・旧三間町・旧御荘町長洲・旧城辺町桜岡",
+      "traditionType": "夜道の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "女性怪異だが個別の記録で区別。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ヌレオナゴ",
+          "observation": "南予複数地域の記録。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38214",
+          "38207",
+          "38506",
+          "38442"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「ヌレオナゴ」に旧城辺町桜岡と旧三間町を明記。城辺未確認という査読の記載と異なるため、再査読で照合する。",
+        "independentRecheck": "pending"
+      }
+    },
+    {
+      "id": "ehime-azukiarai",
+      "title": "小豆を洗う音の伝承",
+      "municipalityCodes": [
+        "38488",
+        "38206"
+      ],
+      "municipality": "鬼北町・西条市",
+      "historicalPlace": "旧広見町・旧丹原町",
+      "traditionType": "音の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "小豆洗い・小坊主",
+          "observation": "広見・丹原の音の怪異。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38442",
+          "38206"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「小豆洗い・小坊主」と県立図書館合併表を照合。",
+        "independentRecheck": "pending"
+      }
+    },
+    {
+      "id": "ainan-notsugo",
+      "title": "南宇和のノツゴ伝承",
+      "municipalityCodes": [
+        "38506"
+      ],
+      "municipality": "愛南町",
+      "historicalPlace": "旧内海村油袋・平碆",
+      "traditionType": "山道・海の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "yosuzume",
+          "nobiagari"
+        ],
+        "legacyIdsOfConcern": [
+          "yosuzume",
+          "nobiagari"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "夜道の怪異・地域の共通性のみ。別記録を維持。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ノツゴ",
+          "observation": "旧内海村油袋・平碆の怪異。祭礼名の同名事例とは別に扱う。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-matsuyama-yugafuchi-1",
+      "role": "evidence",
+      "sourceType": "official_tourism_explanation",
+      "title": "いよ観ネット「湧ヶ淵」",
+      "authorOrEditor": "愛媛県観光物産協会",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "湧ヶ淵の個別解説",
+      "url": "https://www.iyokannet.jp/spot/4249",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-imabari-taizakihana-1",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史 民俗下・愛媛の伝説",
+      "authorOrEditor": "秋田忠俊",
+      "year": "1984",
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "鯨の礼参り記録",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-imabari-taizakihana-2",
+      "role": "evidence",
+      "sourceType": "official_local_explanation",
+      "title": "今治市・鯛崎島の地蔵",
+      "authorOrEditor": "今治市",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "文化振興課・鯛崎島の地蔵",
+      "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-niihama-kojoro-1",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史 民俗下・愛媛の伝説",
+      "authorOrEditor": "秋田忠俊",
+      "year": "1984",
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "狸伝説",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-niihama-kojoro-2",
+      "role": "evidence",
+      "sourceType": "official_tourism_explanation",
+      "title": "いよ観ネット「一宮神社」",
+      "authorOrEditor": "愛媛県観光物産協会",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "一宮神社",
+      "url": "https://www.iyokannet.jp/spot/1808",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-saijo-kizaemon-1",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史 民俗下・愛媛の伝説",
+      "authorOrEditor": "秋田忠俊",
+      "year": "1984",
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "狸伝説",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-saijo-kizaemon-2",
+      "role": "evidence",
+      "sourceType": "official_local_retelling",
+      "title": "喜左衛門狸",
+      "authorOrEditor": "西条市",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "喜左衛門狸",
+      "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-saijo-ikigi-1",
+      "role": "evidence",
+      "sourceType": "official_local_retelling",
+      "title": "生木のお地蔵さん",
+      "authorOrEditor": "西条市",
+      "year": "2015",
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "生木のお地蔵さん",
+      "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-saijo-yagedani-1",
+      "role": "evidence",
+      "sourceType": "official_local_retelling",
+      "title": "ヤゲ谷の化猫退治",
+      "authorOrEditor": "西条市",
+      "year": "2015",
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "ヤゲ谷の化猫退治",
+      "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-saijo-ema-1",
+      "role": "evidence",
+      "sourceType": "official_local_retelling",
+      "title": "手綱を付けられた絵馬",
+      "authorOrEditor": "西条市",
+      "year": "2015",
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "手綱を付けられた絵馬",
+      "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-saijo-hyotan-1",
+      "role": "evidence",
+      "sourceType": "official_local_retelling",
+      "title": "ひょうたん池の伝説",
+      "authorOrEditor": "西条市",
+      "year": "2015",
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "ひょうたん池の伝説",
+      "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-kumakogen-nue-1",
+      "role": "evidence",
+      "sourceType": "official_tourism_explanation",
+      "title": "いよ観ネット「赤蔵ヶ池」",
+      "authorOrEditor": "愛媛県観光物産協会",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "赤蔵ヶ池",
+      "url": "https://www.iyokannet.jp/spot/3690",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-kumakogen-nue-2",
+      "role": "evidence",
+      "sourceType": "official_tourism_explanation",
+      "title": "赤蔵ヶ池",
+      "authorOrEditor": "久万高原町観光協会",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "赤蔵ヶ池",
+      "url": "https://kuma-kanko.com/spot/spot451/",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-tobe-omori-oni-1",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史・三 大森彦七",
+      "authorOrEditor": "愛媛県（編）",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "三 大森彦七",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-ehime-headless-horse-1",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史 民俗下・愛媛の伝説",
+      "authorOrEditor": "秋田忠俊",
+      "year": "1984",
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "首なし馬",
+      "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-ehime-nureonago-1",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史 民俗上・妖怪",
+      "authorOrEditor": "愛媛県（編）",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "ヌレオナゴ",
+      "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-ehime-azukiarai-1",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史 民俗上・妖怪",
+      "authorOrEditor": "愛媛県（編）",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "小豆洗い・小坊主",
+      "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-ainan-notsugo-1",
+      "role": "evidence",
+      "sourceType": "prefectural_history_online",
+      "title": "愛媛県史 民俗上・妖怪",
+      "authorOrEditor": "愛媛県（編）",
+      "year": null,
+      "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+      "locator": "ノツゴ",
+      "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "個別節の制作担当による一次閲覧。意味的・権利的独立審査未実施。補助資料は位置・現代説明に限定。"
+    },
+    {
+      "id": "source-saijo-ikigi-2",
+      "role": "evidence",
+      "sourceType": "official_local_education_pdf",
+      "title": "丹原東中学校区 地域資料",
+      "authorOrEditor": "西条市",
+      "year": null,
+      "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+      "locator": "PDF 5頁「10 おしぶの森（生木地蔵）」",
+      "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。地域資料PDF第5頁（印刷頁80）の紙面を再確認し、市民話ページと同じく楠と読める。伝承内の木であり、実物の材を断定しない。情報の共通原資料は未調査。"
+    },
+    {
+      "id": "source-tobe-omori-oni-2",
+      "role": "evidence",
+      "sourceType": "official_local_guide_pdf",
+      "title": "陶街道 五十三次 第4番 大森彦七伝説の魔住ヶ窪",
+      "authorOrEditor": "砥部町",
+      "year": null,
+      "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+      "locator": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内",
+      "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+      "accessedAt": "2026-12-30",
+      "verified": true,
+      "verifiedScope": "制作担当が個別ページ本文・PDFの該当箇所を直接閲覧。独立審査未実施。重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。"
+    }
+  ],
+  "claims": [
+    {
+      "id": "draft-matsuyama-yugafuchi-claim-1",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "松山市の石手川上流の淵である。",
+      "sourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "locatorBySource": {
+        "source-matsuyama-yugafuchi-1": "湧ヶ淵の個別解説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-claim-2",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "人に化ける大蛇の伝承が紹介される。",
+      "sourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "locatorBySource": {
+        "source-matsuyama-yugafuchi-1": "湧ヶ淵の個別解説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-imabari-taizakihana-claim-1",
+      "articleId": "draft-imabari-taizakihana",
+      "statement": "旧宮窪町の鯛崎鼻に関する記録がある。",
+      "sourceIds": [
+        "source-imabari-taizakihana-1"
+      ],
+      "locatorBySource": {
+        "source-imabari-taizakihana-1": "鯨の礼参り記録"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-imabari-taizakihana-claim-2",
+      "articleId": "draft-imabari-taizakihana",
+      "statement": "石地蔵と鯨の感謝を結びつける伝承がある。",
+      "sourceIds": [
+        "source-imabari-taizakihana-1"
+      ],
+      "locatorBySource": {
+        "source-imabari-taizakihana-1": "鯨の礼参り記録"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-niihama-kojoro-claim-1",
+      "articleId": "draft-niihama-kojoro",
+      "statement": "新居浜の一宮神社に関する小女郎狸の伝承がある。",
+      "sourceIds": [
+        "source-niihama-kojoro-1"
+      ],
+      "locatorBySource": {
+        "source-niihama-kojoro-1": "狸伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-niihama-kojoro-claim-2",
+      "articleId": "draft-niihama-kojoro",
+      "statement": "一番楠と祠について県公式観光案内が紹介する。",
+      "sourceIds": [
+        "source-niihama-kojoro-2"
+      ],
+      "locatorBySource": {
+        "source-niihama-kojoro-2": "一宮神社"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-kizaemon-claim-1",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "旧東予市周辺の狸伝承に喜左衛門という名前が出る。",
+      "sourceIds": [
+        "source-saijo-kizaemon-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-kizaemon-1": "狸伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-kizaemon-claim-2",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "他地域の狸との競い合いを県史が記録する。",
+      "sourceIds": [
+        "source-saijo-kizaemon-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-kizaemon-1": "狸伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-1",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "丹原の地蔵に関する民話を市が掲載する。",
+      "sourceIds": [
+        "source-saijo-ikigi-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-1": "生木のお地蔵さん"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-2",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "弘法大師と、仕事を妨げる天邪鬼が紹介される。",
+      "sourceIds": [
+        "source-saijo-ikigi-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-1": "生木のお地蔵さん"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-yagedani-claim-1",
+      "articleId": "draft-saijo-yagedani",
+      "statement": "峯と千原を結ぶ道に関する化け猫の話。",
+      "sourceIds": [
+        "source-saijo-yagedani-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-yagedani-1": "ヤゲ谷の化猫退治"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-yagedani-claim-2",
+      "articleId": "draft-saijo-yagedani",
+      "statement": "身近な道具のモチーフが含まれる。",
+      "sourceIds": [
+        "source-saijo-yagedani-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-yagedani-1": "ヤゲ谷の化猫退治"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-ema-claim-1",
+      "articleId": "draft-saijo-ema",
+      "statement": "桑村に関する絵馬の伝承を市が掲載する。",
+      "sourceIds": [
+        "source-saijo-ema-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-ema-1": "手綱を付けられた絵馬"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-ema-claim-2",
+      "articleId": "draft-saijo-ema",
+      "statement": "絵に描かれた馬の話を記録する。",
+      "sourceIds": [
+        "source-saijo-ema-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-ema-1": "手綱を付けられた絵馬"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-hyotan-claim-1",
+      "articleId": "draft-saijo-hyotan",
+      "statement": "国安のひょうたん池に関する伝承を市が掲載する。",
+      "sourceIds": [
+        "source-saijo-hyotan-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-hyotan-1": "ひょうたん池の伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-hyotan-claim-2",
+      "articleId": "draft-saijo-hyotan",
+      "statement": "大蛙・大蛇が登場する。",
+      "sourceIds": [
+        "source-saijo-hyotan-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-hyotan-1": "ひょうたん池の伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-hyotan-claim-3",
+      "articleId": "draft-saijo-hyotan",
+      "statement": "農業用水をめぐる話が含まれる。",
+      "sourceIds": [
+        "source-saijo-hyotan-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-hyotan-1": "ひょうたん池の伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-kumakogen-nue-claim-1",
+      "articleId": "draft-kumakogen-nue",
+      "statement": "久万高原町沢渡の池である。",
+      "sourceIds": [
+        "source-kumakogen-nue-1"
+      ],
+      "locatorBySource": {
+        "source-kumakogen-nue-1": "赤蔵ヶ池"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-kumakogen-nue-claim-2",
+      "articleId": "draft-kumakogen-nue",
+      "statement": "複数の動物の特徴をもつ鵺の伝承を紹介する。",
+      "sourceIds": [
+        "source-kumakogen-nue-1"
+      ],
+      "locatorBySource": {
+        "source-kumakogen-nue-1": "赤蔵ヶ池"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-kumakogen-nue-claim-3",
+      "articleId": "draft-kumakogen-nue",
+      "statement": "京都の鵺との関係を伝承として紹介する。",
+      "sourceIds": [
+        "source-kumakogen-nue-1"
+      ],
+      "locatorBySource": {
+        "source-kumakogen-nue-1": "赤蔵ヶ池"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-1",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "県史は大森彦七について紹介する。",
+      "sourceIds": [
+        "source-tobe-omori-oni-1"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-1": "三 大森彦七"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-2",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "太平記巻23と芸能の関係が記述される。",
+      "sourceIds": [
+        "source-tobe-omori-oni-1"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-1": "三 大森彦七"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-ehime-headless-horse-claim-1",
+      "articleId": "draft-ehime-headless-horse",
+      "statement": "御幸寺山近くの首なし馬の県史記録がある。",
+      "sourceIds": [
+        "source-ehime-headless-horse-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-headless-horse-1": "首なし馬"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-ehime-headless-horse-claim-2",
+      "articleId": "draft-ehime-headless-horse",
+      "statement": "大洲春賀の例が県史に収録される。",
+      "sourceIds": [
+        "source-ehime-headless-horse-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-headless-horse-1": "首なし馬"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-ehime-nureonago-claim-1",
+      "articleId": "draft-ehime-nureonago",
+      "statement": "県史は南予に濡れ女子の伝承を記録する。",
+      "sourceIds": [
+        "source-ehime-nureonago-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-nureonago-1": "ヌレオナゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-ehime-nureonago-claim-2",
+      "articleId": "draft-ehime-nureonago",
+      "statement": "旧野村町冨野川で洗濯する女性の話を紹介する。",
+      "sourceIds": [
+        "source-ehime-nureonago-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-nureonago-1": "ヌレオナゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-ehime-nureonago-claim-3",
+      "articleId": "draft-ehime-nureonago",
+      "statement": "複数地域の例がある。",
+      "sourceIds": [
+        "source-ehime-nureonago-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-nureonago-1": "ヌレオナゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-ehime-azukiarai-claim-1",
+      "articleId": "draft-ehime-azukiarai",
+      "statement": "県史は小豆を洗う音の怪異を記す。",
+      "sourceIds": [
+        "source-ehime-azukiarai-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-azukiarai-1": "小豆洗い・小坊主"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-ehime-azukiarai-claim-2",
+      "articleId": "draft-ehime-azukiarai",
+      "statement": "旧広見町・丹原町に関する記録がある。",
+      "sourceIds": [
+        "source-ehime-azukiarai-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-azukiarai-1": "小豆洗い・小坊主"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-ainan-notsugo-claim-1",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "県史にノツゴの名が記録される。",
+      "sourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "locatorBySource": {
+        "source-ainan-notsugo-1": "ノツゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-ainan-notsugo-claim-2",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "旧内海村油袋・平碆の記録がある。",
+      "sourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "locatorBySource": {
+        "source-ainan-notsugo-1": "ノツゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "予備原稿の固有主張候補。全文の抽出網羅性、資料との意味的対応、必要な一般説明の追加審査が必要。"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-3",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "西条市の地域資料では、四尾山の麓にある正善寺の本尊として生木地蔵を紹介している。",
+      "sourceIds": [
+        "source-saijo-ikigi-2"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-2": "PDF 5頁「10 おしぶの森（生木地蔵）」"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-saijo-ikigi-claim-4",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "耳欠け地蔵という別称が西条市の地域資料に記載される。",
+      "sourceIds": [
+        "source-saijo-ikigi-2"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-2": "PDF 5頁「10 おしぶの森（生木地蔵）」"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-3",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "砥部町の案内資料は重地地区の鬼女伝承と魔住ヶ窪の地蔵堂を紹介する。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-4",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "同案内資料には所在地として砥部町重光465が記される。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-claim-5",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "同案内資料では鬼女をめぐる複数の伝承が紹介される。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "制作担当の追加主張抽出。独立検証・記述範囲の判定は未実施。"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rc2-claim-1",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "観光案内の備考に一部通行禁止の記載がある。",
+      "sourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "locatorBySource": {
+        "source-matsuyama-yugafuchi-1": "湧ヶ淵の個別解説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rc2-claim-2",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "statement": "観光案内は奥道後の渓谷・花こう岩の岩場を説明する。",
+      "sourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "locatorBySource": {
+        "source-matsuyama-yugafuchi-1": "湧ヶ淵の個別解説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-kizaemon-rc2-claim-1",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "県史では旧東予市北条の喜左衛門狸と屋島の狸との競争を記録する。",
+      "sourceIds": [
+        "source-saijo-kizaemon-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-kizaemon-1": "狸伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-kizaemon-rc2-claim-2",
+      "articleId": "draft-saijo-kizaemon",
+      "statement": "西条市の民話は大喜味神社と喜左衛門狸を関連づける。",
+      "sourceIds": [
+        "source-saijo-kizaemon-2"
+      ],
+      "locatorBySource": {
+        "source-saijo-kizaemon-2": "喜左衛門狸"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-ikigi-rc2-claim-1",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "市民話では楠と記される。",
+      "sourceIds": [
+        "source-saijo-ikigi-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-1": "生木のお地蔵さん"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-ikigi-rc2-claim-2",
+      "articleId": "draft-saijo-ikigi",
+      "statement": "市の地域資料PDF第5頁（印刷頁80）の伝承では、大師が休んだ木を楠と記す。実物の材質は未確認。",
+      "sourceIds": [
+        "source-saijo-ikigi-2"
+      ],
+      "locatorBySource": {
+        "source-saijo-ikigi-2": "PDF 5頁「10 おしぶの森（生木地蔵）」"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-yagedani-rc2-claim-1",
+      "articleId": "draft-saijo-yagedani",
+      "statement": "市民話で茶釜のふたが怪異に関わる道具として登場する。",
+      "sourceIds": [
+        "source-saijo-yagedani-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-yagedani-1": "ヤゲ谷の化猫退治"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-ema-rc2-claim-1",
+      "articleId": "draft-saijo-ema",
+      "statement": "市民話は桑村の畑と絵馬堂を結びつける。",
+      "sourceIds": [
+        "source-saijo-ema-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-ema-1": "手綱を付けられた絵馬"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-saijo-hyotan-rc2-claim-1",
+      "articleId": "draft-saijo-hyotan",
+      "statement": "市民話は大蛙を池の主、大蛇を森の怪異として区別し、稲作の水をめぐる記録を掲載する。",
+      "sourceIds": [
+        "source-saijo-hyotan-1"
+      ],
+      "locatorBySource": {
+        "source-saijo-hyotan-1": "ひょうたん池の伝説"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-kumakogen-nue-rc2-claim-1",
+      "articleId": "draft-kumakogen-nue",
+      "statement": "県観光案内では鵺の手足をトラに似たものとして説明する。",
+      "sourceIds": [
+        "source-kumakogen-nue-1"
+      ],
+      "locatorBySource": {
+        "source-kumakogen-nue-1": "赤蔵ヶ池"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-rc2-claim-1",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "砥部町の陶街道資料第4番は猟楽への往路と帰路の異伝を別々に載せる。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-tobe-omori-oni-rc2-claim-2",
+      "articleId": "draft-tobe-omori-oni",
+      "statement": "同資料は地蔵堂の建立を供養と結びつけ、鬼女の正体にも異なる説明を載せる。",
+      "sourceIds": [
+        "source-tobe-omori-oni-2"
+      ],
+      "locatorBySource": {
+        "source-tobe-omori-oni-2": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ehime-headless-horse-rc2-claim-1",
+      "articleId": "draft-ehime-headless-horse",
+      "statement": "県史の春賀の段落では馬の通路について異説が記載される。",
+      "sourceIds": [
+        "source-ehime-headless-horse-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-headless-horse-1": "首なし馬"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ehime-nureonago-rc2-claim-1",
+      "articleId": "draft-ehime-nureonago",
+      "statement": "県史ヌレオナゴ節には大洲踊庭、旧広見町・三間町、旧御荘町・城辺町桜岡の記録がある。",
+      "sourceIds": [
+        "source-ehime-nureonago-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-nureonago-1": "ヌレオナゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ehime-azukiarai-rc2-claim-1",
+      "articleId": "draft-ehime-azukiarai",
+      "statement": "広見の例は炊事場、丹原の例は雨夜の道で音が聞こえると記録する。",
+      "sourceIds": [
+        "source-ehime-azukiarai-1"
+      ],
+      "locatorBySource": {
+        "source-ehime-azukiarai-1": "小豆洗い・小坊主"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ainan-notsugo-rc2-claim-1",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "旧内海村油袋の記録は歩行・履物、平碆の記録は船の操作の怪異に関係する。",
+      "sourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "locatorBySource": {
+        "source-ainan-notsugo-1": "ノツゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    },
+    {
+      "id": "draft-ainan-notsugo-rc2-claim-2",
+      "articleId": "draft-ainan-notsugo",
+      "statement": "同節末尾には松山地方の牛に関わるノツゴ祭の記録がある。",
+      "sourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "locatorBySource": {
+        "source-ainan-notsugo-1": "ノツゴ"
+      },
+      "verificationStatus": "pending",
+      "reviewNote": "2026-12-31 制作担当の該当本文・資料記載照合。独立意味審査待ち。"
+    }
+  ],
+  "rights": [
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-body",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-lead",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-quiz",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-mission",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-location",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-image",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi-rights-image-caption",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-body",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-lead",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-quiz",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-mission",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-location",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-image",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-imabari-taizakihana-rights-image-caption",
+      "articleId": "draft-imabari-taizakihana",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-body",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-lead",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-quiz",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-mission",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-location",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-image",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-niihama-kojoro-rights-image-caption",
+      "articleId": "draft-niihama-kojoro",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-body",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-lead",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-quiz",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-mission",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-location",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-image",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-kizaemon-rights-image-caption",
+      "articleId": "draft-saijo-kizaemon",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-body",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-lead",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-quiz",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-mission",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-location",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-image",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ikigi-rights-image-caption",
+      "articleId": "draft-saijo-ikigi",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-body",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-lead",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-quiz",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-mission",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-location",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-image",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-yagedani-rights-image-caption",
+      "articleId": "draft-saijo-yagedani",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ema-rights-body",
+      "articleId": "draft-saijo-ema",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ema-rights-lead",
+      "articleId": "draft-saijo-ema",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ema-rights-quiz",
+      "articleId": "draft-saijo-ema",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ema-rights-mission",
+      "articleId": "draft-saijo-ema",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ema-rights-location",
+      "articleId": "draft-saijo-ema",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ema-rights-image",
+      "articleId": "draft-saijo-ema",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ema-rights-image-caption",
+      "articleId": "draft-saijo-ema",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-body",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-lead",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-quiz",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-mission",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-location",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.city.saijo.ehime.jp/site/userguide/link-policy.html",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-image",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-hyotan-rights-image-caption",
+      "articleId": "draft-saijo-hyotan",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-body",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-lead",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-quiz",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-mission",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-location",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.iyokannet.jp/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-image",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-kumakogen-nue-rights-image-caption",
+      "articleId": "draft-kumakogen-nue",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-body",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-lead",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-quiz",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-mission",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-location",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-image",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-tobe-omori-oni-rights-image-caption",
+      "articleId": "draft-tobe-omori-oni",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-body",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-lead",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-quiz",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-mission",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-location",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-image",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-headless-horse-rights-image-caption",
+      "articleId": "draft-ehime-headless-horse",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-body",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-lead",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-quiz",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-mission",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-location",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-image",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-nureonago-rights-image-caption",
+      "articleId": "draft-ehime-nureonago",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-body",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-lead",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-quiz",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-mission",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-location",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-image",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-azukiarai-rights-image-caption",
+      "articleId": "draft-ehime-azukiarai",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-body",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "body",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-lead",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "lead",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-quiz",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "quiz",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-mission",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "mission",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "非創作的な資料情報を独自説明に整理した草案。保護された表現・現代再話・図版を転載しない。使用表現は未審査。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-30",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-location",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "location",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "位置説明文のみ。座標・背景地図・境界データの利用権とは別。地点の根拠・精度はlocationsのsourceIdsと個別記録、地図を追加する場合は利用要素を別登録する。独立審査待ち。",
+      "basisUrl": "https://www.i-manabi.jp/system/regionals/",
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-image",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "image",
+      "useKind": "original_image",
+      "state": "pending",
+      "basis": "未制作の独自図版。生成記録・原版・利用条件が揃うまで保留。本文の出典・規約を図版の利用根拠としない。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ainan-notsugo-rights-image-caption",
+      "articleId": "draft-ainan-notsugo",
+      "elementId": "image-caption",
+      "useKind": "original_text",
+      "state": "pending",
+      "basis": "独自の創作表示文。図版の現物と掲載する版に対して確認する。本文出典は利用根拠ではない。独立審査待ち。",
+      "basisUrl": null,
+      "checkedAt": "2026-12-31",
+      "reviewer": "未割当・制作時仮記録",
+      "reviewed": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "draft-matsuyama-yugafuchi-location",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "municipalityCodes": [
+        "38201"
+      ],
+      "historicalPlace": "湧ヶ淵",
+      "precision": "site",
+      "sourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-imabari-taizakihana-location",
+      "articleId": "draft-imabari-taizakihana",
+      "municipalityCodes": [
+        "38202"
+      ],
+      "historicalPlace": "旧宮窪町鯛崎鼻",
+      "precision": "site",
+      "sourceIds": [
+        "source-imabari-taizakihana-1",
+        "source-imabari-taizakihana-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-niihama-kojoro-location",
+      "articleId": "draft-niihama-kojoro",
+      "municipalityCodes": [
+        "38205"
+      ],
+      "historicalPlace": "一宮神社",
+      "precision": "site",
+      "sourceIds": [
+        "source-niihama-kojoro-1",
+        "source-niihama-kojoro-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-kizaemon-location",
+      "articleId": "draft-saijo-kizaemon",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "大喜味神社",
+      "precision": "regional",
+      "sourceIds": [
+        "source-saijo-kizaemon-1",
+        "source-saijo-kizaemon-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ikigi-location",
+      "articleId": "draft-saijo-ikigi",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "丹原・四尾山麓 生木山正善寺",
+      "precision": "site",
+      "sourceIds": [
+        "source-saijo-ikigi-1",
+        "source-saijo-ikigi-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。地域資料PDF第5頁（印刷頁80）の紙面を再確認し、市民話ページと同じく楠と読める。伝承内の木であり、実物の材を断定しない。情報の共通原資料は未調査。 座標未確定。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-yagedani-location",
+      "articleId": "draft-saijo-yagedani",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "峯〜千原",
+      "precision": "locality",
+      "sourceIds": [
+        "source-saijo-yagedani-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-ema-location",
+      "articleId": "draft-saijo-ema",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "桑村",
+      "precision": "locality",
+      "sourceIds": [
+        "source-saijo-ema-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-saijo-hyotan-location",
+      "articleId": "draft-saijo-hyotan",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "historicalPlace": "国安",
+      "precision": "locality",
+      "sourceIds": [
+        "source-saijo-hyotan-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-kumakogen-nue-location",
+      "articleId": "draft-kumakogen-nue",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "historicalPlace": "赤蔵ヶ池",
+      "precision": "site",
+      "sourceIds": [
+        "source-kumakogen-nue-1",
+        "source-kumakogen-nue-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-tobe-omori-oni-location",
+      "articleId": "draft-tobe-omori-oni",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "historicalPlace": "砥部町重地地区・魔住ヶ窪（地蔵堂：重光465）",
+      "precision": "site",
+      "sourceIds": [
+        "source-tobe-omori-oni-1",
+        "source-tobe-omori-oni-2"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。 座標未確定。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-headless-horse-location",
+      "articleId": "draft-ehime-headless-horse",
+      "municipalityCodes": [
+        "38201",
+        "38207"
+      ],
+      "historicalPlace": "松山市御幸寺山付近・大洲市春賀（その他の記録は統合検討）",
+      "precision": "multiple_locations",
+      "sourceIds": [
+        "source-ehime-headless-horse-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 県史 民俗下「首なし馬」御幸寺山・春賀の段落を確認。 現行市町コード訂正（独立再査読待ち、座標未付与）。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-nureonago-location",
+      "articleId": "draft-ehime-nureonago",
+      "municipalityCodes": [
+        "38214",
+        "38207",
+        "38506",
+        "38488",
+        "38203"
+      ],
+      "historicalPlace": "旧野村町冨野川・大洲市菅田・旧広見町・旧三間町・旧御荘町長洲・旧城辺町桜岡",
+      "precision": "regional",
+      "sourceIds": [
+        "source-ehime-nureonago-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 県史 民俗上「ヌレオナゴ」に旧城辺町桜岡と旧三間町を明記。城辺未確認という査読の記載と異なるため、再査読で照合する。 現行市町コード訂正（独立再査読待ち、座標未付与）。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ehime-azukiarai-location",
+      "articleId": "draft-ehime-azukiarai",
+      "municipalityCodes": [
+        "38488",
+        "38206"
+      ],
+      "historicalPlace": "旧広見町・旧丹原町",
+      "precision": "multiple_locations",
+      "sourceIds": [
+        "source-ehime-azukiarai-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。 県史 民俗上「小豆洗い・小坊主」と県立図書館合併表を照合。 現行市町コード訂正（独立再査読待ち、座標未付与）。",
+      "reviewed": false
+    },
+    {
+      "id": "draft-ainan-notsugo-location",
+      "articleId": "draft-ainan-notsugo",
+      "municipalityCodes": [
+        "38506"
+      ],
+      "historicalPlace": "旧内海村油袋・平碆",
+      "precision": "regional",
+      "sourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "checkedAt": "2026-12-30",
+      "reviewNote": "候補精度。座標・境界・旧地名対応は独立審査前。座標なし。",
+      "reviewed": false
+    }
+  ],
+  "publication": [
+    {
+      "articleId": "draft-matsuyama-yugafuchi",
+      "candidateId": "matsuyama-yugafuchi",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "claimIds": [
+        "draft-matsuyama-yugafuchi-claim-1",
+        "draft-matsuyama-yugafuchi-claim-2",
+        "draft-matsuyama-yugafuchi-rc2-claim-1",
+        "draft-matsuyama-yugafuchi-rc2-claim-2"
+      ],
+      "rightsIds": [
+        "draft-matsuyama-yugafuchi-rights-body",
+        "draft-matsuyama-yugafuchi-rights-lead",
+        "draft-matsuyama-yugafuchi-rights-quiz",
+        "draft-matsuyama-yugafuchi-rights-mission",
+        "draft-matsuyama-yugafuchi-rights-location",
+        "draft-matsuyama-yugafuchi-rights-image",
+        "draft-matsuyama-yugafuchi-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-matsuyama-yugafuchi-location"
+    },
+    {
+      "articleId": "draft-imabari-taizakihana",
+      "candidateId": "imabari-taizakihana",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-imabari-taizakihana-1",
+        "source-imabari-taizakihana-2"
+      ],
+      "claimIds": [
+        "draft-imabari-taizakihana-claim-1",
+        "draft-imabari-taizakihana-claim-2"
+      ],
+      "rightsIds": [
+        "draft-imabari-taizakihana-rights-body",
+        "draft-imabari-taizakihana-rights-lead",
+        "draft-imabari-taizakihana-rights-quiz",
+        "draft-imabari-taizakihana-rights-mission",
+        "draft-imabari-taizakihana-rights-location",
+        "draft-imabari-taizakihana-rights-image",
+        "draft-imabari-taizakihana-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-imabari-taizakihana-location"
+    },
+    {
+      "articleId": "draft-niihama-kojoro",
+      "candidateId": "niihama-kojoro",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-niihama-kojoro-1",
+        "source-niihama-kojoro-2"
+      ],
+      "claimIds": [
+        "draft-niihama-kojoro-claim-1",
+        "draft-niihama-kojoro-claim-2"
+      ],
+      "rightsIds": [
+        "draft-niihama-kojoro-rights-body",
+        "draft-niihama-kojoro-rights-lead",
+        "draft-niihama-kojoro-rights-quiz",
+        "draft-niihama-kojoro-rights-mission",
+        "draft-niihama-kojoro-rights-location",
+        "draft-niihama-kojoro-rights-image",
+        "draft-niihama-kojoro-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-niihama-kojoro-location"
+    },
+    {
+      "articleId": "draft-saijo-kizaemon",
+      "candidateId": "saijo-kizaemon",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-saijo-kizaemon-1",
+        "source-saijo-kizaemon-2"
+      ],
+      "claimIds": [
+        "draft-saijo-kizaemon-claim-1",
+        "draft-saijo-kizaemon-claim-2",
+        "draft-saijo-kizaemon-rc2-claim-1",
+        "draft-saijo-kizaemon-rc2-claim-2"
+      ],
+      "rightsIds": [
+        "draft-saijo-kizaemon-rights-body",
+        "draft-saijo-kizaemon-rights-lead",
+        "draft-saijo-kizaemon-rights-quiz",
+        "draft-saijo-kizaemon-rights-mission",
+        "draft-saijo-kizaemon-rights-location",
+        "draft-saijo-kizaemon-rights-image",
+        "draft-saijo-kizaemon-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-saijo-kizaemon-location"
+    },
+    {
+      "articleId": "draft-saijo-ikigi",
+      "candidateId": "saijo-ikigi",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-saijo-ikigi-1",
+        "source-saijo-ikigi-2"
+      ],
+      "claimIds": [
+        "draft-saijo-ikigi-claim-1",
+        "draft-saijo-ikigi-claim-2",
+        "draft-saijo-ikigi-claim-3",
+        "draft-saijo-ikigi-claim-4",
+        "draft-saijo-ikigi-rc2-claim-1",
+        "draft-saijo-ikigi-rc2-claim-2"
+      ],
+      "rightsIds": [
+        "draft-saijo-ikigi-rights-body",
+        "draft-saijo-ikigi-rights-lead",
+        "draft-saijo-ikigi-rights-quiz",
+        "draft-saijo-ikigi-rights-mission",
+        "draft-saijo-ikigi-rights-location",
+        "draft-saijo-ikigi-rights-image",
+        "draft-saijo-ikigi-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-saijo-ikigi-location"
+    },
+    {
+      "articleId": "draft-saijo-yagedani",
+      "candidateId": "saijo-yagedani",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-saijo-yagedani-1"
+      ],
+      "claimIds": [
+        "draft-saijo-yagedani-claim-1",
+        "draft-saijo-yagedani-claim-2",
+        "draft-saijo-yagedani-rc2-claim-1"
+      ],
+      "rightsIds": [
+        "draft-saijo-yagedani-rights-body",
+        "draft-saijo-yagedani-rights-lead",
+        "draft-saijo-yagedani-rights-quiz",
+        "draft-saijo-yagedani-rights-mission",
+        "draft-saijo-yagedani-rights-location",
+        "draft-saijo-yagedani-rights-image",
+        "draft-saijo-yagedani-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-saijo-yagedani-location"
+    },
+    {
+      "articleId": "draft-saijo-ema",
+      "candidateId": "saijo-ema",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-saijo-ema-1"
+      ],
+      "claimIds": [
+        "draft-saijo-ema-claim-1",
+        "draft-saijo-ema-claim-2",
+        "draft-saijo-ema-rc2-claim-1"
+      ],
+      "rightsIds": [
+        "draft-saijo-ema-rights-body",
+        "draft-saijo-ema-rights-lead",
+        "draft-saijo-ema-rights-quiz",
+        "draft-saijo-ema-rights-mission",
+        "draft-saijo-ema-rights-location",
+        "draft-saijo-ema-rights-image",
+        "draft-saijo-ema-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-saijo-ema-location"
+    },
+    {
+      "articleId": "draft-saijo-hyotan",
+      "candidateId": "saijo-hyotan",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-saijo-hyotan-1"
+      ],
+      "claimIds": [
+        "draft-saijo-hyotan-claim-1",
+        "draft-saijo-hyotan-claim-2",
+        "draft-saijo-hyotan-claim-3",
+        "draft-saijo-hyotan-rc2-claim-1"
+      ],
+      "rightsIds": [
+        "draft-saijo-hyotan-rights-body",
+        "draft-saijo-hyotan-rights-lead",
+        "draft-saijo-hyotan-rights-quiz",
+        "draft-saijo-hyotan-rights-mission",
+        "draft-saijo-hyotan-rights-location",
+        "draft-saijo-hyotan-rights-image",
+        "draft-saijo-hyotan-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-saijo-hyotan-location"
+    },
+    {
+      "articleId": "draft-kumakogen-nue",
+      "candidateId": "kumakogen-nue",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-kumakogen-nue-1",
+        "source-kumakogen-nue-2"
+      ],
+      "claimIds": [
+        "draft-kumakogen-nue-claim-1",
+        "draft-kumakogen-nue-claim-2",
+        "draft-kumakogen-nue-claim-3",
+        "draft-kumakogen-nue-rc2-claim-1"
+      ],
+      "rightsIds": [
+        "draft-kumakogen-nue-rights-body",
+        "draft-kumakogen-nue-rights-lead",
+        "draft-kumakogen-nue-rights-quiz",
+        "draft-kumakogen-nue-rights-mission",
+        "draft-kumakogen-nue-rights-location",
+        "draft-kumakogen-nue-rights-image",
+        "draft-kumakogen-nue-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-kumakogen-nue-location"
+    },
+    {
+      "articleId": "draft-tobe-omori-oni",
+      "candidateId": "tobe-omori-oni",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-tobe-omori-oni-1",
+        "source-tobe-omori-oni-2"
+      ],
+      "claimIds": [
+        "draft-tobe-omori-oni-claim-1",
+        "draft-tobe-omori-oni-claim-2",
+        "draft-tobe-omori-oni-claim-3",
+        "draft-tobe-omori-oni-claim-4",
+        "draft-tobe-omori-oni-claim-5",
+        "draft-tobe-omori-oni-rc2-claim-1",
+        "draft-tobe-omori-oni-rc2-claim-2"
+      ],
+      "rightsIds": [
+        "draft-tobe-omori-oni-rights-body",
+        "draft-tobe-omori-oni-rights-lead",
+        "draft-tobe-omori-oni-rights-quiz",
+        "draft-tobe-omori-oni-rights-mission",
+        "draft-tobe-omori-oni-rights-location",
+        "draft-tobe-omori-oni-rights-image",
+        "draft-tobe-omori-oni-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-tobe-omori-oni-location"
+    },
+    {
+      "articleId": "draft-ehime-headless-horse",
+      "candidateId": "ehime-headless-horse",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-ehime-headless-horse-1"
+      ],
+      "claimIds": [
+        "draft-ehime-headless-horse-claim-1",
+        "draft-ehime-headless-horse-claim-2",
+        "draft-ehime-headless-horse-rc2-claim-1"
+      ],
+      "rightsIds": [
+        "draft-ehime-headless-horse-rights-body",
+        "draft-ehime-headless-horse-rights-lead",
+        "draft-ehime-headless-horse-rights-quiz",
+        "draft-ehime-headless-horse-rights-mission",
+        "draft-ehime-headless-horse-rights-location",
+        "draft-ehime-headless-horse-rights-image",
+        "draft-ehime-headless-horse-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-ehime-headless-horse-location"
+    },
+    {
+      "articleId": "draft-ehime-nureonago",
+      "candidateId": "ehime-nureonago",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-ehime-nureonago-1"
+      ],
+      "claimIds": [
+        "draft-ehime-nureonago-claim-1",
+        "draft-ehime-nureonago-claim-2",
+        "draft-ehime-nureonago-claim-3",
+        "draft-ehime-nureonago-rc2-claim-1"
+      ],
+      "rightsIds": [
+        "draft-ehime-nureonago-rights-body",
+        "draft-ehime-nureonago-rights-lead",
+        "draft-ehime-nureonago-rights-quiz",
+        "draft-ehime-nureonago-rights-mission",
+        "draft-ehime-nureonago-rights-location",
+        "draft-ehime-nureonago-rights-image",
+        "draft-ehime-nureonago-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-ehime-nureonago-location"
+    },
+    {
+      "articleId": "draft-ehime-azukiarai",
+      "candidateId": "ehime-azukiarai",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-ehime-azukiarai-1"
+      ],
+      "claimIds": [
+        "draft-ehime-azukiarai-claim-1",
+        "draft-ehime-azukiarai-claim-2",
+        "draft-ehime-azukiarai-rc2-claim-1"
+      ],
+      "rightsIds": [
+        "draft-ehime-azukiarai-rights-body",
+        "draft-ehime-azukiarai-rights-lead",
+        "draft-ehime-azukiarai-rights-quiz",
+        "draft-ehime-azukiarai-rights-mission",
+        "draft-ehime-azukiarai-rights-location",
+        "draft-ehime-azukiarai-rights-image",
+        "draft-ehime-azukiarai-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-ehime-azukiarai-location"
+    },
+    {
+      "articleId": "draft-ainan-notsugo",
+      "candidateId": "ainan-notsugo",
+      "status": "draft",
+      "approvalRef": null,
+      "evidenceSourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "claimIds": [
+        "draft-ainan-notsugo-claim-1",
+        "draft-ainan-notsugo-claim-2",
+        "draft-ainan-notsugo-rc2-claim-1",
+        "draft-ainan-notsugo-rc2-claim-2"
+      ],
+      "rightsIds": [
+        "draft-ainan-notsugo-rights-body",
+        "draft-ainan-notsugo-rights-lead",
+        "draft-ainan-notsugo-rights-quiz",
+        "draft-ainan-notsugo-rights-mission",
+        "draft-ainan-notsugo-rights-location",
+        "draft-ainan-notsugo-rights-image",
+        "draft-ainan-notsugo-rights-image-caption"
+      ],
+      "elementIds": [
+        "body",
+        "lead",
+        "quiz",
+        "mission",
+        "location",
+        "image",
+        "image-caption"
+      ],
+      "locationId": "draft-ainan-notsugo-location"
+    }
+  ]
+}

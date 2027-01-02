@@ -1,0 +1,18 @@
+{
+  "baseline": "77e19739f68951e6914e18bc76ac3cf141b2129c",
+  "protectedTotal": 113,
+  "unchanged": 111,
+  "intentionalChanges": [
+    {
+      "path": "js/ehime.js",
+      "baseline": "0da11e7c00ae4a266ee91746afdcb554212ef150",
+      "current": "b56af965f4fcc6045085a4dbbe11d2da8562bc62"
+    },
+    {
+      "path": "tests/e2e/ehime-map.spec.mjs",
+      "baseline": "40d59f8db6f53be3aae21f82036a453da246c28a",
+      "current": "c0c42b049263ff1d093441ac7f183bb4af505909"
+    }
+  ],
+  "notes": "js/ehime.js: debug-only ownership guard. tests/e2e/ehime-map.spec.mjs: original bytes preserved, added one regression test."
+}

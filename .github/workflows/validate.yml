@@ -92,5 +92,49 @@ jobs:
             test-results/ehime-geo-smartphone-390.png
           if-no-files-found: ignore
 
-      - name: Test publication admission on PC and mobile
-        run: npx playwright test tests/e2e/ehime-rc2-publication.spec.mjs --workers=1 --retries=0
+      - name: Run expansion ledger rejection tests
+        if: always()
+        run: node scripts/validate_ehime_expansion_ledger.mjs --self-test
+
+      - name: Validate expansion pilot schema and reject premature publication
+        run: |
+          python -m pip install --disable-pip-version-check jsonschema==4.26.0
+          python scripts/validate_ehime_expansion_schema.py
+          python scripts/validate_ehime_expansion_progress.py --self-test
+          node scripts/validate_ehime_expansion_drafts.mjs
+
+      - name: Validate non-runtime expansion pack prototype
+        run: node scripts/test_ehime_release_pack_prototype.mjs
+
+      - name: Verify RC2 final audit and real image decoding
+        run: |
+          python -m pip install --disable-pip-version-check Pillow==13.0.0
+          python scripts/build_ehime_rc2_final_audit.py --check
+          python scripts/build_ehime_phase0_closure.py --check
+          node scripts/validate_ehime_rights_ready.mjs
+          node scripts/validate_ehime_rc28_review.mjs
+
+      - name: Test RC2 actual public data admission on PC and mobile
+        run: npx playwright test tests/e2e/ehime-rc2-publication.spec.mjs tests/e2e/ehime-rc2-publication-synthetic.spec.mjs --workers=1 --retries=0
+
+      - name: Upload RC2 injection screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ehime-rc2-injection
+          path: |
+            test-results/rc2-injection-*.png
+            test-results/rc28-actual-pending-injection-*.png
+          if-no-files-found: warn
+
+      - name: Measure Ehime expansion performance baseline
+        if: always()
+        run: npx playwright test tests/e2e/ehime-expansion-performance.spec.mjs --workers=1 --retries=0
+
+      - name: Upload expansion performance evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ehime-expansion-performance
+          path: test-results/ehime-expansion-performance.json
+          if-no-files-found: warn

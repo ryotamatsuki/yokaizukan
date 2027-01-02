@@ -1,0 +1,126 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Running 38 tests using 2 workers
+
+(node:38) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 tests/e2e/ehime-map.spec.mjs:84:1 › 通常表示はPhase Aでも既存の生成背景地図と11伝承を維持する (3.1s)
+  ✓   3 tests/e2e/ehime-map.spec.mjs:96:1 › desktop: geoDebug=1はローカルN03とP05役場20件を共通projectionで描画する (4.0s)
+  ✓   4 tests/e2e/ehime-map.spec.mjs:114:1 › mapDebug=1 aliasでもPhase A校正マップを維持する (3.6s)
+  ✓   5 tests/e2e/ehime-map.spec.mjs:125:1 › 390px smartphone: 島嶼部を含む20市町がclipping・横overflowなく操作できる (4.6s)
+  ✓   6 tests/e2e/ehime-map.spec.mjs:158:1 › debug map ownership survives delayed catalog initialization, view changes and resize (6.2s)
+  ✓   7 tests/e2e/ehime-opening.spec.mjs:3:1 › 愛媛版は地図・11灯・伝承レイヤーを持つオープニングを表示する (4.1s)
+  ✓   8 tests/e2e/ehime-opening.spec.mjs:18:1 › Heroからオープニングを再生できる (5.0s)
+  ✓   9 tests/e2e/ehime-opening.spec.mjs:28:1 › 390px幅でもオープニングから愛媛版本体へ遷移できる (4.6s)
+  ✓  10 tests/e2e/ehime-opening.spec.mjs:39:1 › 地図画像が遅延しても準備中のスキップが操作できる (10.9s)
+  ✓   1 tests/e2e/ehime-expansion-performance.spec.mjs:11:1 › Ehime expansion: fixed-condition baseline timings (cold isolated contexts) (1.0m)
+  ✓  11 tests/e2e/ehime-opening.spec.mjs:62:1 › 画像準備後は自然終了して本体と再生操作が利用できる (27.6s)
+  ✓  13 tests/e2e/ehime-opening.spec.mjs:75:1 › 画像取得失敗・動き軽減設定でも自然終了する (2.9s)
+  ✘  12 tests/e2e/ehime-rc2-publication.spec.mjs:11:3 › RC2 real 19 unapproved IDs excluded on all public paths 1280 (18.3s)
+(node:1109) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  14 tests/e2e/ehime-opening.spec.mjs:83:1 › 画像が応答しなくても上限時間後に自動終了する (15.1s)
+  ✓  16 tests/e2e/ehime-research.spec.mjs:23:1 › 図鑑カードから詳細を開き、資料パネルと出典リンクを表示できる (1.8s)
+  ✘  15 tests/e2e/ehime-rc2-publication.spec.mjs:11:3 › RC2 real 19 unapproved IDs excluded on all public paths 390 (17.9s)
+  ✓  17 tests/e2e/ehime-research.spec.mjs:33:1 › 地図マーカーから開いても同じResearch経路が動く (7.8s)
+(node:1294) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  18 tests/e2e/yokai-literary.spec.mjs:17:1 › national card -> detail -> literary article -> Research -> source link (7.5s)
+  ✓  19 tests/e2e/yokai-literary-phase3.spec.mjs:22:1 › Phase 3 card -> literary article -> Research -> source link (7.5s)
+  ✓  20 tests/e2e/yokai-literary.spec.mjs:37:1 › Phase 2 Batch A card -> literary article -> Research -> source link (6.7s)
+  ✓  21 tests/e2e/yokai-literary-phase3.spec.mjs:35:1 › 百鬼夜行 remains a collective emaki motif, not an individual yokai ability set (5.7s)
+  ✓  22 tests/e2e/yokai-literary.spec.mjs:56:1 › Phase 2 Batch A keeps betobeto-san Memory Hook grounded in sound and response (6.9s)
+  ✓  23 tests/e2e/yokai-literary-phase3.spec.mjs:50:1 › 鵺 keeps classical-description differences and excludes modern abilities (6.5s)
+  ✓  24 tests/e2e/yokai-literary.spec.mjs:66:1 › Phase 2 Batch B keeps Ishigaki mermaid story out of Western standard imagery (5.3s)
+  ✓  25 tests/e2e/yokai-literary-phase3.spec.mjs:62:1 › 琴古主 stays tied to Sekien publication/iconography and reaches NDL source (5.5s)
+  ✓  26 tests/e2e/yokai-literary.spec.mjs:81:1 › Phase 2 Batch C keeps tofu-kozo as a publishing-culture yokai (4.8s)
+  ✓  27 tests/e2e/yokai-literary-phase3.spec.mjs:75:1 › Phase 1 literary overlay remains unchanged after Phase 3 (5.2s)
+  ✓  28 tests/e2e/yokai-literary.spec.mjs:97:1 › Phase 2 Batch C keeps daidarabotchi regional stories separate (4.1s)
+  ✓  29 tests/e2e/yokai-literary-phase3.spec.mjs:82:1 › Phase 2 literary overlay remains unchanged after Phase 3 (4.1s)
+  ✓  30 tests/e2e/yokai-literary.spec.mjs:109:1 › insufficient countermeasure stays explicit instead of inventing a weakness (8.4s)
+  ✓  31 tests/e2e/yokai-literary-phase3.spec.mjs:92:3 › Phase 3 mobile flow › Phase 3 article -> Research -> source remains reachable at 390px (7.8s)
+  ✓  32 tests/e2e/yokai-literary.spec.mjs:118:1 › APP interpretation is displayed as editorial interpretation, not folklore fact (11.3s)
+  ✓  33 tests/e2e/yokai-research-phase4.spec.mjs:13:1 › Phase 4 wanyudo Research shows direct Sekien claims and source (14.5s)
+  ✓  34 tests/e2e/yokai-literary.spec.mjs:131:3 › mobile national literary flow › Phase 1 literary article and Research remain reachable on mobile (9.3s)
+  ✓  35 tests/e2e/yokai-research-phase4.spec.mjs:23:1 › Phase 4 mokumokuren Research anchors the eyes in Sekien source (10.3s)
+  ✓  36 tests/e2e/yokai-literary.spec.mjs:140:3 › mobile national literary flow › Phase 2 literary article -> Research -> source link works at 390px (8.8s)
+  ✓  37 tests/e2e/yokai-research-phase4.spec.mjs:31:1 › Phase 4 akaname keeps abilities insufficient instead of conflating akaneburi (8.6s)
+  ✓  38 tests/e2e/yokai-research-phase4.spec.mjs:40:1 › existing Phase 3 Literary remains visible after Phase 4 Research overlay (11.6s)
+
+
+  1) tests/e2e/ehime-rc2-publication.spec.mjs:11:3 › RC2 real 19 unapproved IDs excluded on all public paths 1280
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  0
+    + Received  + 10
+
+      Array [
+    +   "kane_no_kami_no_hi",
+    +   "nobiagari",
+    +   "yosuzume",
+    +   "kihoku_oni_cluster",
+    +   "uwakai_sea_mystery_cluster",
+    +   "ishiteji_emon_saburo_cluster",
+    +   "dogo_myth_cluster",
+    +   "ishizuchi_tengu_cluster",
+    +   "iyo_basan_cluster",
+    +   "matsuyama_tanuki_cluster",
+        "uwajima_ushioni_cluster",
+      ]
+
+    Call Log:
+    - Timeout 10000ms exceeded while waiting on the predicate
+
+      59 |     await book.evaluate((el,id)=>el.dataset.notebook=id,ids[1]);
+      60 |     await book.click();
+    > 61 |     await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('ehimeLegendNotebook')))).toEqual([core[0].id]);
+         |                                                                                                       ^
+      62 |     await book.evaluate((el,id)=>el.dataset.notebook=id,core[0].id);
+      63 |     await page.getByRole('button',{name:'地図',exact:true}).click();
+      64 |     await expect(page.locator('#mapLegendList button')).toHaveCount(11);
+        at /workspace/scratch/f905c37b7712/repo/tests/e2e/ehime-rc2-publication.spec.mjs:61:103
+
+    Error Context: test-results/ehime-rc2-publication-RC2--e0b90-ed-on-all-public-paths-1280/error-context.md
+
+  2) tests/e2e/ehime-rc2-publication.spec.mjs:11:3 › RC2 real 19 unapproved IDs excluded on all public paths 390
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  0
+    + Received  + 10
+
+      Array [
+    +   "kane_no_kami_no_hi",
+    +   "nobiagari",
+    +   "yosuzume",
+    +   "kihoku_oni_cluster",
+    +   "uwakai_sea_mystery_cluster",
+    +   "ishiteji_emon_saburo_cluster",
+    +   "dogo_myth_cluster",
+    +   "ishizuchi_tengu_cluster",
+    +   "iyo_basan_cluster",
+    +   "matsuyama_tanuki_cluster",
+        "uwajima_ushioni_cluster",
+      ]
+
+    Call Log:
+    - Timeout 10000ms exceeded while waiting on the predicate
+
+      59 |     await book.evaluate((el,id)=>el.dataset.notebook=id,ids[1]);
+      60 |     await book.click();
+    > 61 |     await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('ehimeLegendNotebook')))).toEqual([core[0].id]);
+         |                                                                                                       ^
+      62 |     await book.evaluate((el,id)=>el.dataset.notebook=id,core[0].id);
+      63 |     await page.getByRole('button',{name:'地図',exact:true}).click();
+      64 |     await expect(page.locator('#mapLegendList button')).toHaveCount(11);
+        at /workspace/scratch/f905c37b7712/repo/tests/e2e/ehime-rc2-publication.spec.mjs:61:103
+
+    Error Context: test-results/ehime-rc2-publication-RC2--03f89-ded-on-all-public-paths-390/error-context.md
+
+  2 failed
+    tests/e2e/ehime-rc2-publication.spec.mjs:11:3 › RC2 real 19 unapproved IDs excluded on all public paths 1280
+    tests/e2e/ehime-rc2-publication.spec.mjs:11:3 › RC2 real 19 unapproved IDs excluded on all public paths 390
+  36 passed (3.3m)

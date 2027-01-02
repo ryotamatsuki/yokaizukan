@@ -1,0 +1,27 @@
+PASS official municipality code/name: 54 candidates, 20 municipalities
+PASS derived progress JSON and Markdown: {'candidates': {'preliminary': 54, 'accepted': 0, 'pending': 54, 'priorityForResearch': 19, 'regionalOrMergeReview': 6, 'holdForMoreEvidence': 29, 'withRecordedObservation': 35, 'withDirectSourceOrNameObservation': 34}, 'pilotCounts': {'drafts': 5, 'sources': 6, 'extractedClaimsPendingIndependentReview': 20, 'rightsPending': 35, 'locationProposals': 5}, 'allDraftCounts': {'drafts': 19, 'sources': 26, 'claimRows': 56, 'rightsElements': 133, 'locationProposals': 19, 'approved': 0}, 'municipalities': 20, 'firstPassScreened': 54, 'publicCount': 11}
+PASS reject: same wrong code in forward and reverse indexes — official code/name mismatch: ehime-azukiarai
+PASS reject: code and municipality name both changed — candidate geography preflight changed: ehime-azukiarai
+PASS reject: unknown code — invalid codes: matsuyama-yugafuchi
+PASS reject: missing reverse index row — missing/unknown municipality
+PASS reject: duplicate reverse candidate — duplicate reverse index: 38201
+PASS reject: ledger location code changed — ledger location code mismatch: matsuyama-yugafuchi
+PASS reject: priority municipality name changed — priority municipality differs
+PASS reject: review coverage missing — candidate geography audit coverage
+PASS reject: stale candidate count — progress.json stale derived values; run --refresh
+PASS reject: stale pilot claim count — progress.json stale derived values; run --refresh
+PASS reject: stale all-draft claim count — progress.json stale derived values; run --refresh
+PASS reject: stale candidate KPI denominator — progress.json stale derived values; run --refresh
+PASS reject: fabricated approval — RC2 cannot infer a real approval from ledger flags
+PASS reject: stale Markdown count
+PASS negative tests: 14
+PASS 14 additional draft ledger records and publication rejection 14/14
+PASS provisional discovery pathways 20/20, extra drafts 14/14, draft image integrity 5/5
+PASS reject premature publishing: pilot-seiyo-enko-komainu
+PASS reject premature publishing: pilot-kumakogen-yamanba
+PASS reject premature publishing: pilot-tobe-donko
+PASS reject premature publishing: pilot-kihoku-tanukiiwa
+PASS reject premature publishing: pilot-masaki-takihime
+PASS draft integrity: 54 candidates, 20 municipal records, 19 research priorities, 5 pilot drafts; no public candidates
+PASS ledger structure pilot-ledger.json {'candidates': 5, 'sources': 6, 'claims': 20, 'rights': 35, 'locations': 5, 'publication': 5}
+PASS ledger structure priority-draft-ledger.json {'candidates': 14, 'sources': 20, 'claims': 36, 'rights': 98, 'locations': 14, 'publication': 14}

@@ -1,0 +1,9 @@
+2027-01-02T03:04:16.7700676Z ##[group]Run git diff --check origin/main...HEAD
+2027-01-02T03:04:16.7700988Z [36;1mgit diff --check origin/main...HEAD[0m
+2027-01-02T03:04:17.0324289Z docs/ehime-expansion/rc28-finalization/benchmark.mjs:72: new blank line at EOF.
+2027-01-02T03:04:17.0324988Z docs/ehime-expansion/rc28-finalization/browser-check.mjs:105: new blank line at EOF.
+2027-01-02T03:04:17.0325528Z docs/ehime-expansion/rc28-finalization/preview.py:56: new blank line at EOF.
+2027-01-02T03:04:17.0352717Z ##[error]Process completed with exit code 2.
+2027-01-02T03:04:20.2379517Z Error: Cannot find package '@playwright/test' imported from /home/runner/work/yokaizukan/yokaizukan/playwright.config.mjs
+2027-01-02T03:04:20.2426164Z   code: 'ERR_MODULE_NOT_FOUND'
+2027-01-02T03:04:20.2962291Z ##[error]Process completed with exit code 1.

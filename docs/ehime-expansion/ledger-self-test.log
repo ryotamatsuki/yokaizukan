@@ -1,0 +1,30 @@
+PASS: rights state/use matrix 54 cases
+PASS reject: pending rights
+PASS reject: blocked rights
+PASS reject: facts_only cannot copy image
+PASS reject: discovery not evidence
+PASS reject: unread source
+PASS reject: missing locator
+PASS reject: unknown source
+PASS reject: unapproved candidate
+PASS reject: missing approval
+PASS reject: unreviewed claim
+PASS reject: unregistered rights
+PASS reject: duplicate claim id
+PASS reject: office as site
+PASS reject: location without evidence
+PASS reject: unrecognized publication status
+PASS reject: duplicate manifest claim
+PASS reject: unlisted rights record
+PASS reject: missing selection review
+PASS reject: self selection review
+PASS reject: failed candidate decision
+PASS reject: editorial score under 8
+PASS reject: zero editorial rubric
+PASS reject: mismatched approval article
+PASS reject: self claim review
+PASS reject: self rights review
+PASS reject: unreviewed location
+PASS reject: unknown location pin
+PASS reject: draft dangling source
+PASS: positive synthetic fixture and 28 rejection tests

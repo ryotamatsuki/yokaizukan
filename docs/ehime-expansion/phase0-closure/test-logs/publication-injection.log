@@ -1,0 +1,10 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Running 2 tests using 1 worker
+
+(node:33) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/ehime-rc2-publication.spec.mjs:11:3 › RC2 real 19 unapproved IDs excluded on all public paths 1280 (21.2s)
+  ✓  2 tests/e2e/ehime-rc2-publication.spec.mjs:11:3 › RC2 real 19 unapproved IDs excluded on all public paths 390 (9.8s)
+
+  2 passed (34.0s)

@@ -1,0 +1,104 @@
+{
+  "scope": "独立レビュー用入力の固定記録。署名・承認・本番パックではない。後続変更時には対象SHAを再固定し差分確認する。",
+  "testedCommit": "b07436eae8ac525d9c8a32f436589cb968127d5f",
+  "baseMain": "55a6d5155c009a403c6347b5e08b752b9b8209dc",
+  "articleIds": [
+    "P01",
+    "P02",
+    "P03",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P19"
+  ],
+  "held": [
+    "P04",
+    "P18"
+  ],
+  "inventory": [
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/animation-manifest.json",
+      "gitBlob": "70e5f7eca532dc8f6c9d08bf8567c9eeff09a4dc"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/animation-rights-audit.json",
+      "gitBlob": "43a11b38c3fec658b24e9c770dd31e11c9aa4235"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/evidence-audit.json",
+      "gitBlob": "8e7af671ac9390e4bc95da59f1e18295a6843559"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/geographic-audit.json",
+      "gitBlob": "2cf4eeaff8843c02f0bec0961c9f9de988c7bb77"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/image-review.md",
+      "gitBlob": "5e78f6b7fa44c058303be3d2a8248e9bc24e4920"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/images.json",
+      "gitBlob": "35652697937f1348be71fd183fb743cebea11e7b"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/images/P01.webp",
+      "gitBlob": "2d2c56b25e208aedefa223eb17a5de6c9a5260eb"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/images/P10.webp",
+      "gitBlob": "0eb8e872d10e8f6625b9947a5fbe7c6634b27a33"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/images/P11.webp",
+      "gitBlob": "ae6ba857ed2509850bfd632ab9b0451565e652cb"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/images/P12.webp",
+      "gitBlob": "0310a51c7783f7e86122b45aabd6c362f74aaf22"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/images/P16.webp",
+      "gitBlob": "ecfdf3a839af793bd4d175023c1d5f88f3f1f91c"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/revised-articles.json",
+      "gitBlob": "ca908559eff7436c2f9615054b4016535e1777d7"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/revised-editorial-scores.json",
+      "gitBlob": "e5900a7566d58583127b3d39df80d3d83fb1fd4a"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/rights-audit.json",
+      "gitBlob": "1cb52adac5d87c7725b343c5b1d87784b56ecb40"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/scene.css",
+      "gitBlob": "ee13d1f54553f54c3c6a2e9b68a47c1cea67cdfc"
+    },
+    {
+      "path": "docs/ehime-expansion/rc28-finalization/scene.js",
+      "gitBlob": "141d2b9815aee753136a259719aab2d9f3854ca2"
+    }
+  ],
+  "reviewerChecks": [
+    "全固有主張の再抽出、意味整合・異伝・書誌・原典の独立照合",
+    "187記事要素と168演出要素の利用条件および画像の来歴・配信権利",
+    "17件のコード・地点精度、代替座標なし",
+    "全28件の時間的演出25点評価、保護11の変更方針",
+    "正式公開集合のH/Q/T検証、M0.5と固定版公開承認（別段階）"
+  ],
+  "reviewerSignature": null,
+  "ownerSignature": null,
+  "approved": false
+}

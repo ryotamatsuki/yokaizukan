@@ -1,0 +1,131 @@
+JOB 164873009053
+2027-01-02T03:09:55.7512100Z PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+2027-01-02T03:09:55.7512715Z PASS reject published
+2027-01-02T03:09:55.7512931Z PASS reject coordinate
+2027-01-02T03:09:55.7513132Z PASS reject story
+2027-01-02T03:09:55.7513316Z PASS reject held
+2027-01-02T03:09:55.7513502Z PASS reject source
+2027-01-02T03:09:55.7513683Z PASS reject image
+2027-01-02T03:09:55.7513960Z PASS animation IDs, headings, profiles, rights inventory
+2027-01-02T03:09:55.7514249Z PASS reject animation missing
+2027-01-02T03:09:55.7514493Z PASS reject animation duplicate
+2027-01-02T03:09:55.7514745Z PASS reject animation wrong_heading
+2027-01-02T03:09:55.7515017Z PASS reject animation unknown_profile
+2027-01-02T03:09:55.7515277Z PASS reject animation bad_atmosphere
+2027-01-02T03:09:55.7515531Z PASS reject animation rights_approved
+2027-01-02T03:10:03.9176891Z PASS 1280 full uwajima_ushioni_cluster
+2027-01-02T03:10:08.5345268Z PASS 1280 full matsuyama_tanuki_cluster
+2027-01-02T03:10:13.4012195Z PASS 1280 full iyo_basan_cluster
+2027-01-02T03:10:18.5339852Z PASS 1280 full ishizuchi_tengu_cluster
+2027-01-02T03:10:22.8997143Z PASS 1280 full dogo_myth_cluster
+2027-01-02T03:10:27.5337092Z PASS 1280 full ishiteji_emon_saburo_cluster
+2027-01-02T03:10:32.3990603Z PASS 1280 full uwakai_sea_mystery_cluster
+2027-01-02T03:10:37.5330353Z PASS 1280 full kihoku_oni_cluster
+2027-01-02T03:10:41.8988969Z PASS 1280 full yosuzume
+2027-01-02T03:10:46.5164092Z PASS 1280 full nobiagari
+2027-01-02T03:10:51.3817624Z PASS 1280 full kane_no_kami_no_hi
+2027-01-02T03:10:56.6535789Z PASS 1280 full pilot-seiyo-enko-komainu
+2027-01-02T03:11:01.1846627Z PASS 1280 full pilot-kumakogen-yamanba
+2027-01-02T03:11:05.9664466Z PASS 1280 full pilot-tobe-donko
+2027-01-02T03:11:11.0131718Z PASS 1280 full pilot-masaki-takihime
+2027-01-02T03:11:16.3113059Z PASS 1280 full draft-matsuyama-yugafuchi
+2027-01-02T03:11:20.7936637Z PASS 1280 full draft-imabari-taizakihana
+2027-01-02T03:11:25.7501898Z PASS 1280 full draft-niihama-kojoro
+2027-01-02T03:11:30.7027518Z PASS 1280 full draft-saijo-kizaemon
+2027-01-02T03:11:35.9993636Z PASS 1280 full draft-saijo-ikigi
+2027-01-02T03:11:40.4503905Z PASS 1280 full draft-saijo-yagedani
+2027-01-02T03:11:45.2357936Z PASS 1280 full draft-saijo-ema
+2027-01-02T03:11:50.2683697Z PASS 1280 full draft-saijo-hyotan
+2027-01-02T03:11:55.5326146Z PASS 1280 full draft-kumakogen-nue
+2027-01-02T03:12:00.0844295Z PASS 1280 full draft-tobe-omori-oni
+2027-01-02T03:12:04.8671810Z PASS 1280 full draft-ehime-headless-horse
+2027-01-02T03:12:09.9159950Z PASS 1280 full draft-ehime-nureonago
+2027-01-02T03:12:15.1796806Z PASS 1280 full draft-ainan-notsugo
+2027-01-02T03:12:15.6960520Z PASS navigation full 1280
+2027-01-02T03:12:15.6979656Z PASS zero page or resource errors
+2027-01-02T03:12:17.7012046Z Artifact download URL: https://github.com/ryotamatsuki/yokaizukan/actions/runs/53240065398/artifacts/18441338515
+
+JOB 164873009071
+2027-01-02T03:10:07.7125936Z PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+2027-01-02T03:10:07.7126546Z PASS reject published
+2027-01-02T03:10:07.7126946Z PASS reject coordinate
+2027-01-02T03:10:07.7127205Z PASS reject story
+2027-01-02T03:10:07.7127416Z PASS reject held
+2027-01-02T03:10:07.7127755Z PASS reject source
+2027-01-02T03:10:07.7128002Z PASS reject image
+2027-01-02T03:10:07.7128350Z PASS animation IDs, headings, profiles, rights inventory
+2027-01-02T03:10:07.7128682Z PASS reject animation missing
+2027-01-02T03:10:07.7128967Z PASS reject animation duplicate
+2027-01-02T03:10:07.7129247Z PASS reject animation wrong_heading
+2027-01-02T03:10:07.7129578Z PASS reject animation unknown_profile
+2027-01-02T03:10:07.7129885Z PASS reject animation bad_atmosphere
+2027-01-02T03:10:07.7130213Z PASS reject animation rights_approved
+2027-01-02T03:10:16.4690488Z PASS 390 full uwajima_ushioni_cluster
+2027-01-02T03:10:22.1182327Z PASS 390 full matsuyama_tanuki_cluster
+2027-01-02T03:10:27.1508174Z PASS 390 full iyo_basan_cluster
+2027-01-02T03:10:33.2847791Z PASS 390 full ishizuchi_tengu_cluster
+2027-01-02T03:10:37.8175206Z PASS 390 full dogo_myth_cluster
+2027-01-02T03:10:43.4839753Z PASS 390 full ishiteji_emon_saburo_cluster
+2027-01-02T03:10:48.5174404Z PASS 390 full uwakai_sea_mystery_cluster
+2027-01-02T03:10:54.6336413Z PASS 390 full kihoku_oni_cluster
+2027-01-02T03:10:59.1661230Z PASS 390 full yosuzume
+2027-01-02T03:11:04.7997371Z PASS 390 full nobiagari
+2027-01-02T03:11:09.8333029Z PASS 390 full kane_no_kami_no_hi
+2027-01-02T03:11:15.1848662Z PASS 390 full pilot-seiyo-enko-komainu
+2027-01-02T03:11:20.6409444Z PASS 390 full pilot-kumakogen-yamanba
+2027-01-02T03:11:26.3569420Z PASS 390 full pilot-tobe-donko
+2027-01-02T03:11:32.3072795Z PASS 390 full pilot-masaki-takihime
+2027-01-02T03:11:38.5071591Z PASS 390 full draft-matsuyama-yugafuchi
+2027-01-02T03:11:43.9737400Z PASS 390 full draft-imabari-taizakihana
+2027-01-02T03:11:49.6900049Z PASS 390 full draft-niihama-kojoro
+2027-01-02T03:11:55.6642783Z PASS 390 full draft-saijo-kizaemon
+2027-01-02T03:12:01.8565905Z PASS 390 full draft-saijo-ikigi
+2027-01-02T03:12:07.3228588Z PASS 390 full draft-saijo-yagedani
+2027-01-02T03:12:13.0559505Z PASS 390 full draft-saijo-ema
+2027-01-02T03:12:19.0376936Z PASS 390 full draft-saijo-hyotan
+2027-01-02T03:12:25.2222896Z PASS 390 full draft-kumakogen-nue
+2027-01-02T03:12:30.7145776Z PASS 390 full draft-tobe-omori-oni
+2027-01-02T03:12:36.4213171Z PASS 390 full draft-ehime-headless-horse
+2027-01-02T03:12:42.3875413Z PASS 390 full draft-ehime-nureonago
+2027-01-02T03:12:48.5778356Z PASS 390 full draft-ainan-notsugo
+2027-01-02T03:12:49.2318392Z PASS navigation full 390
+2027-01-02T03:12:49.2321643Z PASS zero page or resource errors
+2027-01-02T03:12:51.1611182Z Artifact download URL: https://github.com/ryotamatsuki/yokaizukan/actions/runs/53240065398/artifacts/18442795278
+
+JOB 164873009297
+2027-01-02T03:09:42.1472207Z PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+2027-01-02T03:09:42.1472475Z PASS reject published
+2027-01-02T03:09:42.1472631Z PASS reject coordinate
+2027-01-02T03:09:42.1472782Z PASS reject story
+2027-01-02T03:09:42.1473034Z PASS reject held
+2027-01-02T03:09:42.1473208Z PASS reject source
+2027-01-02T03:09:42.1473343Z PASS reject image
+2027-01-02T03:09:42.1473539Z PASS animation IDs, headings, profiles, rights inventory
+2027-01-02T03:09:42.1473745Z PASS reject animation missing
+2027-01-02T03:09:42.1473925Z PASS reject animation duplicate
+2027-01-02T03:09:42.1474105Z PASS reject animation wrong_heading
+2027-01-02T03:09:42.1474293Z PASS reject animation unknown_profile
+2027-01-02T03:09:42.1474650Z PASS reject animation bad_atmosphere
+2027-01-02T03:09:42.1474838Z PASS reject animation rights_approved
+2027-01-02T03:09:45.0232601Z PASS keyboard, dynamic reduced motion, offscreen cancellation, focus restore, reflow 360
+2027-01-02T03:09:45.0253333Z PASS zero page or resource errors
+2027-01-02T03:09:46.3538689Z Artifact download URL: https://github.com/ryotamatsuki/yokaizukan/actions/runs/53240065398/artifacts/18442655082
+
+JOB 164873009358
+2027-01-02T03:09:53.7444775Z PASS 17 candidates, 187 uses, evidence links, geography, image hashes
+2027-01-02T03:09:53.7445428Z PASS reject published
+2027-01-02T03:09:53.7445742Z PASS reject coordinate
+2027-01-02T03:09:53.7446048Z PASS reject story
+2027-01-02T03:09:53.7446365Z PASS reject held
+2027-01-02T03:09:53.7446652Z PASS reject source
+2027-01-02T03:09:53.7446983Z PASS reject image
+2027-01-02T03:09:53.7447358Z PASS animation IDs, headings, profiles, rights inventory
+2027-01-02T03:09:53.7447765Z PASS reject animation missing
+2027-01-02T03:09:53.7448136Z PASS reject animation duplicate
+2027-01-02T03:09:53.7448478Z PASS reject animation wrong_heading
+2027-01-02T03:09:53.7448883Z PASS reject animation unknown_profile
+2027-01-02T03:09:53.7449236Z PASS reject animation bad_atmosphere
+2027-01-02T03:09:53.7449587Z PASS reject animation rights_approved
+2027-01-02T03:09:57.0286360Z PASS keyboard, dynamic reduced motion, offscreen cancellation, focus restore, reflow 640
+2027-01-02T03:09:57.0291226Z PASS zero page or resource errors
+2027-01-02T03:09:58.5208292Z Artifact download URL: https://github.com/ryotamatsuki/yokaizukan/actions/runs/53240065398/artifacts/18441522831

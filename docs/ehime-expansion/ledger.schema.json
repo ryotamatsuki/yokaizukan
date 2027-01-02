@@ -1,0 +1,658 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ehime expansion research ledger (draft)",
+  "description": "Structural draft; does not certify factual or legal validity. Cross-reference and publication checks are separate.",
+  "type": "object",
+  "required": [
+    "candidates",
+    "sources",
+    "claims",
+    "rights",
+    "locations",
+    "publication"
+  ],
+  "properties": {
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "municipalityCodes",
+          "historicalPlace",
+          "traditionType",
+          "discoveryUrls",
+          "sourceHints",
+          "duplicateStatus",
+          "disposition",
+          "dispositionReason",
+          "checkedAt"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "municipalityCodes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "historicalPlace": {
+            "type": "string",
+            "minLength": 1
+          },
+          "traditionType": {
+            "type": "string",
+            "minLength": 1
+          },
+          "discoveryUrls": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "sourceHints": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "duplicateStatus": {
+            "type": "string",
+            "minLength": 1
+          },
+          "disposition": {
+            "enum": [
+              "pending",
+              "accepted",
+              "rejected",
+              "merged",
+              "held"
+            ]
+          },
+          "dispositionReason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "checkedAt": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "role",
+          "sourceType",
+          "title",
+          "authorOrEditor",
+          "year",
+          "edition",
+          "locator",
+          "url",
+          "accessedAt",
+          "verified",
+          "verifiedScope"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "enum": [
+              "discovery",
+              "evidence"
+            ]
+          },
+          "sourceType": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "authorOrEditor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "year": {
+            "type": [
+              "integer",
+              "string",
+              "null"
+            ]
+          },
+          "edition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "accessedAt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verified": {
+            "type": "boolean"
+          },
+          "verifiedScope": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "articleId",
+          "statement",
+          "sourceIds",
+          "locatorBySource",
+          "verificationStatus",
+          "reviewNote"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "articleId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "statement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "locatorBySource": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "verificationStatus": {
+            "enum": [
+              "pending",
+              "verified",
+              "rejected"
+            ]
+          },
+          "reviewNote": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewedAt": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "rights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "articleId",
+          "elementId",
+          "useKind",
+          "state",
+          "basis",
+          "basisUrl",
+          "checkedAt",
+          "reviewer",
+          "reviewed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "articleId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "elementId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "useKind": {
+            "enum": [
+              "facts",
+              "quotation",
+              "image",
+              "map",
+              "original_text",
+              "original_image"
+            ]
+          },
+          "state": {
+            "enum": [
+              "pending",
+              "blocked",
+              "facts_only",
+              "original_verified",
+              "public_domain_verified",
+              "licensed_verified",
+              "permission_verified",
+              "quotation_reviewed"
+            ]
+          },
+          "basis": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basisUrl": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "checkedAt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed": {
+            "type": "boolean"
+          },
+          "assetPath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "assetSha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "elementId": {
+                  "const": "image"
+                },
+                "reviewed": {
+                  "const": true
+                }
+              },
+              "required": [
+                "elementId",
+                "reviewed"
+              ]
+            },
+            "then": {
+              "required": [
+                "assetPath",
+                "assetSha256"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "locations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "articleId",
+          "municipalityCodes",
+          "historicalPlace",
+          "precision",
+          "sourceIds",
+          "checkedAt",
+          "reviewNote"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "articleId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "municipalityCodes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "historicalPlace": {
+            "type": "string",
+            "minLength": 1
+          },
+          "precision": {
+            "enum": [
+              "exact",
+              "site",
+              "locality",
+              "municipality",
+              "regional",
+              "broad_historical_area",
+              "marine",
+              "multiple_locations",
+              "unknown"
+            ]
+          },
+          "sourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "checkedAt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewNote": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewedAt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reviewed": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "publication": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "articleId",
+          "candidateId",
+          "status",
+          "approvalRef",
+          "evidenceSourceIds",
+          "claimIds",
+          "rightsIds",
+          "elementIds",
+          "locationId"
+        ],
+        "properties": {
+          "articleId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "candidateId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "approved",
+              "published"
+            ]
+          },
+          "approvalRef": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidenceSourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "claimIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "rightsIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "elementIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "locationId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "approval": {
+            "type": "object",
+            "required": [
+              "ref",
+              "date",
+              "approver",
+              "articleId"
+            ],
+            "properties": {
+              "ref": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date": {
+                "type": "string",
+                "minLength": 1
+              },
+              "approver": {
+                "type": "string",
+                "minLength": 1
+              },
+              "articleId": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "selectionReview": {
+            "type": "object",
+            "required": [
+              "reviewer",
+              "producer",
+              "date",
+              "recordRef",
+              "decisions",
+              "editorialScores"
+            ],
+            "properties": {
+              "reviewer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "producer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "date": {
+                "type": "string",
+                "minLength": 1
+              },
+              "recordRef": {
+                "type": "string",
+                "minLength": 1
+              },
+              "decisions": {
+                "type": "object",
+                "required": [
+                  "independence",
+                  "localSpecificity",
+                  "evidence",
+                  "rights",
+                  "geography",
+                  "editorial"
+                ],
+                "properties": {
+                  "independence": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "localSpecificity": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "evidence": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "rights": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "geography": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  },
+                  "editorial": {
+                    "enum": [
+                      "pass",
+                      "hold",
+                      "fail"
+                    ]
+                  }
+                }
+              },
+              "editorialScores": {
+                "type": "object",
+                "required": [
+                  "localSpecificity",
+                  "evidence",
+                  "originality",
+                  "childReadability",
+                  "structure"
+                ],
+                "properties": {
+                  "localSpecificity": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "evidence": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "originality": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "childReadability": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "structure": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  }
+                }
+              }
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "enum": [
+                    "approved",
+                    "published"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "approval",
+                "selectionReview"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

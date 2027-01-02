@@ -1,0 +1,2303 @@
+{
+  "schemaVersion": 1,
+  "status": "preliminary_discovery_only",
+  "checkedAt": "2026-12-30",
+  "candidates": [
+    {
+      "id": "matsuyama-yugafuchi",
+      "title": "湧ヶ淵の蛇伝承",
+      "municipalityCodes": [
+        "38201"
+      ],
+      "municipality": "松山市",
+      "historicalPlace": "湧ヶ淵",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime"
+      ],
+      "sourceHints": [
+        "https://www.iyokannet.jp/spot/4249"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.iyokannet.jp/spot/4249",
+          "locator": "湧ヶ淵の個別解説",
+          "observation": "石手川上流の大蛇伝承。通行規制あり。日文研0700483は検索で見つけたが本文取得失敗。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "matsuyama-yuzuki-fox",
+      "title": "河野氏と化け狐",
+      "municipalityCodes": [
+        "38201"
+      ],
+      "municipality": "松山市",
+      "historicalPlace": "道後・湯築城",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "本朝故事因縁集巻二・伊予温故録"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "ehime-headless-horse",
+      "title": "伊予の首なし馬",
+      "municipalityCodes": [
+        "38201",
+        "38207"
+      ],
+      "municipality": "松山市・大洲市",
+      "historicalPlace": "松山市御幸寺山付近・大洲市春賀（その他の記録は統合検討）",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "予陽郡郷俚諺集・大洲妖怪録"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "ozu-ubagai",
+          "toon-tonosanmichi"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "首なし馬",
+          "observation": "松山と大洲を含む複数の個別伝承。ナワメ筋との関係を県史が考察。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38201"
+        ],
+        "sourceUrls": [
+          "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗下「首なし馬」御幸寺山・春賀の段落を確認。",
+        "independentRecheck": "pending"
+      }
+    },
+    {
+      "id": "matsuyama-takabozu",
+      "title": "横谷のタカタカ坊主",
+      "municipalityCodes": [
+        "38201"
+      ],
+      "municipality": "松山市",
+      "historicalPlace": "旧北条市横谷",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "nobiagari",
+      "disposition": "pending",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "nobiagari"
+        ],
+        "legacyIdsOfConcern": [
+          "nobiagari"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "地域差として扱う方針。県史同節。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ノビアガリ・タカタカ坊主",
+          "observation": "旧北条市横谷の伸長する怪異。既存伸上りの地域差候補。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "regional_record_or_merge_review"
+    },
+    {
+      "id": "imabari-narabarayama",
+      "title": "奈良原山の牛と信仰",
+      "municipalityCodes": [
+        "38202"
+      ],
+      "municipality": "今治市",
+      "historicalPlace": "奈良原山",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime"
+      ],
+      "sourceHints": [
+        "楢原山の縁起・旧玉川町資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "imabari-taizakihana",
+      "title": "鯛崎鼻の地蔵と鯨",
+      "municipalityCodes": [
+        "38202"
+      ],
+      "municipality": "今治市",
+      "historicalPlace": "旧宮窪町鯛崎鼻",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "宮窪町郷土資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "鯨の礼参り記録",
+          "observation": "旧宮窪町の鯨と地蔵の伝承。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+          "locator": "文化振興課・鯛崎島の地蔵",
+          "observation": "現代アニメとは権利を分離。地蔵と民話の場所を確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "uwajima-seibei",
+      "title": "清兵衛を祀る伝承",
+      "municipalityCodes": [
+        "38203"
+      ],
+      "municipality": "宇和島市",
+      "historicalPlace": "市域（地点未確認）",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime"
+      ],
+      "sourceHints": [
+        "宇和島市史・祭祀資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "uwajima-hakutaku",
+      "title": "藩札と白澤",
+      "municipalityCodes": [
+        "38203"
+      ],
+      "municipality": "宇和島市",
+      "historicalPlace": "宇和島藩",
+      "traditionType": "古典・図像",
+      "discoveryUrls": [
+        "https://i-rekihaku.jp/research/monogatari/article/071.html"
+      ],
+      "sourceHints": [
+        "愛媛県歴史文化博物館・藩札の来歴"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "yawatahama-ryutanji",
+      "title": "龍潭寺の子育て幽霊",
+      "municipalityCodes": [
+        "38204"
+      ],
+      "municipality": "八幡浜市",
+      "historicalPlace": "保内町川之石",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime/%E5%85%AB%E5%B9%A1%E6%B5%9C%E5%B8%82"
+      ],
+      "sourceHints": [
+        "寺院縁起・保内町誌"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "yawatahama-heike",
+      "title": "平家谷の落人伝承",
+      "municipalityCodes": [
+        "38204"
+      ],
+      "municipality": "八幡浜市",
+      "historicalPlace": "保内町平家谷",
+      "traditionType": "歴史伝説",
+      "discoveryUrls": [
+        "https://www.city.yawatahama.ehime.jp/doc/2022060100030/"
+      ],
+      "sourceHints": [
+        "保内町誌・市公式解説"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.yawatahama.ehime.jp/doc/2014091600023/",
+          "locator": "平家谷の由来",
+          "observation": "落人の地名由来と祭礼の記録。子ども向け編集・歴史と伝承の峻別が必要。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "niihama-kojoro",
+      "title": "小女郎狸",
+      "municipalityCodes": [
+        "38205"
+      ],
+      "municipality": "新居浜市",
+      "historicalPlace": "一宮神社",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://life.city.niihama.ehime.jp/blog/3478/"
+      ],
+      "sourceHints": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki",
+          "inugami_gyobu"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "saijo-kizaemon"
+        ],
+        "note": "松山の講談とは別の新居浜の祭祀・個別伝承。ただし狸テーマ関連。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説",
+          "observation": "一宮神社の小女郎狸の個別説明。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.iyokannet.jp/spot/1808",
+          "locator": "一宮神社",
+          "observation": "一番楠と祠、所在地の裏付け。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "niihama-yohei",
+      "title": "与平狸",
+      "municipalityCodes": [
+        "38205"
+      ],
+      "municipality": "新居浜市",
+      "historicalPlace": "市内（地点未確認）",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "新居浜市史・個別の民俗記録"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "個別記録がないため独立性保留。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説・列挙",
+          "observation": "名前のみ確認。個別話・所在地・背景は未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "saijo-kizaemon",
+      "title": "喜左衛門狸",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "大喜味神社",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html"
+      ],
+      "sourceHints": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "niihama-kojoro"
+        ],
+        "note": "西条の固有祭祀・個別記録、松山騒動とは別記事候補。小女郎との関係を統合判断。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説",
+          "observation": "旧東予市の祠と長福寺に結びつく記録。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+          "locator": "喜左衛門狸",
+          "observation": "西条市による個別伝承の現代再話。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-ikigi",
+      "title": "生木地蔵と天邪鬼",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "丹原・四尾山麓 生木山正善寺",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+        "https://j-folklore.com/ronko/theme/oni/zenkoku"
+      ],
+      "sourceHints": [
+        "日本伝説大系 第12巻",
+        "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+        "福田晃編『日本伝説大系 第12巻 四国編』みずうみ書房1982.9、NDL書誌ID 000001580464／請求記号 KG745-137。原文未読、論考が引く今井の事例は独立閲覧待ち。",
+        "https://ndlsearch.ndl.go.jp/books/R100000002-I000001580464"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "kobodaishi_legend",
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishiteji_emon_saburo_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "kobodaishi_legend",
+          "emon_saburo"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "同じ弘法大師を主題とするが地蔵・天邪鬼の別伝承。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+          "locator": "生木のお地蔵さん",
+          "observation": "丹原の地蔵と天邪鬼に関する民話。衛門三郎とは筋・対象地が異なる候補。現物確認待ち。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+          "locator": "PDF 5頁「10 おしぶの森（生木地蔵）」",
+          "observation": "正善寺の本尊・生木地蔵と四尾山の位置関係、別称の耳欠け地蔵、天邪鬼の伝承を確認。地域資料PDF第5頁（印刷頁80）の紙面を再確認し、市民話ページと同じく楠と読める。伝承内の木であり、実物の材を断定しない。情報の共通原資料は未調査。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-yagedani",
+      "title": "ヤゲ谷の化け猫",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "峯〜千原",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html"
+      ],
+      "sourceHints": [
+        "市公式個別ページ・旧町村誌"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+          "locator": "ヤゲ谷の化猫退治",
+          "observation": "峯と千原の間の猫伝承。現代再話の全文は使用しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-enko",
+      "title": "過行橋のえんこ",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "過行橋",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html"
+      ],
+      "sourceHints": [
+        "市公式個別ページ・採集記録"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "seiyo-enko-komainu",
+      "disposition": "pending",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "seiyo-enko-komainu",
+          "matsuno-enko"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0016.html",
+          "locator": "えんこの話",
+          "observation": "過行橋に結びつく猿猴の伝承。危険な民間療法・家庭の特定につながる記述は掲載対象外。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "regional_record_or_merge_review"
+    },
+    {
+      "id": "saijo-hyotan",
+      "title": "ひょうたん池の伝承",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "国安",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html"
+      ],
+      "sourceHints": [
+        "旧町村誌"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+          "locator": "ひょうたん池の伝説",
+          "observation": "国安の池と大蛙・大蛇、水の重要性に関する伝承。現代の位置・塚の現存は未検証。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-ema",
+      "title": "桑村の絵馬伝説",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "桑村",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html"
+      ],
+      "sourceHints": [
+        "市公式個別ページ"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+          "locator": "手綱を付けられた絵馬",
+          "observation": "桑村の絵馬と馬に関する伝承。原物・所在地・年代を未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "saijo-kaigura",
+      "title": "神楽の不思議な伝承",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipality": "西条市",
+      "historicalPlace": "黒龍神社とされる（要確認）",
+      "traditionType": "祭礼",
+      "discoveryUrls": [
+        "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html"
+      ],
+      "sourceHints": [
+        "市公式個別ページ・神社資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishizuchi_tengu_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "horagai_sound"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "音の怪異の類似はあるが同一とは判断しない。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0013.html",
+          "locator": "不思議な神かぐら",
+          "observation": "祭日に聞こえる音の伝承。音の方角・神社の同定不明。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "ozu-tarui-jizo",
+      "title": "大洲城下の地蔵と大洲妖怪録",
+      "municipalityCodes": [
+        "38207"
+      ],
+      "municipality": "大洲市",
+      "historicalPlace": "中町一丁目",
+      "traditionType": "古典・信仰",
+      "discoveryUrls": [
+        "https://www.city.ozu.ehime.jp/site/bunkazai/32214.html"
+      ],
+      "sourceHints": [
+        "大洲妖怪録（原本該当箇所）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "ozu-ubagai",
+      "title": "春賀の首なし馬",
+      "municipalityCodes": [
+        "38207"
+      ],
+      "municipality": "大洲市",
+      "historicalPlace": "春賀",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "東門寺・大洲妖怪録"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "ehime-headless-horse",
+      "disposition": "pending",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "ehime-headless-horse"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "首なし馬",
+          "observation": "春賀・祖母井城と東門寺の記録。伊予の首なし馬の地域記録として検討。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "regional_record_or_merge_review"
+    },
+    {
+      "id": "iyo-goshikihama",
+      "title": "五色浜の由来伝承",
+      "municipalityCodes": [
+        "38210"
+      ],
+      "municipality": "伊予市",
+      "historicalPlace": "五色浜",
+      "traditionType": "歴史伝説",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime/%E4%BC%8A%E4%BA%88%E5%B8%82"
+      ],
+      "sourceHints": [
+        "伊予市誌・古い地誌"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.iyo.lg.jp/machizukuri/kanko/guidemap/goshiki.html",
+          "locator": "五色浜",
+          "observation": "平家の姫と地名由来の関連。伝承と歴史を区別。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "iyo-sarei-tengu",
+      "title": "佐礼谷の天狗",
+      "municipalityCodes": [
+        "38210"
+      ],
+      "municipality": "伊予市",
+      "historicalPlace": "中山町佐礼谷",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime/%E4%BC%8A%E4%BA%88%E5%B8%82"
+      ],
+      "sourceHints": [
+        "旧中山町誌・民俗記録"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "ishizuchi_tengu_cluster",
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishizuchi_tengu_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "ishizuchi_tengu",
+          "ishizuchi_shugen"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "石鎚系統かどうか保留。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "shikokuchuo-taise",
+      "title": "鯛寄せ石",
+      "municipalityCodes": [
+        "38213"
+      ],
+      "municipality": "四国中央市",
+      "historicalPlace": "三島神社",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.city.shikokuchuo.ehime.jp/soshiki/2/55086.html"
+      ],
+      "sourceHints": [
+        "郷土資料・神社縁起",
+        "https://www.kaminomachi.or.jp/news/2026/05/%E4%BB%8A%E8%A9%B1%E9%A1%8C%E3%81%AE%E3%80%81%E9%AF%9B%E5%AF%84%E3%81%9B%E7%9F%B3%E3%81%B8%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F/"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.shikokuchuo.ehime.jp/soshiki/2/55086.html",
+          "locator": "鯛寄せ石の物件説明・汐汲み道",
+          "observation": "三島神社の現存石と道の説明を確認。2026年公開のアニメは利用しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.kaminomachi.or.jp/news/2026/05/%E4%BB%8A%E8%A9%B1%E9%A1%8C%E3%81%AE%E3%80%81%E9%AF%9B%E5%AF%84%E3%81%9B%E7%9F%B3%E3%81%B8%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F/",
+          "locator": "歴史考古博物館－高原ミュージアム－2026年5月1日",
+          "observation": "現地取材の物件確認。三島神社境内の石と水を供えたと伝わる窪み。現代アニメや現代再話には依拠しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "shikokuchuo-nennen",
+      "title": "ねんねん狸",
+      "municipalityCodes": [
+        "38213"
+      ],
+      "municipality": "四国中央市",
+      "historicalPlace": "旧伊予三島市",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "伊予三島市史・民俗記録"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "個別記録がないため独立性保留。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "狸伝説・列挙",
+          "observation": "旧伊予三島市の名のみ確認。個別話は未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "seiyo-enko-komainu",
+      "title": "河童の狛犬",
+      "municipalityCodes": [
+        "38214"
+      ],
+      "municipality": "西予市",
+      "historicalPlace": "明浜町高山・若宮神社",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html"
+      ],
+      "sourceHints": [
+        "https://i-rekihaku.jp/research/monogatari/article/168.html",
+        "https://online.bunka.go.jp/heritages/detail/288693"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+          "locator": "市指定 河童の狛犬",
+          "observation": "若宮神社の石像・指定日。P01参照。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://online.bunka.go.jp/heritages/detail/288693",
+          "locator": "解説・原資料（若宮神社蔵）",
+          "observation": "所蔵館の複製と原資料を区別。原資料の製作・寄進年を1881年と記載、鯛を持つ造形と恩返しの伝承。市解説の全国唯一という説明とは事例数が異なる。どちらの全国件数も断定しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "seiyo-edobuchi",
+      "title": "江戸淵の竜神伝承",
+      "municipalityCodes": [
+        "38214"
+      ],
+      "municipality": "西予市",
+      "historicalPlace": "江戸淵",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://www.iyokannet.jp/spot/3741"
+      ],
+      "sourceHints": [
+        "町村史・伝説集"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "seiyo-giant-waraji",
+      "title": "永長の大草履",
+      "municipalityCodes": [
+        "38214"
+      ],
+      "municipality": "西予市",
+      "historicalPlace": "西予市宇和町永長（常居寺・永長橋）",
+      "traditionType": "祭礼",
+      "discoveryUrls": [
+        "https://online.bunka.go.jp/heritages/detail/245921/1"
+      ],
+      "sourceHints": [
+        "文化遺産データ・現地民俗記録",
+        "https://online.bunka.go.jp/heritages/detail/245921"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://online.bunka.go.jp/heritages/detail/245921",
+          "locator": "解説・永長の大草履",
+          "observation": "宇和町永長の大草履の習俗・正月16日・常居寺と永長橋、名称と複数の伝承を確認。既存の神の火や鬼北の鬼と同一視しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "toon-tonosanmichi",
+      "title": "殿さん道の首なし馬",
+      "municipalityCodes": [
+        "38215"
+      ],
+      "municipality": "東温市",
+      "historicalPlace": "旧重信町・志津川",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "重信町の伝説・個別採集記録"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "ehime-headless-horse",
+      "disposition": "pending",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "ehime-headless-horse"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "regional_record_or_merge_review"
+    },
+    {
+      "id": "toon-tengu",
+      "title": "重信町の天狗記録",
+      "municipalityCodes": [
+        "38215"
+      ],
+      "municipality": "東温市",
+      "historicalPlace": "旧重信町（場所精査）",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0190003"
+      ],
+      "sourceHints": [
+        "伊予の民俗等原記録を確認"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "ishizuchi_tengu_cluster",
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishizuchi_tengu_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "ishizuchi_tengu"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "石鎚系統かどうか保留。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "kumakogen-nue",
+      "title": "赤蔵ヶ池の鵺",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "municipality": "久万高原町",
+      "historicalPlace": "赤蔵ヶ池",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://shikoku-tourism.com/spot/12888"
+      ],
+      "sourceHints": [
+        "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=1830128"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.iyokannet.jp/spot/3690",
+          "locator": "赤蔵ヶ池",
+          "observation": "鵺伝承と沢渡の池。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://kuma-kanko.com/spot/spot451/",
+          "locator": "赤蔵ヶ池",
+          "observation": "物理的地理を補足、鵺については記載なし。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "kumakogen-yamanba",
+      "title": "餅なし正月と山姥",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "municipality": "久万高原町",
+      "historicalPlace": "上浮穴郡",
+      "traditionType": "祭礼",
+      "discoveryUrls": [
+        "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C3820135-000"
+      ],
+      "sourceHints": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6456"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "山姥と雪婆を同一とは断定しない。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+          "locator": "正月と餅の民俗・事例15",
+          "observation": "旧美川村高山の山姥と餅断ち。県史オンライン本文確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "masaki-takihime",
+      "title": "瀧姫伝説",
+      "municipalityCodes": [
+        "38401"
+      ],
+      "municipality": "松前町",
+      "historicalPlace": "四ツ黒大権現",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html"
+      ],
+      "sourceHints": [
+        "松前町郷土資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+          "locator": "四ツ黒大権現・瀧姫伝説",
+          "observation": "P05参照、由来は伝承として扱う。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "tobe-donko",
+      "title": "田ノ浦のドンコ",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "municipality": "砥部町",
+      "historicalPlace": "田ノ浦",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=C3820158-000"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗下 p593"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+          "locator": "ドンコの伝説",
+          "observation": "田ノ浦ほかの話す魚。県史オンライン本文確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "tobe-omori-oni",
+      "title": "大森彦七と鬼女",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "municipality": "砥部町",
+      "historicalPlace": "砥部町重地地区・魔住ヶ窪（地蔵堂：重光465）",
+      "traditionType": "古典",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6629"
+      ],
+      "sourceHints": [
+        "太平記・地域採集記録",
+        "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "kihoku_oni_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "kihoku_oni"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "太平記を起点とする別系統。"
+      },
+      "observations": [
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+          "locator": "三 大森彦七",
+          "observation": "太平記巻23と芸能の関係。原典未確認、鬼北の鬼とは別系統。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.town.tobe.ehime.jp/material/files/group/5/sirabetyou2.pdf#page=1",
+          "locator": "PDF 1頁「大森彦七伝説の魔住ヶ窪」・所在地案内",
+          "observation": "重地地区の鬼女伝承と魔住ヶ窪の地蔵堂、砥部町重光465という所在地案内を確認。現代の再話、写真、絵馬画像は利用しない。太平記原典と地元の伝承を別扱い。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "uchiko-onigakudo",
+      "title": "鬼ケ臼洞",
+      "municipalityCodes": [
+        "38422"
+      ],
+      "municipality": "内子町",
+      "historicalPlace": "中川小田深山",
+      "traditionType": "地形伝説",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime/%E5%86%85%E5%AD%90%E7%94%BA"
+      ],
+      "sourceHints": [
+        "小田町誌・中川地区資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "kihoku_oni_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "kihoku_oni",
+          "onigajo_oni"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "鬼の名称のみで独立を確定しない。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "uchiko-omonoishi",
+      "title": "ものいい岩",
+      "municipalityCodes": [
+        "38422"
+      ],
+      "municipality": "内子町",
+      "historicalPlace": "中川",
+      "traditionType": "地形伝説",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime/%E5%86%85%E5%AD%90%E7%94%BA"
+      ],
+      "sourceHints": [
+        "小田町誌・中川地区資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "uchiko-sunamaki",
+      "title": "上川のずなまき",
+      "municipalityCodes": [
+        "38422"
+      ],
+      "municipality": "内子町",
+      "historicalPlace": "上川",
+      "traditionType": "怪異",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime/%E5%86%85%E5%AD%90%E7%94%BA"
+      ],
+      "sourceHints": [
+        "小田町誌・民俗個別資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "uchiko-tokihime",
+      "title": "登貴姫と八房梅",
+      "municipalityCodes": [
+        "38422"
+      ],
+      "municipality": "内子町",
+      "historicalPlace": "旧小田町寺村",
+      "traditionType": "歴史伝説",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628"
+      ],
+      "sourceHints": [
+        "寺院・小田町誌"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "ikata-amidaike",
+      "title": "阿弥陀池の由来",
+      "municipalityCodes": [
+        "38442"
+      ],
+      "municipality": "伊方町",
+      "historicalPlace": "伊方町井野浦・阿弥陀池",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://www.town.ikata.ehime.jp/map/rekishibunka/3889.html"
+      ],
+      "sourceHints": [
+        "三崎町誌・町解説",
+        "https://www.town.ikata.ehime.jp/uploaded/life/12605_66462_misc.pdf#page=13"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.town.ikata.ehime.jp/map/rekishibunka/3889.html",
+          "locator": "阿弥陀池",
+          "observation": "池と龍王・阿弥陀信仰の伝承の存在。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.town.ikata.ehime.jp/uploaded/life/12605_66462_misc.pdf#page=13",
+          "locator": "第1章 伊方町の景観特性・大切な文化財",
+          "observation": "一覧で井野浦の阿弥陀池を確認。伝承の独立根拠は町個別ページのみ、景観資料は所在地補助。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "matsuno-enko",
+      "title": "松野の猿猴伝承",
+      "municipalityCodes": [
+        "38484"
+      ],
+      "municipality": "松野町",
+      "historicalPlace": "豊岡・目黒方面（異伝と区別）",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime/%E6%9D%BE%E9%87%8E%E7%94%BA"
+      ],
+      "sourceHints": [
+        "松野町誌・採集記録"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "seiyo-enko-komainu",
+      "disposition": "pending",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "seiyo-enko-komainu",
+          "saijo-enko"
+        ],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "regional_record_or_merge_review"
+    },
+    {
+      "id": "matsuno-tenjin",
+      "title": "天神渕の大蛇",
+      "municipalityCodes": [
+        "38484"
+      ],
+      "municipality": "松野町",
+      "historicalPlace": "吉野・天神渕",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime/%E6%9D%BE%E9%87%8E%E7%94%BA"
+      ],
+      "sourceHints": [
+        "松野町誌・伝承集"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "kihoku-tanukiiwa",
+      "title": "日吉のたぬき岩",
+      "municipalityCodes": [
+        "38488"
+      ],
+      "municipality": "鬼北町",
+      "historicalPlace": "父野川・板巻橋付近",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072"
+      ],
+      "sourceHints": [
+        "松岡正志 日吉の昔ばなし p31"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "matsuyama_tanuki_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "tanuki_bayashi",
+          "matsuyama_sodo_tanuki"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "別地域・採集媒体だが狸怪異の比較が必要。"
+      },
+      "observations": [
+        {
+          "url": "https://www.nichibun.ac.jp/cgi-bin/YoukaiDB3/youkai_card.cgi?ID=0200072",
+          "locator": "日吉の昔ばなし p31 個別カード",
+          "observation": "P04参照。原誌は未確認。 独立査読で個別カード直接取得不可。検索上の概要と書誌のみ、原誌未読。",
+          "checkedAt": "2026-12-30",
+          "scope": "indexed record; direct retrieval unconfirmed",
+          "rights": "pending",
+          "recheckedAt": "2026-12-31"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "kihoku-tangotajima",
+      "title": "丹後但馬の化け猫",
+      "municipalityCodes": [
+        "38488"
+      ],
+      "municipality": "鬼北町",
+      "historicalPlace": "北宇和・吉波等",
+      "traditionType": "動物怪異",
+      "discoveryUrls": [
+        "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6456"
+      ],
+      "sourceHints": [
+        "https://j-folklore.com/pref/ehime/%E9%AC%BC%E5%8C%97%E7%94%BA"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "kihoku-ryuonosaki",
+      "title": "竜王の滝の伝承",
+      "municipalityCodes": [
+        "38488"
+      ],
+      "municipality": "鬼北町",
+      "historicalPlace": "畔屋・竜王の滝",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://j-folklore.com/pref/ehime/%E9%AC%BC%E5%8C%97%E7%94%BA"
+      ],
+      "sourceHints": [
+        "広見町誌・地域資料"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "ainan-sasayama",
+      "title": "戸立てずの庄屋と天狗",
+      "municipalityCodes": [
+        "38506"
+      ],
+      "municipality": "愛南町",
+      "historicalPlace": "正木・篠山",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://pilgrim-shikoku.net/warabiokafamily"
+      ],
+      "sourceHints": [
+        "篠山信仰・旧城辺町史"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "ishizuchi_tengu_cluster",
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "ishizuchi_tengu_cluster"
+        ],
+        "legacyIdsOfConcern": [
+          "ishizuchi_tengu",
+          "ishizuchi_shugen"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "篠山の別系統かどうか保留。"
+      },
+      "observations": [],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "ainan-kura-nouyama",
+      "title": "久良の能山踊り",
+      "municipalityCodes": [
+        "38506"
+      ],
+      "municipality": "愛南町",
+      "historicalPlace": "久良",
+      "traditionType": "祭礼",
+      "discoveryUrls": [
+        "https://www.pref.ehime.jp/ehimenotakara/367.html"
+      ],
+      "sourceHints": [
+        "町史・伝承の根拠精査"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://www.pref.ehime.jp/ehimenotakara/367.html",
+          "locator": "指定無形民俗文化財の詳細",
+          "observation": "能山踊りの指定・所在地確認。怪異伝承の背景は未確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "kamijima-ikina-yamanba",
+      "title": "生名島の山姥",
+      "municipalityCodes": [
+        "38356"
+      ],
+      "municipality": "上島町",
+      "historicalPlace": "旧生名村",
+      "traditionType": "山の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "possible_overlap",
+      "relatedId": "kumakogen-yamanba",
+      "disposition": "pending",
+      "dispositionReason": "他の伝承との統合・地域差としての扱いを優先検討。独立記事数にカウントしない。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "kumakogen-yamanba"
+        ],
+        "note": "県史の山姥・雪姥の区分と久万高原の山姥を比較。地域記録候補。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ヤマンバ",
+          "observation": "旧生名村の山姥。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        },
+        {
+          "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A1/72/view/4131",
+          "locator": "上島町・旧生名村の地域概要",
+          "observation": "合併対応確認。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "regional_record_or_merge_review"
+    },
+    {
+      "id": "ehime-nureonago",
+      "title": "南予の濡れ女子",
+      "municipalityCodes": [
+        "38214",
+        "38207",
+        "38506",
+        "38488",
+        "38203"
+      ],
+      "municipality": "西予市・大洲市・愛南町・鬼北町・宇和島市",
+      "historicalPlace": "旧野村町冨野川・大洲市菅田・旧広見町・旧三間町・旧御荘町長洲・旧城辺町桜岡",
+      "traditionType": "夜道の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "女性怪異だが個別の記録で区別。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ヌレオナゴ",
+          "observation": "南予複数地域の記録。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38214",
+          "38207",
+          "38506",
+          "38442"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「ヌレオナゴ」に旧城辺町桜岡と旧三間町を明記。城辺未確認という査読の記載と異なるため、再査読で照合する。",
+        "independentRecheck": "pending"
+      }
+    },
+    {
+      "id": "ehime-azukiarai",
+      "title": "小豆を洗う音の伝承",
+      "municipalityCodes": [
+        "38488",
+        "38206"
+      ],
+      "municipality": "鬼北町・西条市",
+      "historicalPlace": "旧広見町・旧丹原町",
+      "traditionType": "音の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [],
+        "note": "仮題・場所の照合では既存11・旧46の明示的同一IDなし。資料に基づく同一性は未確定。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "小豆洗い・小坊主",
+          "observation": "広見・丹原の音の怪異。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38442",
+          "38206"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「小豆洗い・小坊主」と県立図書館合併表を照合。",
+        "independentRecheck": "pending"
+      }
+    },
+    {
+      "id": "ehime-akashaguma",
+      "title": "家に現れる小坊主と赤シャグマ",
+      "municipalityCodes": [
+        "38488",
+        "38203",
+        "38206"
+      ],
+      "municipality": "鬼北町・宇和島市・西条市",
+      "historicalPlace": "旧広見町内深田・旧三間町音地・西条市付近",
+      "traditionType": "家の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別原資料・独立性・権利・地理・編集審査が不足。調査保留。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "nobiagari"
+        ],
+        "legacyIdsOfConcern": [
+          "nobiagari"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "同じ小坊主という形容があっても伸長怪異と同一としない。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "小豆洗い・小坊主",
+          "observation": "広見・三間の小坊主と西条の赤シャグマを別記録として扱う。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence",
+      "municipalityCodeCorrection": {
+        "checkedAt": "2026-12-31",
+        "previousCodes": [
+          "38442",
+          "38203",
+          "38206"
+        ],
+        "sourceUrls": [
+          "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "https://lib.ehimetosyokan.jp/wysiwyg/file/download/1/2115#page=30"
+        ],
+        "note": "県史 民俗上「小豆洗い・小坊主」後段と県立図書館合併表を照合。",
+        "independentRecheck": "pending"
+      }
+    },
+    {
+      "id": "ainan-notsugo",
+      "title": "南宇和のノツゴ伝承",
+      "municipalityCodes": [
+        "38506"
+      ],
+      "municipality": "愛南町",
+      "historicalPlace": "旧内海村油袋・平碆",
+      "traditionType": "山道・海の怪異",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "愛媛県史 民俗上 ２ 妖怪（該当小見出し確認）"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別資料の閲覧を踏まえ優先案。独立性・主張・権利・場所・画像・編集審査とユーザー承認が必要。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [
+          "yosuzume",
+          "nobiagari"
+        ],
+        "legacyIdsOfConcern": [
+          "yosuzume",
+          "nobiagari"
+        ],
+        "otherCandidateIdsOfConcern": [],
+        "note": "夜道の怪異・地域の共通性のみ。別記録を維持。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ノツゴ",
+          "observation": "旧内海村油袋・平碆の怪異。祭礼名の同名事例とは別に扱う。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "priority_for_research"
+    },
+    {
+      "id": "matsuno-amagataki",
+      "title": "天ヶ滝の蛇伝承",
+      "municipalityCodes": [
+        "38484"
+      ],
+      "municipality": "松野町",
+      "historicalPlace": "奥野川・天ヶ滝",
+      "traditionType": "水辺",
+      "discoveryUrls": [
+        "https://www.town.matsuno.ehime.jp/soshiki/3/1253.html"
+      ],
+      "sourceHints": [
+        "町史・県史の原記録と採録年代を調査"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別節確認済みの追加候補。独立性・原資料・権利・地理・編集審査が不足。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [],
+        "otherCandidateIdsOfConcern": [
+          "matsuno-tenjin",
+          "matsuyama-yugafuchi"
+        ],
+        "note": "既存11・旧46と仮題・場所を照合。類型や地域差は別途精査。"
+      },
+      "observations": [
+        {
+          "url": "https://www.town.matsuno.ehime.jp/soshiki/3/1253.html",
+          "locator": "天ヶ滝の蛇伝説",
+          "observation": "町公式に蛇が人に姿を変える伝承が記録される。現代再話の表現を転用しない。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    },
+    {
+      "id": "uwajima-onji-yamanba",
+      "title": "音地の山姥と山の神",
+      "municipalityCodes": [
+        "38203"
+      ],
+      "municipality": "宇和島市",
+      "historicalPlace": "三間町音地",
+      "traditionType": "信仰",
+      "discoveryUrls": [
+        "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556"
+      ],
+      "sourceHints": [
+        "町史・県史の原記録と採録年代を調査"
+      ],
+      "duplicateStatus": "pending_full_review",
+      "relatedId": null,
+      "disposition": "pending",
+      "dispositionReason": "個別節確認済みの追加候補。独立性・原資料・権利・地理・編集審査が不足。",
+      "rights": "pending",
+      "checkedAt": "2026-12-30",
+      "publication": "not_approved",
+      "firstPassDuplicateAudit": {
+        "scope": "all core 11 and legacy 46: title, municipality and known motif screening only",
+        "coreIdsOfConcern": [],
+        "legacyIdsOfConcern": [
+          "yukibaba"
+        ],
+        "otherCandidateIdsOfConcern": [
+          "kumakogen-yamanba",
+          "kamijima-ikina-yamanba"
+        ],
+        "note": "既存11・旧46と仮題・場所を照合。類型や地域差は別途精査。"
+      },
+      "observations": [
+        {
+          "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+          "locator": "ヤマンバ",
+          "observation": "作神と畑の石を結びつける記録。久万高原の正月習俗と異なるが類型統合は要検討。",
+          "checkedAt": "2026-12-30",
+          "scope": "individual source section checked",
+          "rights": "pending"
+        }
+      ],
+      "firstPassRecommendation": "hold_for_more_evidence"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+
+> validate:research
+> node scripts/validate_ehime_research_v2.mjs && node scripts/validate_ehime_ui_contract.mjs && node scripts/validate_ehime_literary_editing_v1.mjs && node scripts/validate_yokai_research_pilot.mjs && node scripts/validate_yokai_research_expansions.mjs && node scripts/validate_yokai_literary_editing_v1.mjs && node scripts/validate_yokai_literary_phase2_audit.mjs && node scripts/validate_yokai_literary_phase2.mjs && node scripts/validate_yokai_literary_phase3.mjs && node scripts/validate_yokai_research_deepening_phase4.mjs
+
+Ehime Research v2: 11-item coverage, single-source follow-up, tradition type, locality, source links, nested source contract OK
+Ehime UI contract: app-state integration, semantic section roles, all-path detail event, progressive disclosure, source links OK
+Ehime Literary Editing QA: 11/11 articles, lead limits, literary sections, sourceIds, exact research_note preservation, protected research files OK; meta-language count=1
+Yokai research validation passed: 10 items / 23 evidence sources.
+Yokai research expansion validation passed: 40/40 expansion items, 5/5 batches populated, cross-batch source dependencies forbidden.
+National Yokai Literary Editing QA: 15/15 edited items; base=50; untouched=35; batches=A,B,C; protected base/research files unchanged; meta-language count=0
+National Yokai Phase 2 Audit QA: base=50; phase1=15; remaining=35; A=21; B=4; C=10; Phase2 recommended=10; Research source/coverage/evidence contracts unchanged; A sceneAnchors required; recommended Memory Hooks required.
+National Yokai Phase 2 Literary QA: 10/10 edited; batches=A,B,C; base=50; Phase1=15 protected; outside=25; Research/base/Phase1 hashes protected; meta-language=0
+National Yokai Literary Phase 3 QA: 11/11 edited; literary total=36/50; untouched=14; batches=A,B,C; protected base/research/Phase1/Phase2 unchanged; meta-language=0
+PASS Phase 4 Research Deepening: 6 targets, 4 Literary Ready, 2 Research Continue

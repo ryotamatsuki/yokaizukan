@@ -1,0 +1,254 @@
+{
+  "scope": "RC28隔離候補・第7回CI da16dda05b948b6884725f4e4e23f2a17a58c158（360 a11y失敗・修正後再試験未判定）",
+  "releaseAllowed": false,
+  "metrics": [
+    {
+      "metric": "K01 公開固定コア",
+      "numerator": 11,
+      "denominator": 11,
+      "status": "第7回該当ジョブ成功",
+      "evidence": "regression-results.md",
+      "scope": "RC28は公開11、候補28"
+    },
+    {
+      "metric": "K01 正式第1段階公開記事",
+      "numerator": 11,
+      "denominator": 30,
+      "status": "未達",
+      "evidence": "../progress.json",
+      "scope": "30/50目標維持"
+    },
+    {
+      "metric": "K02 市町調査",
+      "numerator": 20,
+      "denominator": 20,
+      "status": "既存記録上達成",
+      "evidence": "../municipality-research.json",
+      "scope": ""
+    },
+    {
+      "metric": "K03 候補採否記録",
+      "numerator": 19,
+      "denominator": 19,
+      "status": "達成（保留を含む）",
+      "evidence": "../rc28-review/articles.json",
+      "scope": "17候補、P04/P18保留、採用承認0"
+    },
+    {
+      "metric": "K04 独立した記事典拠承認",
+      "numerator": 0,
+      "denominator": 17,
+      "status": "未達",
+      "evidence": "evidence-audit.json",
+      "scope": ""
+    },
+    {
+      "metric": "K05 固有記述台帳",
+      "numerator": 321,
+      "denominator": 321,
+      "status": "登録済",
+      "evidence": "evidence-audit.json",
+      "scope": "282支持、39編集要素。完全性・意味の最終承認なし"
+    },
+    {
+      "metric": "K05 全固有主張最終承認",
+      "numerator": null,
+      "denominator": null,
+      "status": "未判定",
+      "evidence": "source-recheck.md",
+      "scope": "抽出母数の承認を含む"
+    },
+    {
+      "metric": "K06 記事権利承認",
+      "numerator": 0,
+      "denominator": 187,
+      "status": "未達",
+      "evidence": "rights-audit.json",
+      "scope": ""
+    },
+    {
+      "metric": "K06 演出権利承認",
+      "numerator": 0,
+      "denominator": 168,
+      "status": "未達",
+      "evidence": "animation-rights-audit.json",
+      "scope": "第3回140、最新追加28。全要素未承認"
+    },
+    {
+      "metric": "K07 独立採用承認",
+      "numerator": 0,
+      "denominator": 17,
+      "status": "未達",
+      "evidence": "unresolved-items.md",
+      "scope": ""
+    },
+    {
+      "metric": "K08 地理コード照合",
+      "numerator": 17,
+      "denominator": 17,
+      "status": "制作確認",
+      "evidence": "geographic-audit.json",
+      "scope": ""
+    },
+    {
+      "metric": "K08 地理独立承認",
+      "numerator": 0,
+      "denominator": 17,
+      "status": "未達",
+      "evidence": "geographic-audit.json",
+      "scope": ""
+    },
+    {
+      "metric": "K08 架空・代替新規ピン",
+      "numerator": 0,
+      "denominator": 0,
+      "status": "検出なし",
+      "evidence": "regression-results.md",
+      "scope": "候補17はピンなし"
+    },
+    {
+      "metric": "K09 隔離データ参照・UI",
+      "numerator": 28,
+      "denominator": 28,
+      "status": "第7回該当ジョブ成功",
+      "evidence": "regression-results.md",
+      "scope": "本番パック未接続"
+    },
+    {
+      "metric": "K10 新規代表図",
+      "numerator": 17,
+      "denominator": 17,
+      "status": "表示済",
+      "evidence": "images.json",
+      "scope": "PC・390pxの画像デコード成功、権利承認未取得"
+    },
+    {
+      "metric": "K11 新規学習クイズ",
+      "numerator": 17,
+      "denominator": 17,
+      "status": "操作確認済",
+      "evidence": "regression-results.md",
+      "scope": "ミッション独立意味審査未確定"
+    },
+    {
+      "metric": "K12 既存カタログCI",
+      "numerator": 1,
+      "denominator": 1,
+      "status": "第7回該当ジョブ成功",
+      "evidence": "regression-results.md",
+      "scope": "既存38試験維持＋合成2＋実改稿注入2、42/42成功。候補CI全体は10/11（360 a11y失敗）。"
+    },
+    {
+      "metric": "K13 実28記事PC",
+      "numerator": 28,
+      "denominator": 28,
+      "status": "第7回該当ジョブ成功",
+      "evidence": "regression-results.md",
+      "scope": ""
+    },
+    {
+      "metric": "K13 実28記事390px",
+      "numerator": 28,
+      "denominator": 28,
+      "status": "第7回該当ジョブ成功",
+      "evidence": "regression-results.md",
+      "scope": ""
+    },
+    {
+      "metric": "K14 地理基盤",
+      "numerator": 20,
+      "denominator": 20,
+      "status": "第7回該当ジョブ成功",
+      "evidence": "regression-results.md",
+      "scope": ""
+    },
+    {
+      "metric": "K15 新規両編集基準",
+      "numerator": 17,
+      "denominator": 17,
+      "status": "独立AI評価合格",
+      "evidence": "revised-editorial-scores.json",
+      "scope": ""
+    },
+    {
+      "metric": "K15 既存両編集基準",
+      "numerator": 6,
+      "denominator": 11,
+      "status": "未達・保護",
+      "evidence": "initial-editorial-scores.json",
+      "scope": ""
+    },
+    {
+      "metric": "K16 関連関係",
+      "numerator": null,
+      "denominator": null,
+      "status": "未判定",
+      "evidence": "unresolved-items.md",
+      "scope": "最終公開データ未接続"
+    },
+    {
+      "metric": "K17 出典最終確認",
+      "numerator": null,
+      "denominator": null,
+      "status": "未達",
+      "evidence": "source-recheck.md",
+      "scope": "P09論文該当頁取得済。一般ブラウザの可用性・原本・契約確認は保留"
+    },
+    {
+      "metric": "K18 性能",
+      "numerator": null,
+      "denominator": null,
+      "status": "第7回両幅一覧未達",
+      "evidence": "performance-comparison.json",
+      "scope": "初期1.1361/1.0503、詳細+Research0.2004/0.2029、一覧1.2706/1.5234。検索目標内。全実測保存、例外未承認。"
+    },
+    {
+      "metric": "演出個別設計",
+      "numerator": 28,
+      "denominator": 28,
+      "status": "設計・試作済",
+      "evidence": "animation-manifest.json",
+      "scope": ""
+    },
+    {
+      "metric": "演出PC・390px機能",
+      "numerator": 28,
+      "denominator": 28,
+      "status": "第7回該当ジョブ成功",
+      "evidence": "regression-results.md",
+      "scope": ""
+    },
+    {
+      "metric": "動き軽減",
+      "numerator": 28,
+      "denominator": 28,
+      "status": "第7回該当ジョブ成功",
+      "evidence": "regression-results.md",
+      "scope": ""
+    },
+    {
+      "metric": "演出25点品質",
+      "numerator": 17,
+      "denominator": 28,
+      "status": "第3回制作暫定評価17/28、正式合格未判定",
+      "evidence": "animation-quality-scores.json",
+      "scope": "暫定評点。改修後の再評価必要"
+    },
+    {
+      "metric": "公開承認",
+      "numerator": 0,
+      "denominator": 1,
+      "status": "未取得",
+      "evidence": "unresolved-items.md",
+      "scope": ""
+    },
+    {
+      "metric": "動的軽減解除・再生継続",
+      "numerator": 1,
+      "denominator": 2,
+      "status": "第7回640成功、360失敗（修正後未判定）",
+      "evidence": "test-logs/ci-53241652515-360-a11y-failure.log",
+      "scope": "両幅a11y。前回2/2成功も保持。"
+    }
+  ]
+}

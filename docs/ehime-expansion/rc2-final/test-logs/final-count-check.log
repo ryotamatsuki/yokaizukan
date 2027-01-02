@@ -1,0 +1,2 @@
+PASS audit inventory 19 articles, 75 claim rows, 133 rights rows, 19 planned map rows, 20/54/19 code matches, 5 decoded images; no semantic approvals
+PASS acceptance/progress/ledger/log counts and five-state status contract
