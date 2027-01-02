@@ -1,12 +1,12 @@
 {
-  "scope": "RC28実候補の隔離検証／第5回CI固定対象b07436eae8ac525d9c8a32f436589cb968127d5f；カード再利用修正後は別途",
+  "scope": "RC28隔離候補・第6回CI 999746594708e0bfb27e472f5c5ae04c50042458（次版追加試験は未判定）",
   "releaseAllowed": false,
   "metrics": [
     {
       "metric": "K01 公開固定コア",
       "numerator": 11,
       "denominator": 11,
-      "status": "第5回CI成功",
+      "status": "第6回CI成功",
       "evidence": "regression-results.md",
       "scope": "RC28は公開11、候補28"
     },
@@ -110,7 +110,7 @@
       "metric": "K09 隔離データ参照・UI",
       "numerator": 28,
       "denominator": 28,
-      "status": "第5回CI成功",
+      "status": "第6回CI成功",
       "evidence": "regression-results.md",
       "scope": "本番パック未接続"
     },
@@ -134,7 +134,7 @@
       "metric": "K12 既存カタログCI",
       "numerator": 1,
       "denominator": 1,
-      "status": "第5回CI成功",
+      "status": "第6回CI成功",
       "evidence": "regression-results.md",
       "scope": "既存38試験維持＋合成2、40/40。候補CI11/11。"
     },
@@ -142,7 +142,7 @@
       "metric": "K13 実28記事PC",
       "numerator": 28,
       "denominator": 28,
-      "status": "第5回CI成功",
+      "status": "第6回CI成功",
       "evidence": "regression-results.md",
       "scope": ""
     },
@@ -150,7 +150,7 @@
       "metric": "K13 実28記事390px",
       "numerator": 28,
       "denominator": 28,
-      "status": "第5回CI成功",
+      "status": "第6回CI成功",
       "evidence": "regression-results.md",
       "scope": ""
     },
@@ -158,7 +158,7 @@
       "metric": "K14 地理基盤",
       "numerator": 20,
       "denominator": 20,
-      "status": "第5回CI成功",
+      "status": "第6回CI成功",
       "evidence": "regression-results.md",
       "scope": ""
     },
@@ -198,9 +198,9 @@
       "metric": "K18 性能",
       "numerator": null,
       "denominator": null,
-      "status": "第5回390px主要操作目標内・1280px一覧/検索未達",
+      "status": "第6回390一覧・PC検索未達",
       "evidence": "performance-comparison.json",
-      "scope": "初期1.0202/0.9979、詳細+Research0.2651/0.1994、PC一覧1.2029/検索1.2754。例外承認なし。"
+      "scope": "初期1.0161/0.9767、詳細+Research0.1962/0.2232、390一覧1.312/PC検索1.4488。PC Research展開1.2365。全実測保存・例外承認なし。"
     },
     {
       "metric": "演出個別設計",
@@ -214,7 +214,7 @@
       "metric": "演出PC・390px機能",
       "numerator": 28,
       "denominator": 28,
-      "status": "第5回CI成功",
+      "status": "第6回CI成功",
       "evidence": "regression-results.md",
       "scope": ""
     },
@@ -222,7 +222,7 @@
       "metric": "動き軽減",
       "numerator": 28,
       "denominator": 28,
-      "status": "第5回CI成功",
+      "status": "第6回CI成功",
       "evidence": "regression-results.md",
       "scope": ""
     },

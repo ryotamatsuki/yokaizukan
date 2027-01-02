@@ -22,8 +22,26 @@ async function collect(width,port){
   await l('#legendGrid .legend-card').waitFor({state:'attached'});
   assert.equal(await page.locator('#legendGrid .legend-card').count(),count);
  });
+ // Additional diagnostic: native event delivery and synchronous handler work.
+ // Keep list/search end-to-end measurements; do not replace them with the shorter metrics.
+ await page.evaluate(()=>{
+   const trace=window.__rc28ListSearchTiming={listStart:performance.now()};
+   const matches=(e,selector)=>e.target.closest?.(selector);
+   document.addEventListener('click',e=>{if(matches(e,'nav [data-target-view="encyclopedia"]'))trace.listEvent=performance.now()},{capture:true});
+   document.addEventListener('click',e=>{if(matches(e,'nav [data-target-view="encyclopedia"]'))trace.listDone=performance.now()});
+   document.addEventListener('input',e=>{if(matches(e,'#ehimeSearch'))trace.searchEvent=performance.now()},{capture:true});
+   document.addEventListener('input',e=>{if(matches(e,'#ehimeSearch'))trace.searchDone=performance.now()});
+ });
  await measure('list',async()=>{await nav('encyclopedia');await l('#legendGrid .legend-card').waitFor()});
+ await page.evaluate(()=>{window.__rc28ListSearchTiming.searchStart=performance.now()});
  await measure('search',async()=>{await l('#ehimeSearch').fill('牛鬼');assert.match(await l('#legendGrid').innerText(),/牛鬼/);assert.ok(await page.locator('#legendGrid .legend-card').count()<count)});
+ const listSearch=await page.evaluate(()=>window.__rc28ListSearchTiming);
+ for(const key of ['list','search']){
+   const start=listSearch[key+'Start'],event=listSearch[key+'Event'],done=listSearch[key+'Done'];
+   assert.ok(Number.isFinite(start)&&Number.isFinite(event)&&Number.isFinite(done)&&event>=start&&done>=event);
+   row[key+'EventWait']=+(event-start).toFixed(2);
+   row[key+'Handler']=+(done-event).toFixed(2);
+ }
  await measure('map',async()=>{await nav('map');await l('#ehimeMap .map-marker').waitFor();assert.equal(await page.locator('#mapLegendList button').count(),count)});
  // Retain the historical combined detail+Research interaction; additionally
  // record its two components without changing the user click sequence.
@@ -62,9 +80,9 @@ try{
  for(const w of [390,1280]){
   for(let i=0;i<9;i++)for(const port of i%2?[4174,4175]:[4175,4174])await collect(w,port);
   const table=result.comparison[w]={};
-  for(const key of ['initial','skip','list','search','map','detail','detailOpen','researchExpand','detailWithImage','detailPressWait','detailRender','detailPaint','transferBytes','fps']){
+  for(const key of ['initial','skip','list','search','listEventWait','listHandler','searchEventWait','searchHandler','map','detail','detailOpen','researchExpand','detailWithImage','detailPressWait','detailRender','detailPaint','transferBytes','fps']){
    const [base,preview]=[11,28].map(n=>median(result.samples.filter(r=>r.width===w&&r.count===n).map(r=>r[key])));
-   table[key]={base,preview,ratio:+(preview/base).toFixed(4)};
+   table[key]={base,preview,ratio:base===0?null:+(preview/base).toFixed(4)};
   }
  }
  fs.writeFileSync('performance-comparison.json',JSON.stringify(result,null,2)+'\n');

@@ -122,7 +122,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ehime-rc2-injection
-          path: test-results/rc2-injection-*.png
+          path: |
+            test-results/rc2-injection-*.png
+            test-results/rc28-actual-pending-injection-*.png
           if-no-files-found: warn
 
       - name: Measure Ehime expansion performance baseline
