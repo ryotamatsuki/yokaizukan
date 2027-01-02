@@ -783,6 +783,202 @@
       "value": "../rc28-review/images/P19.webp",
       "origin": "rights-audit.json P19-image",
       "approved": false
+    },
+    {
+      "id": "uwajima_ushioni_cluster",
+      "element": "storyHeading",
+      "value": "怪物の牛鬼と、祭りの牛鬼",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "matsuyama_tanuki_cluster",
+      "element": "storyHeading",
+      "value": "どんな物語？",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "iyo_basan_cluster",
+      "element": "storyHeading",
+      "value": "1841年の本には何と書かれる？",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "ishizuchi_tengu_cluster",
+      "element": "storyHeading",
+      "value": "山を守る大天狗・法起坊",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "dogo_myth_cluster",
+      "element": "storyHeading",
+      "value": "白鷺が湯を見つけた話",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "ishiteji_emon_saburo_cluster",
+      "element": "storyHeading",
+      "value": "どんな物語？",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "uwakai_sea_mystery_cluster",
+      "element": "storyHeading",
+      "value": "日振島へ帰る船を止める火",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "kihoku_oni_cluster",
+      "element": "storyHeading",
+      "value": "鬼王段三郎は何をした？",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "yosuzume",
+      "element": "storyHeading",
+      "value": "どんな怪異？",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "nobiagari",
+      "element": "storyHeading",
+      "value": "旧下波村の伸上り",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "kane_no_kami_no_hi",
+      "element": "storyHeading",
+      "value": "大みそかに現れる火",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "pilot-seiyo-enko-komainu",
+      "element": "storyHeading",
+      "value": "毎日のお礼",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "pilot-kumakogen-yamanba",
+      "element": "storyHeading",
+      "value": "もう、つき終わったあと",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "pilot-tobe-donko",
+      "element": "storyHeading",
+      "value": "魚の行き先",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "pilot-masaki-takihime",
+      "element": "storyHeading",
+      "value": "四人、そして四つ",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-matsuyama-yugafuchi",
+      "element": "storyHeading",
+      "value": "二つの姿",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-imabari-taizakihana",
+      "element": "storyHeading",
+      "value": "海から集まった助っ人",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-niihama-kojoro",
+      "element": "storyHeading",
+      "value": "土地と伝承",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-kizaemon",
+      "element": "storyHeading",
+      "value": "見事すぎた行列",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-ikigi",
+      "element": "storyHeading",
+      "value": "鳴いたのはだれ",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-yagedani",
+      "element": "storyHeading",
+      "value": "見覚えのある猫",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-ema",
+      "element": "storyHeading",
+      "value": "絵の中につなぐ",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-saijo-hyotan",
+      "element": "storyHeading",
+      "value": "土地と伝承",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-kumakogen-nue",
+      "element": "storyHeading",
+      "value": "雲の行く先",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-tobe-omori-oni",
+      "element": "storyHeading",
+      "value": "舞台で二度出会う",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-ehime-headless-horse",
+      "element": "storyHeading",
+      "value": "七月七日の朝",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-ehime-nureonago",
+      "element": "storyHeading",
+      "value": "川の飛び石で",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
+    },
+    {
+      "id": "draft-ainan-notsugo",
+      "element": "storyHeading",
+      "value": "欲しがるのは足もとに",
+      "origin": "既存保護本文または改稿原稿の見出しを再利用。本文と演出の関連付け用。",
+      "approved": false
     }
   ],
   "shared": "自作コード。既存音源・フォント・外部ライブラリ追加なし。既存図版は再利用として別計数。独立確認前。",

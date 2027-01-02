@@ -9,7 +9,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "練り歩く大きな頭",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「怪物の牛鬼と、祭りの牛鬼」から場面演出を再演",
     "durationMs": 2350,
     "tapMs": 820,
     "idleMs": 5800,
@@ -24,7 +24,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "怪物の牛鬼と、祭りの牛鬼"
   },
   {
     "id": "matsuyama_tanuki_cluster",
@@ -36,7 +37,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "重なる狸の影",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「どんな物語？」から場面演出を再演",
     "durationMs": 2500,
     "tapMs": 820,
     "idleMs": 5800,
@@ -50,7 +51,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "どんな物語？"
   },
   {
     "id": "iyo_basan_cluster",
@@ -62,7 +64,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "羽音と火",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「1841年の本には何と書かれる？」から場面演出を再演",
     "durationMs": 2650,
     "tapMs": 820,
     "idleMs": 5800,
@@ -75,7 +77,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "1841年の本には何と書かれる？"
   },
   {
     "id": "ishizuchi_tengu_cluster",
@@ -87,7 +90,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "山の稜線を渡る霧",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「山を守る大天狗・法起坊」から場面演出を再演",
     "durationMs": 2800,
     "tapMs": 820,
     "idleMs": 5800,
@@ -104,7 +107,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "山を守る大天狗・法起坊"
   },
   {
     "id": "dogo_myth_cluster",
@@ -116,7 +120,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "白鷺と湯の輪",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「白鷺が湯を見つけた話」から場面演出を再演",
     "durationMs": 2350,
     "tapMs": 820,
     "idleMs": 5800,
@@ -131,7 +135,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "白鷺が湯を見つけた話"
   },
   {
     "id": "ishiteji_emon_saburo_cluster",
@@ -143,7 +148,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "遍路の道を結ぶ",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「どんな物語？」から場面演出を再演",
     "durationMs": 2500,
     "tapMs": 820,
     "idleMs": 5800,
@@ -156,7 +161,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "どんな物語？"
   },
   {
     "id": "uwakai_sea_mystery_cluster",
@@ -168,7 +174,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "舟の前で灯る火",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「日振島へ帰る船を止める火」から場面演出を再演",
     "durationMs": 2650,
     "tapMs": 820,
     "idleMs": 5800,
@@ -182,7 +188,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "日振島へ帰る船を止める火"
   },
   {
     "id": "kihoku_oni_cluster",
@@ -194,7 +201,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "山に浮かぶ大岩の輪郭",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「鬼王段三郎は何をした？」から場面演出を再演",
     "durationMs": 2800,
     "tapMs": 820,
     "idleMs": 5800,
@@ -207,7 +214,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "鬼王段三郎は何をした？"
   },
   {
     "id": "yosuzume",
@@ -219,7 +227,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "ついてくる二声",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「どんな怪異？」から場面演出を再演",
     "durationMs": 2350,
     "tapMs": 820,
     "idleMs": 5800,
@@ -232,7 +240,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "どんな怪異？"
   },
   {
     "id": "nobiagari",
@@ -244,7 +253,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "見上げるほど高く",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「旧下波村の伸上り」から場面演出を再演",
     "durationMs": 2500,
     "tapMs": 820,
     "idleMs": 5800,
@@ -258,7 +267,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "旧下波村の伸上り"
   },
   {
     "id": "kane_no_kami_no_hi",
@@ -270,7 +280,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "社の後ろに灯る",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「大みそかに現れる火」から場面演出を再演",
     "durationMs": 2650,
     "tapMs": 820,
     "idleMs": 5800,
@@ -283,7 +293,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "大みそかに現れる火"
   },
   {
     "id": "pilot-seiyo-enko-komainu",
@@ -295,7 +306,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "毎日届く鯛",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「毎日のお礼」から場面演出を再演",
     "durationMs": 2800,
     "tapMs": 820,
     "idleMs": 5800,
@@ -309,7 +320,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "毎日のお礼"
   },
   {
     "id": "pilot-kumakogen-yamanba",
@@ -321,7 +333,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "臼と止まる杵",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「もう、つき終わったあと」から場面演出を再演",
     "durationMs": 2350,
     "tapMs": 820,
     "idleMs": 5800,
@@ -334,7 +346,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "もう、つき終わったあと"
   },
   {
     "id": "pilot-tobe-donko",
@@ -346,7 +359,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "魚から返る声",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「魚の行き先」から場面演出を再演",
     "durationMs": 2500,
     "tapMs": 820,
     "idleMs": 5800,
@@ -359,7 +372,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "魚の行き先"
   },
   {
     "id": "pilot-masaki-takihime",
@@ -371,7 +385,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "四つの塚を数える",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「四人、そして四つ」から場面演出を再演",
     "durationMs": 2650,
     "tapMs": 820,
     "idleMs": 5800,
@@ -385,7 +399,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "四人、そして四つ"
   },
   {
     "id": "draft-matsuyama-yugafuchi",
@@ -397,7 +412,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "淵に沿う蛇の曲線",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「二つの姿」から場面演出を再演",
     "durationMs": 2800,
     "tapMs": 820,
     "idleMs": 5800,
@@ -410,7 +425,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "二つの姿"
   },
   {
     "id": "draft-imabari-taizakihana",
@@ -422,7 +438,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "海へ戻る尾びれ",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「海から集まった助っ人」から場面演出を再演",
     "durationMs": 2350,
     "tapMs": 820,
     "idleMs": 5800,
@@ -436,7 +452,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "海から集まった助っ人"
   },
   {
     "id": "draft-niihama-kojoro",
@@ -448,7 +465,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "根もとへ舞う葉",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「土地と伝承」から場面演出を再演",
     "durationMs": 2500,
     "tapMs": 820,
     "idleMs": 5800,
@@ -463,7 +480,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "土地と伝承"
   },
   {
     "id": "draft-saijo-kizaemon",
@@ -475,7 +493,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "本物のかごが通る",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「見事すぎた行列」から場面演出を再演",
     "durationMs": 2650,
     "tapMs": 820,
     "idleMs": 5800,
@@ -489,7 +507,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "見事すぎた行列"
   },
   {
     "id": "draft-saijo-ikigi",
@@ -501,7 +520,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "鶏に似た声で止まる",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「鳴いたのはだれ」から場面演出を再演",
     "durationMs": 2800,
     "tapMs": 820,
     "idleMs": 5800,
@@ -515,7 +534,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "鳴いたのはだれ"
   },
   {
     "id": "draft-saijo-yagedani",
@@ -527,7 +547,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "丸いふたが光を返す",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「見覚えのある猫」から場面演出を再演",
     "durationMs": 2350,
     "tapMs": 820,
     "idleMs": 5800,
@@ -540,7 +560,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "見覚えのある猫"
   },
   {
     "id": "draft-saijo-ema",
@@ -552,7 +573,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "墨で手綱を引く",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「絵の中につなぐ」から場面演出を再演",
     "durationMs": 2500,
     "tapMs": 820,
     "idleMs": 5800,
@@ -565,7 +586,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "絵の中につなぐ"
   },
   {
     "id": "draft-saijo-hyotan",
@@ -577,7 +599,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "橋の両側に残る塚",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「土地と伝承」から場面演出を再演",
     "durationMs": 2650,
     "tapMs": 820,
     "idleMs": 5800,
@@ -590,7 +612,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "土地と伝承"
   },
   {
     "id": "draft-kumakogen-nue",
@@ -602,7 +625,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "都に向かう雲",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「雲の行く先」から場面演出を再演",
     "durationMs": 2800,
     "tapMs": 820,
     "idleMs": 5800,
@@ -616,7 +639,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "雲の行く先"
   },
   {
     "id": "draft-tobe-omori-oni",
@@ -628,7 +652,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "刀身を伝う光",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「舞台で二度出会う」から場面演出を再演",
     "durationMs": 2350,
     "tapMs": 820,
     "idleMs": 5800,
@@ -643,7 +667,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "舞台で二度出会う"
   },
   {
     "id": "draft-ehime-headless-horse",
@@ -655,7 +680,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "わずかに開く扉",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「七月七日の朝」から場面演出を再演",
     "durationMs": 2500,
     "tapMs": 820,
     "idleMs": 5800,
@@ -668,7 +693,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "七月七日の朝"
   },
   {
     "id": "draft-ehime-nureonago",
@@ -680,7 +706,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "重い赤子を抱く",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「川の飛び石で」から場面演出を再演",
     "durationMs": 2650,
     "tapMs": 820,
     "idleMs": 5800,
@@ -693,7 +719,8 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "川の飛び石で"
   },
   {
     "id": "draft-ainan-notsugo",
@@ -705,7 +732,7 @@
     "idle": "色光の呼吸",
     "tap": "紋を描く",
     "signature": "ほどける鼻緒",
-    "story": "記事から同じ紋を再演",
+    "story": "本文「欲しがるのは足もとに」から場面演出を再演",
     "durationMs": 2800,
     "tapMs": 820,
     "idleMs": 5800,
@@ -718,6 +745,7 @@
     "rights": "pending",
     "reducedMotion": "static",
     "mobile": "responsive",
-    "fallback": "静止画・説明・本文"
+    "fallback": "静止画・説明・本文",
+    "storyHeading": "欲しがるのは足もとに"
   }
 ]

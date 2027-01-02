@@ -32,7 +32,27 @@ function element(tag,cls,text) {
 function study(article,x) {
   const panel=element('details','detail-section rc-study');
   panel.append(element('summary','','Research　語りと資料を照らす'),element('p','',x.research.limits));
-  const list=element('ol','');
+  const loc=x.research.location;
+  const precision={locality:'地域レベル',multiple_locations:'複数地域'}[loc.precision]||'地点未確定';
+  panel.append(element('h3','','伝承地'),
+    element('p','rc-location',loc.municipalities.join('・')+' ／ '+loc.historicalPlace),
+    element('small','','地点精度：'+precision+'。座標未確認のため地図上の新規ピンは表示しません。'),
+    element('h3','','出典・記録'));
+  const sources=element('ul','rc-sources');
+  for(const s of x.research.sourceRecords){
+    const li=element('li','');
+    li.dataset.sourceId=s.id;
+    const title=element('strong','',s.title);
+    const url=new URL(s.url);
+    if(url.protocol!=='https:')throw Error('invalid source URL '+s.id);
+    const a=element('a','rc-source-link','資料を見る（'+s.title+'）');
+    a.href=url.href;a.target='_blank';a.rel='noopener noreferrer';
+    li.append(title,element('small','',[s.provider,s.year,s.dateMeaning,s.edition].filter(Boolean).join(' ／ ')),
+      element('small','','確認箇所：'+s.locators.join('・')),element('small','',s.scope),a);
+    sources.append(li);
+  }
+  panel.append(sources,element('h3','','語りと出典の対応'));
+  const list=element('ol','rc-claims');
   for(const c of x.claims){
     const s=x.research.sourceRecords.find(v=>v.id===c.sourceId);
     const li=element('li','',c.claim);
@@ -78,7 +98,7 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
   const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
   svg.setAttribute('viewBox','0 0 80 48');svg.setAttribute('aria-hidden','true');
   const line=document.createElementNS(ns,'path');
-  for(const [key,val] of Object.entries({d:p.path,stroke:p.color,'stroke-width':1.7,'stroke-linecap':'round','stroke-linejoin':'round',fill:'#092a3244',pathLength:100}))line.setAttribute(key,val);
+  for(const [key,val] of Object.entries({d:p.path,stroke:p.color,'stroke-width':2.2,'stroke-linecap':'round','stroke-linejoin':'round',fill:'#092a3244',pathLength:100}))line.setAttribute(key,val);
   svg.append(line);stage.append(svg);
   const dots=Array.from({length:5},(_,i)=>{
     const dot=document.createElementNS(ns,'circle');
@@ -91,8 +111,9 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
   stage.after(tools,note);
   const link=element('button','rc-link','この場面を見る　›　'+p.motif);
   const sections=article.querySelectorAll(':scope > section.detail-section');
-  const section=x ? sections[(['P01','P02','P03','P06','P07','P09','P10','P11','P12','P13','P15'].includes(x.number) ? 2 : 1)] : (sections[1] || sections[0]);
-  (section || article).append(link);
+  const section=Array.from(sections).find(s=>s.querySelector(':scope > h3')?.textContent===p.storyHeading);
+  if(!section)throw Error('story heading not found: '+p.id+' / '+p.storyHeading);
+  section.append(link);
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
   let animations=[],paused=false;
   function clear(){
@@ -103,7 +124,7 @@ document.addEventListener('ehime:detail-opened',({detail:{id}})=>{
     clear();
     if(paused || document.hidden || reduce.matches || !line.animate)return;
     stage.dataset.state='idle';
-    animations.push(line.animate([{opacity:.55},{opacity:1},{opacity:.55}],{duration:p.idleMs,iterations:Infinity}));
+    animations.push(line.animate([{opacity:.75},{opacity:1},{opacity:.75}],{duration:p.idleMs,iterations:Infinity}));
   }
   function run(tap=false){
     clear();paused=false;play.textContent='もう一度';

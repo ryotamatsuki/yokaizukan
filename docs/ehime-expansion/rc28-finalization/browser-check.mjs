@@ -29,6 +29,10 @@ async function inspect(width,mode){
  const targets=mode==='small'?[rows[11],rows[23]]:rows;
  for(const [i,r] of targets.entries()){
   const x=items.find(v=>v.articleId===r.id);
+  if(mode==='full'){
+    if(x)await l('#ehimeSearch').fill(x.title);
+    await l('#legendGrid [data-open-detail="'+r.id+'"]').waitFor({state:'visible'});
+  }
   await click('#legendGrid [data-open-detail="'+r.id+'"]');
   await l('.rc-stage img').evaluate(img=>img.decode());await overflow();
   const stage=l('.rc-stage');
@@ -43,10 +47,25 @@ async function inspect(width,mode){
    if(mode==="full")await stage.screenshot({path:'screenshots/'+width+'-'+r.id+'.jpg',type:'jpeg',quality:76});
    await click('.rc-tools button:nth-child(2)');
    await click('.rc-tools button:first-child');assert.equal(await state(),mode==='reduce'?'static':'playing');
+   assert.equal(await l('.rc-link').locator('..').locator(':scope > h3').textContent(),r.storyHeading);
    await click('.rc-link');assert.equal(await state(),mode==='reduce'?'static':'playing');
+   if(mode==='full'){
+    await stage.screenshot({path:'screenshots/'+width+'-playing-'+r.id+'.jpg',type:'jpeg',quality:76});
+   }
    if(mode==='reduce')assert.equal(await stage.evaluate(e=>e.getAnimations({subtree:true}).length),0);
    if(mode==='full'&&x){
-    await click('.rc-study summary');assert.ok(await page.locator('.rc-study li').count()>0);
+    await click('.rc-study summary');assert.ok(await page.locator('.rc-claims li').count()>0);
+    const sourceLinks=page.locator('.rc-sources a.rc-source-link');
+    assert.equal(await sourceLinks.count(),x.research.sourceRecords.length);
+    for(const [index,source] of x.research.sourceRecords.entries()){
+      const anchor=sourceLinks.nth(index);
+      assert.equal(await anchor.getAttribute('href'),new URL(source.url).href);
+      assert.equal(await anchor.getAttribute('target'),'_blank');
+      assert.match(await anchor.getAttribute('rel'),/noopener/);
+      assert.ok(await anchor.isVisible());
+    }
+    assert.match(await l('.rc-location').innerText(),new RegExp(x.research.location.municipalities[0]));
+    await overflow();
     await page.getByRole('button',{name:x.body.quiz.answer,exact:true}).click();
     assert.equal(await l('#detailContent output').textContent(),'正解！');
    }
@@ -57,6 +76,7 @@ async function inspect(width,mode){
   await click('.legend-modal__close');
   assert.equal(await page.locator('.rc-stage').count(),0);
   assert.equal(await page.evaluate(()=>document.getAnimations().filter(a=>a.effect?.target?.closest('.rc-stage')).length),0);
+  if(mode==='full'&&x)await l('#ehimeSearch').fill('');
   console.log('PASS',width,mode,r.id);
  }
  await l('#ehimeSearch').fill('ドンコ');await l('#legendGrid .legend-card').waitFor();assert.match(await l('#legendGrid').innerText(),/ドンコ/);
