@@ -115,7 +115,7 @@ jobs:
           node scripts/validate_ehime_rc28_review.mjs
 
       - name: Test RC2 actual public data admission on PC and mobile
-        run: npx playwright test tests/e2e/ehime-rc2-publication.spec.mjs --workers=1 --retries=0
+        run: npx playwright test tests/e2e/ehime-rc2-publication.spec.mjs tests/e2e/ehime-rc2-publication-synthetic.spec.mjs --workers=1 --retries=0
 
       - name: Upload RC2 injection screenshots
         if: always()
