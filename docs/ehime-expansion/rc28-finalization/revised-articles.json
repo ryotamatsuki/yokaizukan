@@ -1,0 +1,1379 @@
+{
+  "releaseAllowed": false,
+  "priorCommit": "55c0c6b18384b09ee01c9cf30cb057695750fe6f",
+  "held": [
+    {
+      "articleId": "pilot-kihoku-tanukiiwa",
+      "number": "P04",
+      "title": "日吉の昔ばなし",
+      "reason": "原誌未取得。索引を根拠に本文を作らない。",
+      "status": "hold_original_unread"
+    },
+    {
+      "articleId": "draft-ehime-azukiarai",
+      "number": "P18",
+      "title": "小豆洗い",
+      "reason": "既存の全国記事・愛媛記事と独立した記事になるか再査読。",
+      "status": "hold_duplicate_review"
+    }
+  ],
+  "articles": [
+    {
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "title": "河童の狛犬",
+      "published": false,
+      "body": {
+        "lead": "石の河童が、抱えているのは、一匹の鯛（たい）。",
+        "story": [
+          {
+            "heading": "毎日のお礼",
+            "text": "西予市明浜町高山の若宮神社では、河童をエンコ様と呼びます。むかし、宇都宮正綱（うつのみやまさつな）がエンコを助けました。するとエンコは鯛を届けに来たそうです。一度きりのお礼かと思ったら、次の日も、その次の日も。"
+          },
+          {
+            "heading": "石に残った贈り物",
+            "text": "正綱はこの神社にまつられている人です。1881年、神社に贈られた狛犬（こまいぬ）は、お礼の魚を抱くエンコの姿になりました。"
+          }
+        ],
+        "background": "愛媛県歴史文化博物館にあるのは2007年に作られた複製（ふくせい）。二つの年は、神社の石像と、それを写した像がそれぞれ生まれた年です。",
+        "quiz": {
+          "question": "エンコの狛犬が鯛を持つ意味は？",
+          "choices": [
+            "海の魚を数えるため",
+            "魚を捕る道具だから",
+            "助けてもらったお礼"
+          ],
+          "answer": "助けてもらったお礼"
+        },
+        "mission": "鯛を持つエンコの印を自分で考えて描き、その意味と原物・複製の年をメモしよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-seiyo-enko-komainu",
+            "title": "市指定 河童の狛犬",
+            "url": "https://www.city.seiyo.ehime.jp/miryoku/seiyoshibunkazai/bunkazai/shi/sekizo/4617.html",
+            "provider": "西予市",
+            "sourceType": "official_cultural_property",
+            "edition": "オンライン版（原誌・紙版の現物未確認）",
+            "year": "2018",
+            "locators": [
+              "所在地・所有者・解説"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "オンライン公開・更新年（資料の成立年とは別）"
+          },
+          {
+            "id": "source-seiyo-enko-komainu-cultural-heritage",
+            "title": "河童（エンコ）の狛犬（複製）",
+            "url": "https://online.bunka.go.jp/heritages/detail/288693",
+            "provider": "愛媛県歴史文化博物館（所蔵館）／文化遺産オンライン",
+            "sourceType": "institutional_collection_explanation",
+            "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+            "year": null,
+            "locators": [
+              "概要・解説 L79,92",
+              "解説 L92"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38214"
+          ],
+          "municipalities": [
+            "西予市"
+          ],
+          "historicalPlace": "明浜町高山・若宮神社",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-seiyo-enko-komainu",
+            "source-seiyo-enko-komainu-cultural-heritage"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "80ea7df40b73db99669598f33e255c95603b5308c0654f9f71fc1b4c522b40fb"
+      }
+    },
+    {
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "title": "山姥と正月の餅",
+      "published": false,
+      "body": {
+        "lead": "福を運ぶお餅をついてくれるのは、山から来る山姥（やまんば）でした。",
+        "story": [
+          {
+            "heading": "ひとりだけ知らなかった日",
+            "text": "久万高原町の旧美川村高山では、山姥のついた餅を食べると、病気をせず仕事もうまくいくといわれました。ところが、村人は山姥の身なりを嫌い、餅つきの日を変えてしまいます。"
+          },
+          {
+            "heading": "もう、つき終わったあと",
+            "text": "いつものように手伝いに来た山姥に、もう仕事は残っていません。山へ引き返した山姥は、その途中で亡くなったといいます。"
+          }
+        ],
+        "background": "その後、災害や病気が続くと、村人は山姥のたたりかと考えました。小さな社を建てて姥大明神とまつり、正月の初めの三日間、餅を食べずに過ごすようになった。高山で語られた、餅のない正月のいわれです。",
+        "quiz": {
+          "question": "高山の伝承で正月の餅を控えることになった理由は？",
+          "choices": [
+            "山姥にまつわる出来事を受けて",
+            "餅が作れない季節だから",
+            "餅を海に流す祭りだから"
+          ],
+          "answer": "山姥にまつわる出来事を受けて"
+        },
+        "mission": "家族のお正月の習わしを聞き、高山の伝承と違うところを一つ書こう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-kumakogen-yamanba",
+            "title": "愛媛県史 民俗 下・正月と餅の民俗",
+            "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6617",
+            "provider": "森正史",
+            "sourceType": "prefectural_history_online",
+            "edition": "オンライン版（原誌・紙版の現物未確認）",
+            "year": "1984",
+            "locators": [
+              "事例15 L48"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "県史刊行年（伝承採集年・ウェブ更新年ではない）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38386"
+          ],
+          "municipalities": [
+            "久万高原町"
+          ],
+          "historicalPlace": "旧美川村高山",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-kumakogen-yamanba"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "10040e14b986fa68442b2aa0b452a3c5e114cfa18f746ea82ce4a8dfb4e742e5"
+      }
+    },
+    {
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "title": "ドンコが池",
+      "published": false,
+      "body": {
+        "lead": "峠で声がした。返事は、男の背中から聞こえた。",
+        "story": [
+          {
+            "heading": "背負っていたのは",
+            "text": "砥部町田ノ浦のドンコが池。岸の近くで背を出して休んでいた大きな魚、ドンコを、男がつかまえました。背負って峠を急いでいると、だれかがドンコの行き先をたずねます。あたりに人の姿はありません。"
+          },
+          {
+            "heading": "魚の行き先",
+            "text": "背中のドンコが人の言葉で答えます。麦わらで背中をあぶりに行くのだそうです。男はびっくりして魚を放り出し、逃げ帰りました。"
+          }
+        ],
+        "background": "県史には、旧小田町の堂の浦池でもドンコが返事をする話があります。行き先を聞かれ、答えるのは運ぶ人のほうだと思うと、田ノ浦の峠のやりとりが急におかしくなります。",
+        "quiz": {
+          "question": "砥部とほかの土地のドンコ伝承に共通する不思議は？",
+          "choices": [
+            "空を飛ぶ",
+            "人の言葉で返事をする",
+            "岩を金に変える"
+          ],
+          "answer": "人の言葉で返事をする"
+        },
+        "mission": "池と峠を描き、声がしたときに、男と魚がどこにいたか印をつけよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-tobe-donko",
+            "title": "愛媛県史 民俗 下・愛媛の伝説",
+            "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+            "provider": "秋田忠俊",
+            "sourceType": "prefectural_history_online",
+            "edition": "オンライン版（原誌・紙版の現物未確認）",
+            "year": "1984",
+            "locators": [
+              "愛媛の伝説 L108"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "県史刊行年（伝承採集年・ウェブ更新年ではない）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38402"
+          ],
+          "municipalities": [
+            "砥部町"
+          ],
+          "historicalPlace": "田ノ浦",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-tobe-donko"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "bdf693a9602089918fc04023dbc15bad79c70c1254cb3440a3a16a2cf1e59599"
+      }
+    },
+    {
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "title": "瀧姫と四ツ黒大権現",
+      "published": false,
+      "body": {
+        "lead": "浜に着いたお姫さまが、今度は魚を売って歩きます。",
+        "story": [
+          {
+            "heading": "浜で始まった暮らし",
+            "text": "松前（まさき）の四ツ黒大権現に伝わる話です。瀧姫（たきひめ）と、姫に仕える三人の女性を乗せた船が、阿波へ向かう途中で嵐にあいました。流れ着いた松前の浜で、姫たちは読み書きを教え、魚を売って暮らしたそうです。"
+          },
+          {
+            "heading": "四人、そして四つ",
+            "text": "長い年月が過ぎ、四人が相次いで亡くなると、浜の人たちは東古泉に四つの塚を築いて葬りました。四つ黒という地名の由来を、浜の人たちの弔いに結びつける話です。"
+          }
+        ],
+        "background": "松前町には、姫が罰を受けて伊予へ送られたという別の語りもあります。旅の始まりは違っても、魚を売る姫の姿は重なります。松前で魚を売り歩いた女性の呼び名は「おたた」。姫とのつながりは伝承として語られています。",
+        "quiz": {
+          "question": "松前の二つの瀧姫伝承に共通しているのは？",
+          "choices": [
+            "姫が魚を売る暮らしと結びつくこと",
+            "旅の目的がまったく同じこと",
+            "姫が山に住んでいたこと"
+          ],
+          "answer": "姫が魚を売る暮らしと結びつくこと"
+        },
+        "mission": "二つの伝承を「旅の理由」「共通する仕事」に分けて表にしよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-masaki-takihime",
+            "title": "四ツ黒大権現",
+            "url": "https://www.town.masaki.ehime.jp/soshiki/16/yotuguro.html",
+            "provider": "松前町",
+            "sourceType": "official_local_explanation",
+            "edition": "オンライン版（原誌・紙版の現物未確認）",
+            "year": "2018",
+            "locators": [
+              "本文 L49",
+              "本文 L49–53"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "オンライン公開・更新年（資料の成立年とは別）"
+          },
+          {
+            "id": "source-masaki-takihime-town-variant",
+            "title": "瀧姫伝説",
+            "url": "https://www.town.masaki.ehime.jp/soshiki/16/hime.html",
+            "provider": "松前町",
+            "sourceType": "official_local_explanation",
+            "edition": "オンライン版（原誌・紙版の現物未確認）",
+            "year": "2018",
+            "locators": [
+              "本文 L47"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "ウェブ更新日 2018-10-10（伝承の成立年ではない）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38401"
+          ],
+          "municipalities": [
+            "松前町"
+          ],
+          "historicalPlace": "四ツ黒大権現",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-masaki-takihime",
+            "source-masaki-takihime-town-variant"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "cf0a427471192296988a1b6a40e95aee8a7cd48abd6cd85d21e16cd74ed95e5e"
+      }
+    },
+    {
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "title": "湧ヶ淵の大蛇",
+      "published": false,
+      "body": {
+        "lead": "夜ごとに人を水の深いところへ誘う女の人。その正体は、大蛇（だいじゃ）だといいます。",
+        "story": [
+          {
+            "heading": "川が深くなるところ",
+            "text": "松山市の奥道後。石手川を上流へたどったところに、湧ヶ淵（わきがふち）があります。川の中で深くなったところが、淵（ふち）です。"
+          },
+          {
+            "heading": "二つの姿",
+            "text": "この淵にすんでいたという大蛇は、夜になると美しい女の人に化けたそうです。人を水辺に呼び寄せる姿からは、長い蛇の体を思い浮かべるのはむずかしそうです。"
+          }
+        ],
+        "background": "今の遊歩道には朱色の手すりが続き、川には花こう岩の変わった形の岩が並びます。ここで夏目漱石が句にしたのは、蛇を斬ったと聞かされた岩と、淵の冷たさでした。",
+        "quiz": {
+          "question": "湧ヶ淵の伝承で大蛇が人の姿をとるのはなぜ？",
+          "choices": [
+            "山で餅をつくため",
+            "神社の狛犬になるため",
+            "人を淵へ誘うためと語られる"
+          ],
+          "answer": "人を淵へ誘うためと語られる"
+        },
+        "mission": "紙に川の浅い所と深い所を描き、伝承の舞台と安全上気をつけることを分けて考えよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-matsuyama-yugafuchi-1",
+            "title": "いよ観ネット「湧ヶ淵」",
+            "url": "https://www.iyokannet.jp/spot/4249",
+            "provider": "愛媛県観光物産協会",
+            "sourceType": "official_tourism_explanation",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": null,
+            "locators": [
+              "本文 L52",
+              "本文 L52・基本情報 L62",
+              "見出し L33"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38201"
+          ],
+          "municipalities": [
+            "松山市"
+          ],
+          "historicalPlace": "湧ヶ淵",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-matsuyama-yugafuchi-1"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "92f7d678184f2e070f9458a1d0cf39cb47dc2c75ca214e123b290a1537061ffd"
+      }
+    },
+    {
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "title": "鯛崎鼻の地蔵と鯨",
+      "published": false,
+      "body": {
+        "lead": "子どもたちが泳いでいるのに、親鯨だけが海へ帰れません。",
+        "story": [
+          {
+            "heading": "昼寝のあいだに",
+            "text": "桜の咲くころ、鯛崎鼻の岩で親鯨が昼寝をしました。子鯨たちが遊ぶうちに潮が引き、大きな体は岩の上に取り残されてしまいます。"
+          },
+          {
+            "heading": "海から集まった助っ人",
+            "text": "お地蔵さんが沖に向かって息を吹くと、タコにタイにスズキまで集まりました。お地蔵さんのかけ声に合わせ、みんなで鯨を海へ引きおろします。親子はお地蔵さんの前を何度も行ったり来たり。次の春からも、桜のころにお礼に来たそうです。"
+          }
+        ],
+        "background": "今治市の旧宮窪町には、石地蔵の前を泳ぐ鯨を見て、鯨がお礼にお参りしていると手を合わせた人たちの話が残ります。泳ぐ鯨を見送る人の手にも、このお話の続きがあります。",
+        "quiz": {
+          "question": "宮窪の伝承でクジラはなぜ地蔵の近くに来るの？",
+          "choices": [
+            "海で餅を作るため",
+            "海へ戻るのを助けてもらったお礼",
+            "大蛇を探すため"
+          ],
+          "answer": "海へ戻るのを助けてもらったお礼"
+        },
+        "mission": "潮が満ちた海と引いた海を紙に描いて、クジラが困った理由を説明しよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-imabari-taizakihana-1",
+            "title": "愛媛県史 民俗下・愛媛の伝説",
+            "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+            "provider": "秋田忠俊",
+            "sourceType": "prefectural_history_online",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "1984",
+            "locators": [
+              "愛媛の伝説 L106",
+              "L106"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "県史刊行年（伝承採集年・ウェブ更新年ではない）"
+          },
+          {
+            "id": "source-imabari-taizakihana-2",
+            "title": "今治市・鯛崎島の地蔵",
+            "url": "https://www.city.imabari.ehime.jp/bunka/info/kujira/",
+            "provider": "今治市",
+            "sourceType": "official_local_explanation",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": null,
+            "locators": [
+              "文化振興課本文 L20"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38202"
+          ],
+          "municipalities": [
+            "今治市"
+          ],
+          "historicalPlace": "旧宮窪町鯛崎鼻",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-imabari-taizakihana-1",
+            "source-imabari-taizakihana-2"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "51e0fdf19d9a1d2bb5466c4d4e2a00463e60cb63367c6f4d7957f7d9398dddd0"
+      }
+    },
+    {
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "title": "一番楠と小女郎狸",
+      "published": false,
+      "body": {
+        "lead": "一度目は神社で、二度目は船の上で。小女郎狸（こじょろうだぬき）は、どうにも鯛に弱い。",
+        "story": [
+          {
+            "heading": "神さまのお使いが",
+            "text": "新居浜の一宮神社で神さまのお使いをしていた小女郎狸。漁師がお供えした鯛を食べてしまい、森を追い出されました。そこでお坊さんに化け、大阪へ行く船に乗せてもらいます。"
+          },
+          {
+            "heading": "またしても鯛",
+            "text": "船に積んだ鯛にまで口をつけ、とうとう船頭さんに正体がばれました。食べたぶんをどうやって返すのか。小女郎狸は売ればお金になる、金の茶釜（ちゃがま）に化けたのです。"
+          }
+        ],
+        "background": "この狸がすんだと伝わる一番楠は、幹をぐるりと一周すると約9.4メートルもあるといわれます。根もとには小さなほこらがあります。大きな木の下で思い出したいのは、魚一匹に負けた化け上手です。",
+        "quiz": {
+          "question": "小女郎狸の話に登場する意外な姿は？",
+          "choices": [
+            "首のない馬",
+            "石の地蔵",
+            "金の茶釜"
+          ],
+          "answer": "金の茶釜"
+        },
+        "mission": "大きな木と小さな祠の関係を絵にし、小女郎狸と喜左衛門狸の特徴を一つずつ書こう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-niihama-kojoro-2",
+            "title": "いよ観ネット「一宮神社」",
+            "url": "https://www.iyokannet.jp/spot/1808",
+            "provider": "愛媛県観光物産協会",
+            "sourceType": "official_tourism_explanation",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": null,
+            "locators": [
+              "本文 L52"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null
+          },
+          {
+            "id": "source-niihama-kojoro-museum",
+            "title": "一宮の杜ミュージアム・一宮神社",
+            "url": "https://ikkunomori.net/ikku/",
+            "provider": "一宮の杜ミュージアム",
+            "sourceType": "local_institutional_explanation",
+            "edition": "ウェブ版。伝承の初出・紙版未確認。",
+            "year": null,
+            "locators": [
+              "伝説小女郎狸"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "オンラインの該当本文を制作担当が確認。原資料の現物や初出とは区別する。表現の転載なし。",
+            "independentReview": null
+          },
+          {
+            "id": "source-niihama-kojoro-blog",
+            "title": "小女郎たぬきがやって来た！",
+            "url": "https://life.city.niihama.ehime.jp/blog/3478/",
+            "provider": "新居浜市移住・定住ポータル（広瀬香織）",
+            "sourceType": "modern_local_blog",
+            "edition": "現代の紹介記事。再話・画像は不使用。",
+            "year": "2019",
+            "locators": [
+              "2019-06-03 伝説紹介本文"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "オンラインの該当本文を制作担当が確認。原資料の現物や初出とは区別する。表現の転載なし。",
+            "independentReview": null,
+            "dateMeaning": "オンライン公開・更新年（資料の成立年とは別）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38205"
+          ],
+          "municipalities": [
+            "新居浜市"
+          ],
+          "historicalPlace": "一宮神社",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-niihama-kojoro-2"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "b57032a8198a5d9df829ae1c34a21870fc939e67cfa764f953afdeeb6578ca9c"
+      }
+    },
+    {
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "title": "喜左衛門狸",
+      "published": false,
+      "body": {
+        "lead": "行列の中の殿さまに、狸が化け方のうまさをほめてしまいました。",
+        "story": [
+          {
+            "heading": "毛をひと吹き",
+            "text": "西条の大喜味神社の喜左衛門狸（きざえもんだぬき）と、屋島の禿狸（はげだぬき）が化けくらべ。禿狸が自分の毛を吹き飛ばすと、大勢の武者が入り乱れる合戦が始まりました。"
+          },
+          {
+            "heading": "見事すぎた行列",
+            "text": "喜左衛門の番です。約束の日に現れたのは、家来を引き連れた紀州の殿さま。禿狸は喜左衛門だと思いこんで、殿さまの乗ったかごに声をかけました。ところが、これは本物の大名行列。禿狸は屋島まで逃げ帰ったそうです。"
+          }
+        ],
+        "background": "相手が化けると信じていると、本物まで化け物に見えてくる。西条市の民話には、二匹と並んで新居浜の小女郎狸の名も出てきます。こちらは喜左衛門とは別の狸です。",
+        "quiz": {
+          "question": "喜左衛門が勝負で使ったのは何？",
+          "choices": [
+            "本物の大名行列",
+            "本物の大蛇",
+            "金の狛犬"
+          ],
+          "answer": "本物の大名行列"
+        },
+        "mission": "小女郎狸と喜左衛門狸の「得意なこと」を比べ、だまし合いの工夫について考えよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-saijo-kizaemon-2",
+            "title": "喜左衛門狸",
+            "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0005.html",
+            "provider": "西条市",
+            "sourceType": "official_local_retelling",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "2015",
+            "locators": [
+              "民話本文 L148",
+              "民話本文 L149–150",
+              "民話本文 L153–159"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "ウェブ更新日 2015-01-15（伝承の成立年ではない）"
+          },
+          {
+            "id": "source-saijo-kizaemon-kubo2018",
+            "title": "久保裕愛「伊予・喜左衛門狸伝説における口承／書承の問題・再考」",
+            "url": "https://matsuyama-u-r.repo.nii.ac.jp/record/2690/files/%E8%A8%80%E8%AA%9E%E6%96%87%E5%8C%96%E7%A0%94%E7%A9%B638%E5%B7%BB1-2%E5%8F%B7-%E4%B9%85%E4%BF%9D%E8%A3%95%E6%84%9B.pdf",
+            "provider": "松山大学『言語文化研究』38巻1・2号",
+            "sourceType": "academic_secondary",
+            "edition": "2018年9月発行 PDF。個々の旧書誌の原本は未確認。",
+            "year": "2018",
+            "locators": [
+              "第1章第1節（PDF2頁）",
+              "第2節第2項 ④⑤（印刷364頁・L321–322）",
+              "第5節 まとめ"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "オンラインの該当本文を制作担当が確認。原資料の現物や初出とは区別する。表現の転載なし。",
+            "independentReview": null,
+            "dateMeaning": "登録資料の刊行年またはオンライン版の年"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38206"
+          ],
+          "municipalities": [
+            "西条市"
+          ],
+          "historicalPlace": "大喜味神社",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-saijo-kizaemon-2"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。 市民話「大喜味」、研究「大気味」の表記差を保持。"
+        },
+        "previousRevision": "804309a6b345b742eb6b38d31f07895d3f02a4a01fdd72e8a7cf861cd9656b93"
+      }
+    },
+    {
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "title": "生木のお地蔵さん",
+      "published": false,
+      "body": {
+        "lead": "あと右耳ひとつ。そこで、朝を告げる鶏の声がしました。",
+        "story": [
+          {
+            "heading": "木を切り倒さずに",
+            "text": "西条市丹原に伝わるお話です。お大師さまは根を張って立つ木に、その晩のうちにお地蔵さんを彫ろうとしました。お経を唱えながら彫り進め、右耳を残すだけになったところで、鶏の声を聞き、手を止めました。"
+          },
+          {
+            "heading": "鳴いたのはだれ",
+            "text": "人のじゃまをする天邪鬼（あまのじゃく）が、鶏のまねをしたのです。右耳には彫りかけた跡があって、耳たぶがない。そう語られています。"
+          }
+        ],
+        "background": "生木とは、ここでは地面に根を張って生きている木のこと。正善寺のお地蔵さんに耳のことで願いをかける話も残ります。耳の形と、耳で聞いた声。その両方が一つの像に結びついています。",
+        "quiz": {
+          "question": "右耳が完成しなかったと語られる理由は？",
+          "choices": [
+            "木が海に流されたから",
+            "天邪鬼が鶏の声をまねしたから",
+            "地蔵が馬に化けたから"
+          ],
+          "answer": "天邪鬼が鶏の声をまねしたから"
+        },
+        "mission": "本当の朝が来る前に手が止まったわけを、耳と声という二つの言葉を使って話そう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-saijo-ikigi-1",
+            "title": "生木のお地蔵さん",
+            "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0010.html",
+            "provider": "西条市",
+            "sourceType": "official_local_retelling",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "2015",
+            "locators": [
+              "本文 L150–152"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "オンライン公開・更新年（資料の成立年とは別）"
+          },
+          {
+            "id": "source-saijo-ikigi-2",
+            "title": "丹原東中学校区 地域資料",
+            "url": "https://www.city.saijo.ehime.jp/uploaded/attachment/7366.pdf#page=5",
+            "provider": "西条市",
+            "sourceType": "official_local_education_pdf",
+            "edition": "オンライン個別ページ／PDF版。原記録・紙版は未確認。",
+            "year": null,
+            "locators": [
+              "PDF 5頁目（印刷80頁）「10 おしぶの森（生木地蔵）」"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38206"
+          ],
+          "municipalities": [
+            "西条市"
+          ],
+          "historicalPlace": "丹原・四尾山麓 生木山正善寺",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-saijo-ikigi-1",
+            "source-saijo-ikigi-2"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "950a59271c72ffba0da428c873b15c502fa4ebe53662903014b0f986c255a5c4"
+      }
+    },
+    {
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "title": "ヤゲ谷の化け猫",
+      "published": false,
+      "body": {
+        "lead": "鉄砲の弾をはじく三毛猫。いったい何を盾にしたのでしょう。",
+        "story": [
+          {
+            "heading": "祭りの日のヤゲ谷",
+            "text": "西条の峯から千原へ通う道に、化け猫が出るといわれました。祭りの日、山に身をひそめた与茂之丞（よものじょう）の前に、大きな三毛猫が出てきます。何度撃っても、金物に当たるような音がして弾がはね返りました。"
+          },
+          {
+            "heading": "見覚えのある猫",
+            "text": "特別な弾で仕留めた猫は、自分の家で飼っていた年老いた三毛でした。弾を受け止めていたのは、お湯をわかす茶釜（ちゃがま）の、鉄のふたです。"
+          }
+        ],
+        "background": "この話を聞いた人たちは、茶釜のふたを木に替えたといいます。山道で始まった化け猫の話は、とうとう家の中の道具にまで及びました。",
+        "quiz": {
+          "question": "ヤゲ谷の話で化け猫が使った身近な道具は？",
+          "choices": [
+            "鉄の茶釜のふた",
+            "絵馬の手綱",
+            "餅つきの臼"
+          ],
+          "answer": "鉄の茶釜のふた"
+        },
+        "mission": "昔の道具を一つ調べ、ふだんの使い方と物語の中での役割を分けて書こう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-saijo-yagedani-1",
+            "title": "ヤゲ谷の化猫退治",
+            "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0012.html",
+            "provider": "西条市",
+            "sourceType": "official_local_retelling",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "2015",
+            "locators": [
+              "本文 L150",
+              "ページ題名・本文",
+              "本文 L150–152",
+              "本文 L151–152"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "オンライン公開・更新年（資料の成立年とは別）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38206"
+          ],
+          "municipalities": [
+            "西条市"
+          ],
+          "historicalPlace": "峯〜千原",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-saijo-yagedani-1"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "d0a13eae73f25876ef54338597c4ef456dbf07b488fc11f042004becd15108e6"
+      }
+    },
+    {
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "title": "手綱を付けられた絵馬",
+      "published": false,
+      "body": {
+        "lead": "畑を荒らした馬をつなぎとめるために、村の人たちが使ったのは墨でした。",
+        "story": [
+          {
+            "heading": "朝のお宮で",
+            "text": "西条の桑村では、秋の取り入れのころになると畑が荒らされました。ある朝、お宮で絵馬（えま）を見上げた人が、息を荒くしている馬に気づきます。木の板に描かれた馬が、です。"
+          },
+          {
+            "heading": "絵の中につなぐ",
+            "text": "絵の馬が外へ出て畑を荒らすのなら、どうやって止めよう。村の人たちは絵の中の馬に、墨で手綱（たづな）を描き加えました。それから畑は荒らされなくなったそうです。"
+          }
+        ],
+        "background": "手綱は人が馬を操るために持つひもです。西条市の民話の語り手は、最後にもう一度、絵を見るようにうながします。つないだはずの馬に、今にもそのひもを切りそうな勢いが残っているのです。",
+        "quiz": {
+          "question": "桑村の人々は絵の馬をどう止めたと語られる？",
+          "choices": [
+            "額を池に沈めた",
+            "馬に餅をあげた",
+            "絵に手綱を描き足した"
+          ],
+          "answer": "絵に手綱を描き足した"
+        },
+        "mission": "架空の絵馬を描き、手綱と絵馬をつるす紐を違う色で示そう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-saijo-ema-1",
+            "title": "手綱を付けられた絵馬",
+            "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0006.html",
+            "provider": "西条市",
+            "sourceType": "official_local_retelling",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "2015",
+            "locators": [
+              "本文 L148–149",
+              "本文 L149",
+              "本文 L149–153",
+              "本文 L148–153",
+              "本文 L153"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "オンライン公開・更新年（資料の成立年とは別）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38206"
+          ],
+          "municipalities": [
+            "西条市"
+          ],
+          "historicalPlace": "桑村",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-saijo-ema-1"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "5a23aa4cbd1311155d6e44ad1fb6c56d651204cefa36c9db27fe0d4ff97c7dce"
+      }
+    },
+    {
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "title": "ひょうたん池",
+      "published": false,
+      "body": {
+        "lead": "池の水を村に流すかどうか。西条の国安で、その決まりを握っていたのは大蛙（おおがえる）でした。",
+        "story": [
+          {
+            "heading": "橋で待つ娘",
+            "text": "娘を嫁にくれなければ水を止める。そう迫られ、田に水が届かなくなりました。村人のため、娘は白い着物で橋に座り、目じるしのろうそくを立てます。恐ろしさに気を失うと、髪の先が火に触れました。"
+          },
+          {
+            "heading": "もう一方の岸から",
+            "text": "髪の焼けるにおいを追って、森から大蛇が現れます。大蛙と大蛇は争い、朝には二匹とも池で死んでいました。橋の上では娘も亡くなっていました。"
+          }
+        ],
+        "background": "村人は橋の両側に塚を築き、二匹を弔いました。水はまた流れたといいます。娘のことは、もう一つの場所に伝わりました。村の墓地の入り口にある、小さな墓です。",
+        "quiz": {
+          "question": "この伝承で村人たちが困ったのは何がなくなったから？",
+          "choices": [
+            "山の雪",
+            "稲を育てる水",
+            "絵馬の手綱"
+          ],
+          "answer": "稲を育てる水"
+        },
+        "mission": "田んぼの水がなくなるとどうなるか、理科や社会の知識と結びつけて考えよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-saijo-hyotan-1",
+            "title": "ひょうたん池の伝説",
+            "url": "https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minwa0007.html",
+            "provider": "西条市",
+            "sourceType": "official_local_retelling",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "2015",
+            "locators": [
+              "本文 L148",
+              "本文 L149",
+              "本文 L150–153",
+              "本文 L154–159"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "オンライン公開・更新年（資料の成立年とは別）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38206"
+          ],
+          "municipalities": [
+            "西条市"
+          ],
+          "historicalPlace": "国安",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-saijo-hyotan-1"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "d629bd7bcad67d97d52c477b6fadf0b6e4ddd77cfe960f294a99d85980a47ae0"
+      }
+    },
+    {
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "title": "赤蔵ヶ池の鵺",
+      "published": false,
+      "body": {
+        "lead": "夜になると、久万高原の池から京都へ。鵺（ぬえ）の乗り物は雲でした。",
+        "story": [
+          {
+            "heading": "四つの動物をさがそう",
+            "text": "赤蔵ヶ池にすんでいたという鵺を、顔から順に見てみましょう。サルの顔にタヌキの体。そこから伸びる手足はトラで、しっぽにはヘビの姿が見えます。"
+          },
+          {
+            "heading": "雲の行く先",
+            "text": "この池の伝説では、鵺は毎晩、雲に乗って都へ行き、天皇を悩ませました。鵺をしとめたのは、源頼政（みなもとのよりまさ）が放った竹の矢だったといいます。"
+          }
+        ],
+        "background": "赤蔵ヶ池は、わき水がたまってできた池で、農業にも水が使われています。都での鵺退治を、愛媛から読むと、物語の出発点に山の池が見えてきます。",
+        "quiz": {
+          "question": "赤蔵ヶ池の伝承ならではの着目点は？",
+          "choices": [
+            "すべての鵺が同じ池にいること",
+            "鵺が実在する動物と確認されたこと",
+            "鵺の住みかが久万高原の池であること"
+          ],
+          "answer": "鵺の住みかが久万高原の池であること"
+        },
+        "mission": "四種類の動物の特徴をラベルにして自分の想像図を描き、池の伝承と全国版の説明を比較しよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-kumakogen-nue-1",
+            "title": "いよ観ネット「赤蔵ヶ池」",
+            "url": "https://www.iyokannet.jp/spot/3690",
+            "provider": "愛媛県観光物産協会",
+            "sourceType": "official_tourism_explanation",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": null,
+            "locators": [
+              "本文・所在地 L48, 基本情報",
+              "本文 L48"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null
+          },
+          {
+            "id": "source-kumakogen-nue-reading-rc28",
+            "title": "いよ観ネット「冬の赤蔵ヶ池（あぞがいけ）」",
+            "url": "https://www.iyokannet.jp/blog/199",
+            "provider": "いよ観ネット",
+            "sourceType": "tourism_secondary",
+            "edition": "ウェブ記事",
+            "year": null,
+            "locators": [
+              "記事タイトル"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38386"
+          ],
+          "municipalities": [
+            "久万高原町"
+          ],
+          "historicalPlace": "赤蔵ヶ池",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-kumakogen-nue-1",
+            "source-kumakogen-nue-reading-rc28"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "9d36c21e03932e75563ef5f2fc5bbe76c968171d71ae7694eaadce21c3a96115"
+      }
+    },
+    {
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "title": "大森彦七と鬼女伝説",
+      "published": false,
+      "body": {
+        "lead": "道で女の人を背負った武将が、背中に鬼を乗せていたとは。",
+        "story": [
+          {
+            "heading": "背中の相手",
+            "text": "伊予の武将、大森彦七（おおもりひこしち）が、道で出会った女性に手を貸します。ところが背負った相手が鬼の姿に変わります。軍記物語『太平記』で彦七を苦しめるのは、かつて戦った楠正成（くすのきまさしげ）の霊です。"
+          },
+          {
+            "heading": "舞台で二度出会う",
+            "text": "この話をもとにした能『大森彦七』では、初めに女の姿で現れた相手が、後には正成の霊として登場します。彦七が相手を退ける決め手は、手にした名刀の力です。"
+          }
+        ],
+        "background": "砥部町重光には、彦七の伝説と結びつけて紹介される魔住ヶ窪（ますみがくぼ）という場所があります。地名に残る話と、舞台で姿を変える役。土地を歩く人と能を見る人とでは、彦七に出会う入口が違います。",
+        "quiz": {
+          "question": "能『大森彦七』で正成の霊を退ける決め手は？",
+          "choices": [
+            "彦七の刀",
+            "馬の手綱",
+            "金の茶釜"
+          ],
+          "answer": "彦七の刀"
+        },
+        "mission": "「歴史上の武将」「太平記の怪異」「砥部の伝説地」を三つの欄に分け、違いを説明しよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-tobe-omori-oni-1",
+            "title": "愛媛県史・三 大森彦七",
+            "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/52/view/6896",
+            "provider": "愛媛県（編）",
+            "sourceType": "prefectural_history_online",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "1984",
+            "locators": [
+              "三 大森彦七 L19",
+              "L19–21"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "県史刊行年（伝承採集年・ウェブ更新年ではない）"
+          },
+          {
+            "id": "source-tobe-omori-oni-town-rc28",
+            "title": "陶街道五十三次（一から十三）",
+            "url": "https://www.town.tobe.ehime.jp/gyoseijoho/tobechonoshokai/7/3859.html",
+            "provider": "砥部町",
+            "sourceType": "official_site_guide",
+            "edition": "ウェブ版（2024-06-17更新）",
+            "year": null,
+            "locators": [
+              "陶街道五十三次 四"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null
+          },
+          {
+            "id": "source-omori-taiheiki-wikisource",
+            "title": "太平記 巻第二十三「大森彦七事」",
+            "url": "https://ja.wikisource.org/wiki/太平記/巻第二十三",
+            "provider": "Wikisource",
+            "sourceType": "classical_text_transcription",
+            "edition": "古典のオンライン翻刻。底本・校訂の現物は未確認。引用せず物語のモチーフ確認に限定。",
+            "year": null,
+            "locators": [
+              "203 大森彦七事 L100"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "オンラインの該当本文を制作担当が確認。原資料の現物や初出とは区別する。表現の転載なし。",
+            "independentReview": null
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38402"
+          ],
+          "municipalities": [
+            "砥部町"
+          ],
+          "historicalPlace": "砥部町重光・魔住ヶ窪",
+          "precision": "locality",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-tobe-omori-oni-1",
+            "source-tobe-omori-oni-town-rc28"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。"
+        },
+        "previousRevision": "c3ed8c5bead4d7d2a009632444e8b1aeaa768e75753511c3188660a11b3d6211"
+      }
+    },
+    {
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "title": "首なし馬",
+      "published": false,
+      "body": {
+        "lead": "首のない馬が走ってくる。その朝のために、お寺の扉をほんの少し開けておくのだそうです。",
+        "story": [
+          {
+            "heading": "七月七日の朝",
+            "text": "大洲市春賀の祖母井城。城主は愛馬とともに戦いで命を落としたといいます。それから昔の暦の七月七日、朝早く、和田から春賀の東門寺へ首なし馬が走るようになりました。本堂の扉を少し開けておくのは、前の晩からだと伝わります。"
+          },
+          {
+            "heading": "城と城のあいだ",
+            "text": "松山市北梅本にも首なし馬の話があります。こちらで馬に乗るのは、戦いに敗れた人々の霊。通るのは二つの城を結ぶ道です。"
+          }
+        ],
+        "background": "大洲だけでも、寺へ行く話のほかに、祖母井城から延尾城へ向かうという語りがあります。どの話を選ぶかで、馬を待つ場所も日も変わります。",
+        "quiz": {
+          "question": "昔の暦の七月七日、和田から走り出した馬が向かうのは？",
+          "choices": [
+            "一宮神社の一番楠",
+            "東門寺",
+            "砥部のドンコが池"
+          ],
+          "answer": "東門寺"
+        },
+        "mission": "松山と大洲の伝承を「登場するもの」「場所」「違い」に分けてメモしよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-ehime-headless-horse-1",
+            "title": "愛媛県史 民俗下・愛媛の伝説",
+            "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode%3A2/50/view/6628",
+            "provider": "秋田忠俊",
+            "sourceType": "prefectural_history_online",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "1984",
+            "locators": [
+              "愛媛の伝説 L72",
+              "L72"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "県史刊行年（伝承採集年・ウェブ更新年ではない）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38201",
+            "38207"
+          ],
+          "municipalities": [
+            "松山市",
+            "大洲市"
+          ],
+          "historicalPlace": "松山市北梅本・大洲市春賀",
+          "precision": "multiple_locations",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-ehime-headless-horse-1"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。 北梅本と春賀の2地域のみ。候補棚卸しの他地点は今回の対象外。"
+        },
+        "previousRevision": "a3f15609b478c9dae9d6b2090529a7b7a94cd0b39203aa5c18e89d9793070b4c"
+      }
+    },
+    {
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "title": "ヌレオナゴ",
+      "published": false,
+      "body": {
+        "lead": "赤ちゃんをしばらく抱いていたら、松や竹を握りくだくほどの力をもらった人がいます。",
+        "story": [
+          {
+            "heading": "川の飛び石で",
+            "text": "西予市の旧野村町冨野川。夜、駄場川を渡ろうとした徳善院は、洗濯中のヌレオナゴに赤ちゃんを預けられました。腕にずしり。まるで石の重さです。洗濯が終わると、女はお礼に大変な力を授けたそうです。"
+          },
+          {
+            "heading": "笑い返した夜",
+            "text": "愛南町の旧城辺町桜岡では、同じ名の女に出会った青年が、夜道で笑い返したとたんに追いかけられます。家に逃げこみ、板戸を閉めてようやく助かりました。"
+          }
+        ],
+        "background": "赤ちゃんを人に預ける話は、吉田町白浦峠のウブメにもあります。名前をたどると桜岡の夜道に、赤ちゃんをたどると白浦峠に。川の飛び石から、二通りの読みくらべができます。",
+        "quiz": {
+          "question": "冨野川の伝承と桜岡の伝承で違うのは？",
+          "choices": [
+            "赤子を預かる話と夜道で追われる話",
+            "まったく同じ行動をする",
+            "どちらも馬に乗る"
+          ],
+          "answer": "赤子を預かる話と夜道で追われる話"
+        },
+        "mission": "二つの地名と、何が起きたかをそれぞれカードにして比べよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-ehime-nureonago-1",
+            "title": "愛媛県史 民俗上・妖怪",
+            "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+            "provider": "愛媛県（編）",
+            "sourceType": "prefectural_history_online",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "1983",
+            "locators": [
+              "妖怪 L27",
+              "L30"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "県史刊行年（伝承採集年・ウェブ更新年ではない）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38214",
+            "38506"
+          ],
+          "municipalities": [
+            "西予市",
+            "愛南町"
+          ],
+          "historicalPlace": "旧野村町冨野川・旧城辺町桜岡",
+          "precision": "multiple_locations",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-ehime-nureonago-1"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。 県史のうち冨野川と桜岡の2地点のみ。南予全域の代表ではない。"
+        },
+        "previousRevision": "a62793f4aac17337915bded91983da8a8c308ea98b80423b59b1ecab62b3a9c8"
+      }
+    },
+    {
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "title": "ノツゴ",
+      "published": false,
+      "body": {
+        "lead": "山道では足が止まる。海では舟をこぐ手が止まる。どちらもノツゴのしわざだといいます。",
+        "story": [
+          {
+            "heading": "欲しがるのは足もとに",
+            "text": "愛南町の旧内海村油袋では、夜道でノツゴが草履（ぞうり）をほしがって追いかけてきます。足が重くて、もう一歩も出ません。ところが、草履の鼻緒を切ってやると、足がまた動きだすのだそうです。"
+          },
+          {
+            "heading": "漁師が舟に積んだもの",
+            "text": "平碆（ひらばえ）では、頭がぼんやりして手足がしびれ、舟をこげなくなるといいます。漁師がそのときにまくために用意したのは、年の最後の晩にいった豆でした。"
+          }
+        ],
+        "background": "鼻緒は足の指ではさむひものこと。山では足もとにあるものを使い、海では年越しの晩から用意しておく。ノツゴに備える品から、歩く人と舟をこぐ人、それぞれの暮らしが見えてきます。",
+        "quiz": {
+          "question": "油袋と平碆のノツゴの違いは？",
+          "choices": [
+            "どちらも天空を飛ぶ話",
+            "二つとも同じ川の話",
+            "山道で歩けなくなる話と舟をこげなくなる話"
+          ],
+          "answer": "山道で歩けなくなる話と舟をこげなくなる話"
+        },
+        "mission": "山道と海の二つの絵を描き、昔の暮らしで何が困るのかを説明しよう。"
+      },
+      "research": {
+        "sourceRecords": [
+          {
+            "id": "source-ainan-notsugo-1",
+            "title": "愛媛県史 民俗上・妖怪",
+            "url": "https://i-manabi.jp/system/regionals/regionals/ecode%3A2/49/view/6556",
+            "provider": "愛媛県（編）",
+            "sourceType": "prefectural_history_online",
+            "edition": "オンライン版。紙版／原資料の未確認部分がある。",
+            "year": "1983",
+            "locators": [
+              "妖怪 L53",
+              "L53"
+            ],
+            "observedAt": "2026-12-31",
+            "scope": "公開ウェブ本文又はPDF該当頁の制作担当の確認。原採集記録・紙版と同一とはみなさない。",
+            "independentReview": null,
+            "dateMeaning": "県史刊行年（伝承採集年・ウェブ更新年ではない）"
+          }
+        ],
+        "location": {
+          "municipalityCodes": [
+            "38506"
+          ],
+          "municipalities": [
+            "愛南町"
+          ],
+          "historicalPlace": "旧内海村油袋・平碆",
+          "precision": "multiple_locations",
+          "lat": null,
+          "lng": null,
+          "sourceIds": [
+            "source-ainan-notsugo-1"
+          ],
+          "mapPin": false,
+          "reviewed": false,
+          "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。 油袋と平碆の2地域の記録。読みは未確定。"
+        },
+        "previousRevision": "957b70120aa92a429fe789cf3e317caee04a638fad913d72ee41ea4ca0936b6b"
+      }
+    }
+  ]
+}
