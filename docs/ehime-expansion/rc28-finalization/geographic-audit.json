@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "officialCodeReference": "../municipality-code-reference.json",
+  "articles": [
+    {
+      "number": "P01",
+      "articleId": "pilot-seiyo-enko-komainu",
+      "municipalityCodes": [
+        "38214"
+      ],
+      "municipalities": [
+        "西予市"
+      ],
+      "historicalPlace": "明浜町高山・若宮神社",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-seiyo-enko-komainu",
+        "source-seiyo-enko-komainu-cultural-heritage"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P02",
+      "articleId": "pilot-kumakogen-yamanba",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "municipalities": [
+        "久万高原町"
+      ],
+      "historicalPlace": "旧美川村高山",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-kumakogen-yamanba"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P03",
+      "articleId": "pilot-tobe-donko",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "municipalities": [
+        "砥部町"
+      ],
+      "historicalPlace": "田ノ浦",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-tobe-donko"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P05",
+      "articleId": "pilot-masaki-takihime",
+      "municipalityCodes": [
+        "38401"
+      ],
+      "municipalities": [
+        "松前町"
+      ],
+      "historicalPlace": "四ツ黒大権現",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-masaki-takihime",
+        "source-masaki-takihime-town-variant"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P06",
+      "articleId": "draft-matsuyama-yugafuchi",
+      "municipalityCodes": [
+        "38201"
+      ],
+      "municipalities": [
+        "松山市"
+      ],
+      "historicalPlace": "湧ヶ淵",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-matsuyama-yugafuchi-1"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P07",
+      "articleId": "draft-imabari-taizakihana",
+      "municipalityCodes": [
+        "38202"
+      ],
+      "municipalities": [
+        "今治市"
+      ],
+      "historicalPlace": "旧宮窪町鯛崎鼻",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-imabari-taizakihana-1",
+        "source-imabari-taizakihana-2"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P08",
+      "articleId": "draft-niihama-kojoro",
+      "municipalityCodes": [
+        "38205"
+      ],
+      "municipalities": [
+        "新居浜市"
+      ],
+      "historicalPlace": "一宮神社",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-niihama-kojoro-2"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P09",
+      "articleId": "draft-saijo-kizaemon",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipalities": [
+        "西条市"
+      ],
+      "historicalPlace": "大喜味神社",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-saijo-kizaemon-2"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。 市民話「大喜味」、研究「大気味」の表記差を保持。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P10",
+      "articleId": "draft-saijo-ikigi",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipalities": [
+        "西条市"
+      ],
+      "historicalPlace": "丹原・四尾山麓 生木山正善寺",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-saijo-ikigi-1",
+        "source-saijo-ikigi-2"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P11",
+      "articleId": "draft-saijo-yagedani",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipalities": [
+        "西条市"
+      ],
+      "historicalPlace": "峯〜千原",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-saijo-yagedani-1"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P12",
+      "articleId": "draft-saijo-ema",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipalities": [
+        "西条市"
+      ],
+      "historicalPlace": "桑村",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-saijo-ema-1"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P13",
+      "articleId": "draft-saijo-hyotan",
+      "municipalityCodes": [
+        "38206"
+      ],
+      "municipalities": [
+        "西条市"
+      ],
+      "historicalPlace": "国安",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-saijo-hyotan-1"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P14",
+      "articleId": "draft-kumakogen-nue",
+      "municipalityCodes": [
+        "38386"
+      ],
+      "municipalities": [
+        "久万高原町"
+      ],
+      "historicalPlace": "赤蔵ヶ池",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-kumakogen-nue-1",
+        "source-kumakogen-nue-reading-rc28"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P15",
+      "articleId": "draft-tobe-omori-oni",
+      "municipalityCodes": [
+        "38402"
+      ],
+      "municipalities": [
+        "砥部町"
+      ],
+      "historicalPlace": "砥部町重光・魔住ヶ窪",
+      "precision": "locality",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-tobe-omori-oni-1",
+        "source-tobe-omori-oni-town-rc28"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P16",
+      "articleId": "draft-ehime-headless-horse",
+      "municipalityCodes": [
+        "38201",
+        "38207"
+      ],
+      "municipalities": [
+        "松山市",
+        "大洲市"
+      ],
+      "historicalPlace": "松山市北梅本・大洲市春賀",
+      "precision": "multiple_locations",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-ehime-headless-horse-1"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。 北梅本と春賀の2地域のみ。候補棚卸しの他地点は今回の対象外。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P17",
+      "articleId": "draft-ehime-nureonago",
+      "municipalityCodes": [
+        "38214",
+        "38506"
+      ],
+      "municipalities": [
+        "西予市",
+        "愛南町"
+      ],
+      "historicalPlace": "旧野村町冨野川・旧城辺町桜岡",
+      "precision": "multiple_locations",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-ehime-nureonago-1"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。 県史のうち冨野川と桜岡の2地点のみ。南予全域の代表ではない。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    },
+    {
+      "number": "P19",
+      "articleId": "draft-ainan-notsugo",
+      "municipalityCodes": [
+        "38506"
+      ],
+      "municipalities": [
+        "愛南町"
+      ],
+      "historicalPlace": "旧内海村油袋・平碆",
+      "precision": "multiple_locations",
+      "lat": null,
+      "lng": null,
+      "sourceIds": [
+        "source-ainan-notsugo-1"
+      ],
+      "mapPin": false,
+      "reviewed": false,
+      "note": "地点座標なし。今回の本文で扱う地名範囲のみ。旧地名・自治体の意味的な独立確認待ち。 油袋と平碆の2地域の記録。読みは未確定。",
+      "scope": "主舞台のみ。異伝の比較先・移動先は地図登録外。",
+      "codeCheck": true
+    }
+  ],
+  "approved": 0
+}

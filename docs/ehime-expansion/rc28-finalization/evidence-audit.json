@@ -1,0 +1,2898 @@
+{
+  "review": "2027-01-02 独立AI照合 independent P01–07、core_review P08–13、visual_review P14–19。採集原本や現物の鑑定ではない。sourceIdは各記事research.sourceRecordsで解決し、補足資料はnoteを参照。P09導入は照合後に助詞を校正。",
+  "counts": {
+    "supported": 282,
+    "editorial": 39
+  },
+  "claims": [
+    {
+      "number": "P01",
+      "claim": "西予市明浜町高山の若宮神社",
+      "sourceId": "source-seiyo-enko-komainu",
+      "locator": "市指定・所在地と所有者、解説 L60–62",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-001"
+    },
+    {
+      "number": "P01",
+      "claim": "河童をかたどった石の狛犬",
+      "sourceId": "source-seiyo-enko-komainu",
+      "locator": "市指定・所在地と所有者、解説 L60–62",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-002"
+    },
+    {
+      "number": "P01",
+      "claim": "地元の呼び名はエンコ様",
+      "sourceId": "source-seiyo-enko-komainu",
+      "locator": "市指定・所在地と所有者、解説 L60–62",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-003"
+    },
+    {
+      "number": "P01",
+      "claim": "像が抱えるのは鯛",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-004"
+    },
+    {
+      "number": "P01",
+      "claim": "宇都宮正綱は祭神",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-005"
+    },
+    {
+      "number": "P01",
+      "claim": "正綱が河童を助けた",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-006"
+    },
+    {
+      "number": "P01",
+      "claim": "河童は鯛を届けて恩返しした",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-007"
+    },
+    {
+      "number": "P01",
+      "claim": "届けたのは毎日",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-008"
+    },
+    {
+      "number": "P01",
+      "claim": "1881年に原資料を制作",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-009"
+    },
+    {
+      "number": "P01",
+      "claim": "原資料を神社に寄進",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-010"
+    },
+    {
+      "number": "P01",
+      "claim": "石像は返礼の伝説にちなむ",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-011"
+    },
+    {
+      "number": "P01",
+      "claim": "クイズ正解・助けへのお礼",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-012"
+    },
+    {
+      "number": "P01",
+      "claim": "愛媛県歴史文化博物館の資料は複製",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "概要 L79,89・解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-013"
+    },
+    {
+      "number": "P01",
+      "claim": "複製の制作は2007年",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "概要 L79,89・解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-014"
+    },
+    {
+      "number": "P01",
+      "claim": "ミッションの比較対象は原像1881年と複製2007年",
+      "sourceId": "source-seiyo-enko-komainu-cultural-heritage",
+      "locator": "概要 L79,89・解説 L92",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P01-015"
+    },
+    {
+      "number": "P01",
+      "claim": "誤答・魚の数と漁具",
+      "sourceId": "source-seiyo-enko-komainu",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P01-016"
+    },
+    {
+      "number": "P01",
+      "claim": "エンコの印を自分で描く",
+      "sourceId": "source-seiyo-enko-komainu",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P01-017"
+    },
+    {
+      "number": "P02",
+      "claim": "山から来る山姥",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "山へ帰るという叙述からの言い換え。経路や山名は不詳。",
+      "id": "P02-001"
+    },
+    {
+      "number": "P02",
+      "claim": "美川村高山の正月",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-002"
+    },
+    {
+      "number": "P02",
+      "claim": "山姥は毎年餅つきを手伝った",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-003"
+    },
+    {
+      "number": "P02",
+      "claim": "福を運ぶ餅",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-004"
+    },
+    {
+      "number": "P02",
+      "claim": "餅と無病の結びつき",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-005"
+    },
+    {
+      "number": "P02",
+      "claim": "餅と家業の繁盛の結びつき",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-006"
+    },
+    {
+      "number": "P02",
+      "claim": "身なりを嫌った村人",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-007"
+    },
+    {
+      "number": "P02",
+      "claim": "餅つきの日を変えた",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-008"
+    },
+    {
+      "number": "P02",
+      "claim": "山姥は変更を知らなかった",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-009"
+    },
+    {
+      "number": "P02",
+      "claim": "到着時には餅つきは終了",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-010"
+    },
+    {
+      "number": "P02",
+      "claim": "山へ帰る途中で山姥は死んだ",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-011"
+    },
+    {
+      "number": "P02",
+      "claim": "その後災害が続いた",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-012"
+    },
+    {
+      "number": "P02",
+      "claim": "病気も続いた",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-013"
+    },
+    {
+      "number": "P02",
+      "claim": "村人はたたりを疑った",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-014"
+    },
+    {
+      "number": "P02",
+      "claim": "祠を建てた",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-015"
+    },
+    {
+      "number": "P02",
+      "claim": "姥大明神としてまつった",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-016"
+    },
+    {
+      "number": "P02",
+      "claim": "正月三日間の餅断ち",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-017"
+    },
+    {
+      "number": "P02",
+      "claim": "クイズ正解・山姥の出来事が餅断ちの由来",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P02-018"
+    },
+    {
+      "number": "P02",
+      "claim": "旧美川村は今の久万高原町",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "事例15 L48＋久万高原町「町の概要」L50",
+      "status": "supported",
+      "note": "補助典拠 https://www.kumakogen.jp/soshiki/2/1295.html 2004年合併。",
+      "id": "P02-019"
+    },
+    {
+      "number": "P02",
+      "claim": "誤答・季節と海の祭り",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P02-020"
+    },
+    {
+      "number": "P02",
+      "claim": "家庭の習わしとの比較",
+      "sourceId": "source-kumakogen-yamanba",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P02-021"
+    },
+    {
+      "number": "P03",
+      "claim": "砥部町田ノ浦のドンコが池",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-001"
+    },
+    {
+      "number": "P03",
+      "claim": "ドンコは魚の項に登場",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-002"
+    },
+    {
+      "number": "P03",
+      "claim": "大きなドンコが岸の近くで休む",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-003"
+    },
+    {
+      "number": "P03",
+      "claim": "背を出していた",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-004"
+    },
+    {
+      "number": "P03",
+      "claim": "男が捕まえた",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-005"
+    },
+    {
+      "number": "P03",
+      "claim": "男が背負った",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-006"
+    },
+    {
+      "number": "P03",
+      "claim": "峠道を急いだ",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-007"
+    },
+    {
+      "number": "P03",
+      "claim": "声が行き先を尋ねた",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-008"
+    },
+    {
+      "number": "P03",
+      "claim": "人影がなかった",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-009"
+    },
+    {
+      "number": "P03",
+      "claim": "背中のドンコが人語で答えた",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-010"
+    },
+    {
+      "number": "P03",
+      "claim": "小麦のわらで背をあぶると答えた",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-011"
+    },
+    {
+      "number": "P03",
+      "claim": "男は驚いた",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-012"
+    },
+    {
+      "number": "P03",
+      "claim": "ドンコを放り出した",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-013"
+    },
+    {
+      "number": "P03",
+      "claim": "男は逃げ帰った",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-014"
+    },
+    {
+      "number": "P03",
+      "claim": "ミッションの位置関係・峠で男が魚を背負う",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L105,108 田ノ浦",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-015"
+    },
+    {
+      "number": "P03",
+      "claim": "小田町の堂の浦池でもドンコが答える",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L108 小田町上田渡",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-016"
+    },
+    {
+      "number": "P03",
+      "claim": "クイズ正解・人語で答える点は共通",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L108 小田町上田渡",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P03-017"
+    },
+    {
+      "number": "P03",
+      "claim": "小田町は旧町",
+      "sourceId": "source-tobe-donko",
+      "locator": "魚 L108＋内子町「町の概要」L79",
+      "status": "supported",
+      "note": "補助典拠 https://www.town.uchiko.ehime.jp/soshiki/1/matinogaiyou.html 2005年合併。",
+      "id": "P03-018"
+    },
+    {
+      "number": "P03",
+      "claim": "運ぶ人が答えると思うとおかしい",
+      "sourceId": "source-tobe-donko",
+      "locator": "背景",
+      "status": "editorial",
+      "note": "読解の一例。",
+      "id": "P03-019"
+    },
+    {
+      "number": "P03",
+      "claim": "誤答・飛行と金への変化",
+      "sourceId": "source-tobe-donko",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P03-020"
+    },
+    {
+      "number": "P03",
+      "claim": "池と峠を描く",
+      "sourceId": "source-tobe-donko",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P03-021"
+    },
+    {
+      "number": "P05",
+      "claim": "松前の読みはまさき",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-001"
+    },
+    {
+      "number": "P05",
+      "claim": "四ツ黒大権現の伝説",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-002"
+    },
+    {
+      "number": "P05",
+      "claim": "瀧姫の同行者は侍女三人",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-003"
+    },
+    {
+      "number": "P05",
+      "claim": "船の行き先は阿波",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-004"
+    },
+    {
+      "number": "P05",
+      "claim": "嵐に遭う",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-005"
+    },
+    {
+      "number": "P05",
+      "claim": "松前の浜へ漂着",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-006"
+    },
+    {
+      "number": "P05",
+      "claim": "読み書きを教えた",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-007"
+    },
+    {
+      "number": "P05",
+      "claim": "魚を売り歩いた",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-008"
+    },
+    {
+      "number": "P05",
+      "claim": "長年そこで生活",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-009"
+    },
+    {
+      "number": "P05",
+      "claim": "四人が相次ぎ死去",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-010"
+    },
+    {
+      "number": "P05",
+      "claim": "浜の人たちが葬った",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-011"
+    },
+    {
+      "number": "P05",
+      "claim": "東古泉に四つの塚を築いた",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-012"
+    },
+    {
+      "number": "P05",
+      "claim": "四つ黒の地名の由来",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-013"
+    },
+    {
+      "number": "P05",
+      "claim": "クイズの共通点・魚売り（権現側）",
+      "sourceId": "source-masaki-takihime",
+      "locator": "町公式表題・瀧姫伝説 L49",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-014"
+    },
+    {
+      "number": "P05",
+      "claim": "松前の行商女性の呼称はおたた",
+      "sourceId": "source-masaki-takihime",
+      "locator": "瀧姫から「おたた」へ L53",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-015"
+    },
+    {
+      "number": "P05",
+      "claim": "瀧姫とのつながりは伝承",
+      "sourceId": "source-masaki-takihime",
+      "locator": "瀧姫から「おたた」へ L53",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-016"
+    },
+    {
+      "number": "P05",
+      "claim": "別伝では姫が罪に問われる",
+      "sourceId": "source-masaki-takihime-town-variant",
+      "locator": "瀧姫伝説 L47",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-017"
+    },
+    {
+      "number": "P05",
+      "claim": "送り先は伊予",
+      "sourceId": "source-masaki-takihime-town-variant",
+      "locator": "瀧姫伝説 L47",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-018"
+    },
+    {
+      "number": "P05",
+      "claim": "魚を売り歩く姫",
+      "sourceId": "source-masaki-takihime-town-variant",
+      "locator": "瀧姫伝説 L47",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-019"
+    },
+    {
+      "number": "P05",
+      "claim": "おたたの始まりを姫に結ぶ",
+      "sourceId": "source-masaki-takihime-town-variant",
+      "locator": "瀧姫伝説 L47",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-020"
+    },
+    {
+      "number": "P05",
+      "claim": "クイズの共通点・魚売り（流刑側）",
+      "sourceId": "source-masaki-takihime-town-variant",
+      "locator": "瀧姫伝説 L47",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P05-021"
+    },
+    {
+      "number": "P05",
+      "claim": "誤答・目的の同一性と山住み",
+      "sourceId": "source-masaki-takihime",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P05-022"
+    },
+    {
+      "number": "P05",
+      "claim": "旅の理由と仕事を表にする",
+      "sourceId": "source-masaki-takihime",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P05-023"
+    },
+    {
+      "number": "P06",
+      "claim": "湧ヶ淵の読みはわきがふち",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "見出し L31–33、51・所在地 L62",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-001"
+    },
+    {
+      "number": "P06",
+      "claim": "松山市に位置",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "見出し L31–33、51・所在地 L62",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-002"
+    },
+    {
+      "number": "P06",
+      "claim": "奥道後の景勝地",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "見出し L31–33、51・所在地 L62",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-003"
+    },
+    {
+      "number": "P06",
+      "claim": "石手川上流",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-004"
+    },
+    {
+      "number": "P06",
+      "claim": "淵に大蛇がすんでいた",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-005"
+    },
+    {
+      "number": "P06",
+      "claim": "夜ごとに姿を変えた",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-006"
+    },
+    {
+      "number": "P06",
+      "claim": "変身先は美しい女性",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-007"
+    },
+    {
+      "number": "P06",
+      "claim": "人を淵へ誘った",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-008"
+    },
+    {
+      "number": "P06",
+      "claim": "遊歩道の朱色の手すり",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-009"
+    },
+    {
+      "number": "P06",
+      "claim": "花こう岩の奇岩",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-010"
+    },
+    {
+      "number": "P06",
+      "claim": "夏目漱石が句にした",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-011"
+    },
+    {
+      "number": "P06",
+      "claim": "蛇を斬ったという岩",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-012"
+    },
+    {
+      "number": "P06",
+      "claim": "句の淵の寒さ",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-013"
+    },
+    {
+      "number": "P06",
+      "claim": "クイズ正解・淵に誘う",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "大蛇伝説 L52",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P06-014"
+    },
+    {
+      "number": "P06",
+      "claim": "淵の語釈・川の深い所",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "語釈・読解",
+      "status": "editorial",
+      "note": "一般語の補足と読者への想像の誘い。",
+      "id": "P06-015"
+    },
+    {
+      "number": "P06",
+      "claim": "蛇の体を想像しにくいという感想",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "語釈・読解",
+      "status": "editorial",
+      "note": "一般語の補足と読者への想像の誘い。",
+      "id": "P06-016"
+    },
+    {
+      "number": "P06",
+      "claim": "誤答・餅つきと狛犬",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P06-017"
+    },
+    {
+      "number": "P06",
+      "claim": "深浅を描き安全を考える",
+      "sourceId": "source-matsuyama-yugafuchi-1",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P06-018"
+    },
+    {
+      "number": "P07",
+      "claim": "鯛崎鼻の石地蔵",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-001"
+    },
+    {
+      "number": "P07",
+      "claim": "桜の咲くころの話",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-002"
+    },
+    {
+      "number": "P07",
+      "claim": "親鯨が岩で昼寝",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-003"
+    },
+    {
+      "number": "P07",
+      "claim": "子鯨たちは遊んでいた",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-004"
+    },
+    {
+      "number": "P07",
+      "claim": "潮が引いた",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-005"
+    },
+    {
+      "number": "P07",
+      "claim": "親鯨が岩に取り残された",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-006"
+    },
+    {
+      "number": "P07",
+      "claim": "地蔵が沖へ息を吹いた",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-007"
+    },
+    {
+      "number": "P07",
+      "claim": "タコが集まった",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-008"
+    },
+    {
+      "number": "P07",
+      "claim": "タイも集まった",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-009"
+    },
+    {
+      "number": "P07",
+      "claim": "スズキも集まった",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-010"
+    },
+    {
+      "number": "P07",
+      "claim": "地蔵のかけ声",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-011"
+    },
+    {
+      "number": "P07",
+      "claim": "海の生物が親鯨を海へ引きおろす",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-012"
+    },
+    {
+      "number": "P07",
+      "claim": "親子が地蔵の前を何度も往復",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-013"
+    },
+    {
+      "number": "P07",
+      "claim": "毎年桜のころに礼に訪れた",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-014"
+    },
+    {
+      "number": "P07",
+      "claim": "石地蔵の前を泳ぐ鯨を目撃した人々",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-015"
+    },
+    {
+      "number": "P07",
+      "claim": "鯨の礼参りと考えた",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-016"
+    },
+    {
+      "number": "P07",
+      "claim": "人々が手を合わせた",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-017"
+    },
+    {
+      "number": "P07",
+      "claim": "クイズ正解・海に戻れたお礼",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-018"
+    },
+    {
+      "number": "P07",
+      "claim": "ミッションの潮の満ち引きと親鯨の危機",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "魚 L106 旧宮窪町",
+      "status": "supported",
+      "note": "ウェブ本文に対応。伝承の出来事は語りの内容として評価。",
+      "id": "P07-019"
+    },
+    {
+      "number": "P07",
+      "claim": "旧宮窪町は今治市内",
+      "sourceId": "source-imabari-taizakihana-2",
+      "locator": "今治市 L20＋今治の地勢 L14",
+      "status": "supported",
+      "note": "補助典拠 https://www.city.imabari.ehime.jp/kaiji/chisei/ 2005年合併。市のアニメを物語描写の根拠に用いていない。",
+      "id": "P07-020"
+    },
+    {
+      "number": "P07",
+      "claim": "見送る人の手に話の続きがある",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "背景末尾",
+      "status": "editorial",
+      "note": "合掌の記録を受けた編集上の結び。",
+      "id": "P07-021"
+    },
+    {
+      "number": "P07",
+      "claim": "誤答・海での餅作りと大蛇探し",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P07-022"
+    },
+    {
+      "number": "P07",
+      "claim": "潮の違いを絵で説明",
+      "sourceId": "source-imabari-taizakihana-1",
+      "locator": "クイズ・ミッション",
+      "status": "editorial",
+      "note": "誤選択肢は伝承の事実として採用しない。学習活動は編集部の提案。",
+      "id": "P07-023"
+    },
+    {
+      "number": "P08",
+      "claim": "新居浜の一宮神社の伝説",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 前半",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-001"
+    },
+    {
+      "number": "P08",
+      "claim": "小女郎狸は神の使い",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 前半",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-002"
+    },
+    {
+      "number": "P08",
+      "claim": "漁師が鯛を奉納",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 前半",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-003"
+    },
+    {
+      "number": "P08",
+      "claim": "その鯛を狸が食べる",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 前半",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-004"
+    },
+    {
+      "number": "P08",
+      "claim": "一宮の森から追放された",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 前半",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-005"
+    },
+    {
+      "number": "P08",
+      "claim": "和尚に化けた",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 前半",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-006"
+    },
+    {
+      "number": "P08",
+      "claim": "大阪行きの船に乗せてもらった",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 前半",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-007"
+    },
+    {
+      "number": "P08",
+      "claim": "船荷の鯛も食べた",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 船旅から道具屋",
+      "status": "supported",
+      "note": "市移住ブログの筋。杜ミュージアム版は命を許された恩返しとして紹介。",
+      "id": "P08-008"
+    },
+    {
+      "number": "P08",
+      "claim": "船頭に正体を見抜かれた",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 船旅から道具屋",
+      "status": "supported",
+      "note": "市移住ブログの筋。杜ミュージアム版は命を許された恩返しとして紹介。",
+      "id": "P08-009"
+    },
+    {
+      "number": "P08",
+      "claim": "損を償うため金の茶釜に変化",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 船旅から道具屋",
+      "status": "supported",
+      "note": "市移住ブログの筋。杜ミュージアム版は命を許された恩返しとして紹介。",
+      "id": "P08-010"
+    },
+    {
+      "number": "P08",
+      "claim": "その茶釜は売れる",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 船旅から道具屋",
+      "status": "supported",
+      "note": "市移住ブログの筋。杜ミュージアム版は命を許された恩返しとして紹介。",
+      "id": "P08-011"
+    },
+    {
+      "number": "P08",
+      "claim": "クイズ正答は金の茶釜",
+      "sourceId": "source-niihama-kojoro-blog",
+      "locator": "2019-06-03 L95 船旅から道具屋",
+      "status": "supported",
+      "note": "市移住ブログの筋。杜ミュージアム版は命を許された恩返しとして紹介。",
+      "id": "P08-012"
+    },
+    {
+      "number": "P08",
+      "claim": "社と船で二度鯛を盗み食い",
+      "sourceId": "source-niihama-kojoro-museum",
+      "locator": "伝説小女郎狸 L109",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-013"
+    },
+    {
+      "number": "P08",
+      "claim": "鯛に弱い化け上手",
+      "sourceId": "source-niihama-kojoro-museum",
+      "locator": "伝説小女郎狸 L109",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P08-014"
+    },
+    {
+      "number": "P08",
+      "claim": "一番楠に住んだとの伝説",
+      "sourceId": "source-niihama-kojoro-2",
+      "locator": "一宮神社 L41,52",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-015"
+    },
+    {
+      "number": "P08",
+      "claim": "幹周りは約9.4mといわれる",
+      "sourceId": "source-niihama-kojoro-2",
+      "locator": "一宮神社 L41,52",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-016"
+    },
+    {
+      "number": "P08",
+      "claim": "根元に祠がある",
+      "sourceId": "source-niihama-kojoro-2",
+      "locator": "一宮神社 L41,52",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P08-017"
+    },
+    {
+      "number": "P08",
+      "claim": "ミッションで木と祠を描きP09と二匹を比較",
+      "sourceId": "source-niihama-kojoro-2",
+      "locator": "一宮神社 L41,52",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P08-018"
+    },
+    {
+      "number": "P09",
+      "claim": "大喜味神社の喜左衛門狸",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "喜左衛門狸 L148",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-001"
+    },
+    {
+      "number": "P09",
+      "claim": "相手は屋島の禿狸",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "喜左衛門狸 L148",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-002"
+    },
+    {
+      "number": "P09",
+      "claim": "新居浜の小女郎狸も列記",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "喜左衛門狸 L148",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-003"
+    },
+    {
+      "number": "P09",
+      "claim": "小女郎と喜左衛門は別の狸",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "喜左衛門狸 L148",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-004"
+    },
+    {
+      "number": "P09",
+      "claim": "二匹が化けくらべ",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L153–155",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-005"
+    },
+    {
+      "number": "P09",
+      "claim": "禿狸が自分の毛を吹く",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L153–155",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-006"
+    },
+    {
+      "number": "P09",
+      "claim": "大勢の武者の合戦が現れる",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L153–155",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-007"
+    },
+    {
+      "number": "P09",
+      "claim": "次は喜左衛門の番",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L153–155",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-008"
+    },
+    {
+      "number": "P09",
+      "claim": "行列を見せる日を約束",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L153–155",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-009"
+    },
+    {
+      "number": "P09",
+      "claim": "約束の日に紀州の殿様の行列が来た",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L155–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-010"
+    },
+    {
+      "number": "P09",
+      "claim": "大勢の家来も同行",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L155–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-011"
+    },
+    {
+      "number": "P09",
+      "claim": "禿狸は喜左衛門が化けたと思った",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L155–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-012"
+    },
+    {
+      "number": "P09",
+      "claim": "籠に近づき変化をほめた",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L155–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-013"
+    },
+    {
+      "number": "P09",
+      "claim": "実際は本物の大名行列",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L155–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-014"
+    },
+    {
+      "number": "P09",
+      "claim": "クイズ正答は本物の行列を利用したこと",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L155–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P09-015"
+    },
+    {
+      "number": "P09",
+      "claim": "禿狸は屋島に逃げ帰った",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L158–159",
+      "status": "supported",
+      "note": "西条市版に限定。久保2018 p.364⑤では無礼討ち。",
+      "id": "P09-016"
+    },
+    {
+      "number": "P09",
+      "claim": "紀州公の本物の行列を利用した話型がある",
+      "sourceId": "source-saijo-kizaemon-kubo2018",
+      "locator": "久保2018 第2節第2項⑤ p.364 L322",
+      "status": "supported",
+      "note": "市版と結末が異なる。行列のモチーフだけを比較する。",
+      "id": "P09-017"
+    },
+    {
+      "number": "P09",
+      "claim": "化けると思えば本物も化け物に見える",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L148,155–158",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P09-018"
+    },
+    {
+      "number": "P09",
+      "claim": "ミッションでP08と策略を比較",
+      "sourceId": "source-saijo-kizaemon-2",
+      "locator": "L148,155–158",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P09-019"
+    },
+    {
+      "number": "P10",
+      "claim": "丹原が舞台",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "生木のお地蔵さん L150–151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-001"
+    },
+    {
+      "number": "P10",
+      "claim": "弘法大師が木に地蔵を彫る",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "生木のお地蔵さん L150–151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-002"
+    },
+    {
+      "number": "P10",
+      "claim": "一晩で彫る計画",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "生木のお地蔵さん L150–151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-003"
+    },
+    {
+      "number": "P10",
+      "claim": "経を唱えながら彫る",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "生木のお地蔵さん L150–151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-004"
+    },
+    {
+      "number": "P10",
+      "claim": "右耳だけが残る",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "生木のお地蔵さん L150–151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-005"
+    },
+    {
+      "number": "P10",
+      "claim": "鶏の鳴き声がする",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "生木のお地蔵さん L150–151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-006"
+    },
+    {
+      "number": "P10",
+      "claim": "天邪鬼は人に逆らい邪魔をする",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "生木のお地蔵さん L150–151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-007"
+    },
+    {
+      "number": "P10",
+      "claim": "天邪鬼の鳴きまねだった",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "生木のお地蔵さん L150–151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-008"
+    },
+    {
+      "number": "P10",
+      "claim": "大師が彫る手を止めた",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "L151–152",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-009"
+    },
+    {
+      "number": "P10",
+      "claim": "右耳らしい跡が残る",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "L151–152",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-010"
+    },
+    {
+      "number": "P10",
+      "claim": "耳たぶがない",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "L151–152",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-011"
+    },
+    {
+      "number": "P10",
+      "claim": "耳の病に願を掛けたという",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "L151–152",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-012"
+    },
+    {
+      "number": "P10",
+      "claim": "クイズ正答は天邪鬼の鶏の声",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "L151–152",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P10-013"
+    },
+    {
+      "number": "P10",
+      "claim": "正善寺の本尊が生木地蔵",
+      "sourceId": "source-saijo-ikigi-2",
+      "locator": "PDF5頁（印刷80頁）第10項第2段落",
+      "status": "supported",
+      "note": "画像で確認。医療効果の証拠にはしない。",
+      "id": "P10-014"
+    },
+    {
+      "number": "P10",
+      "claim": "耳の病に関連する信仰",
+      "sourceId": "source-saijo-ikigi-2",
+      "locator": "PDF5頁（印刷80頁）第10項第2段落",
+      "status": "supported",
+      "note": "画像で確認。医療効果の証拠にはしない。",
+      "id": "P10-015"
+    },
+    {
+      "number": "P10",
+      "claim": "耳の形と聞いた声を結ぶ解釈",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "題名・L151–152",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P10-016"
+    },
+    {
+      "number": "P10",
+      "claim": "耳と声で中断理由を話す課題",
+      "sourceId": "source-saijo-ikigi-1",
+      "locator": "題名・L151–152",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P10-017"
+    },
+    {
+      "number": "P11",
+      "claim": "ヤゲ谷の伝説",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "ヤゲ谷の化猫退治 題・L150",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-001"
+    },
+    {
+      "number": "P11",
+      "claim": "峯から千原への道",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "ヤゲ谷の化猫退治 題・L150",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-002"
+    },
+    {
+      "number": "P11",
+      "claim": "化け猫が出る",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "ヤゲ谷の化猫退治 題・L150",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-003"
+    },
+    {
+      "number": "P11",
+      "claim": "与茂之丞の読みはよものじょう",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "ヤゲ谷の化猫退治 題・L150",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-004"
+    },
+    {
+      "number": "P11",
+      "claim": "祭りの日の出来事",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-005"
+    },
+    {
+      "number": "P11",
+      "claim": "与茂之丞が山に隠れた",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-006"
+    },
+    {
+      "number": "P11",
+      "claim": "大きな三毛猫が現れた",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-007"
+    },
+    {
+      "number": "P11",
+      "claim": "何度も鉄砲を撃った",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-008"
+    },
+    {
+      "number": "P11",
+      "claim": "金属音を思わせる音で弾がはね返る",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-009"
+    },
+    {
+      "number": "P11",
+      "claim": "特別な弾で仕留めた",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-010"
+    },
+    {
+      "number": "P11",
+      "claim": "自宅の飼い猫だった",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-011"
+    },
+    {
+      "number": "P11",
+      "claim": "年老いた三毛だった",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-012"
+    },
+    {
+      "number": "P11",
+      "claim": "鉄の茶釜のふたで弾を受けた",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-013"
+    },
+    {
+      "number": "P11",
+      "claim": "クイズの道具は鉄の茶釜のふた",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-014"
+    },
+    {
+      "number": "P11",
+      "claim": "聞いた人々が茶釜のふたを木製に替えたという",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L152",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P11-015"
+    },
+    {
+      "number": "P11",
+      "claim": "茶釜は湯を沸かす道具という語釈",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151–152",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P11-016"
+    },
+    {
+      "number": "P11",
+      "claim": "山道から家庭の道具へ広がる読み",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151–152",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P11-017"
+    },
+    {
+      "number": "P11",
+      "claim": "ミッションで昔の道具の用法と役割を比較",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "L151–152",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P11-018"
+    },
+    {
+      "number": "P11",
+      "claim": "峯から千原の道が西条の舞台",
+      "sourceId": "source-saijo-yagedani-1",
+      "locator": "市民話掲載ページの舞台及び一覧 L155",
+      "status": "supported",
+      "note": "市域の補強。西条市の民話とゆかりの地名 https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html",
+      "id": "P11-019"
+    },
+    {
+      "number": "P12",
+      "claim": "桑村の畑が荒らされた",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "手綱を付けられた絵馬 L148–149",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-001"
+    },
+    {
+      "number": "P12",
+      "claim": "秋の収穫期に繰り返す",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "手綱を付けられた絵馬 L148–149",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-002"
+    },
+    {
+      "number": "P12",
+      "claim": "朝にお宮へ行った人が気づいた",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "手綱を付けられた絵馬 L148–149",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-003"
+    },
+    {
+      "number": "P12",
+      "claim": "見上げた絵馬の馬が荒い息をしていた",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "手綱を付けられた絵馬 L148–149",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-004"
+    },
+    {
+      "number": "P12",
+      "claim": "絵の馬が外に出る",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L150–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-005"
+    },
+    {
+      "number": "P12",
+      "claim": "畑を荒らしたのは絵の馬",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L150–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-006"
+    },
+    {
+      "number": "P12",
+      "claim": "村人たちが外に出さない手段を考えた",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L150–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-007"
+    },
+    {
+      "number": "P12",
+      "claim": "手綱を墨で描き足した",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L150–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-008"
+    },
+    {
+      "number": "P12",
+      "claim": "その後は畑の被害が止んだ",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L150–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-009"
+    },
+    {
+      "number": "P12",
+      "claim": "クイズ正答は描いた手綱",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L150–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-010"
+    },
+    {
+      "number": "P12",
+      "claim": "語り手が結末で絵を見るよう促す",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L154",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-011"
+    },
+    {
+      "number": "P12",
+      "claim": "馬が手綱をちぎりそうな描写",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L154",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-012"
+    },
+    {
+      "number": "P12",
+      "claim": "手綱は馬を操るひもという語釈",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L153–154",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P12-013"
+    },
+    {
+      "number": "P12",
+      "claim": "架空の絵馬のつり紐と手綱を描き分ける課題",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L153–154",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P12-014"
+    },
+    {
+      "number": "P12",
+      "claim": "額の中に描かれた馬",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "L151",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P12-015"
+    },
+    {
+      "number": "P12",
+      "claim": "桑村が西条の舞台",
+      "sourceId": "source-saijo-ema-1",
+      "locator": "市民話掲載ページの舞台及び一覧 L153",
+      "status": "supported",
+      "note": "市域の補強。西条市の民話とゆかりの地名 https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html",
+      "id": "P12-016"
+    },
+    {
+      "number": "P13",
+      "claim": "国安のひょうたん池",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "ひょうたん池の伝説 L148–149",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-001"
+    },
+    {
+      "number": "P13",
+      "claim": "池の主は大蛙",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "ひょうたん池の伝説 L148–149",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-002"
+    },
+    {
+      "number": "P13",
+      "claim": "池に橋がある",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "ひょうたん池の伝説 L148–149",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-003"
+    },
+    {
+      "number": "P13",
+      "claim": "娘を嫁に要求",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-004"
+    },
+    {
+      "number": "P13",
+      "claim": "従わなければ水を止めるという脅し",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-005"
+    },
+    {
+      "number": "P13",
+      "claim": "実際に水が止まる",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-006"
+    },
+    {
+      "number": "P13",
+      "claim": "稲の栽培に必要な水がない",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-007"
+    },
+    {
+      "number": "P13",
+      "claim": "娘は村人のために従った",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-008"
+    },
+    {
+      "number": "P13",
+      "claim": "白い着物を着た",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-009"
+    },
+    {
+      "number": "P13",
+      "claim": "橋の上に座った",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-010"
+    },
+    {
+      "number": "P13",
+      "claim": "目印にろうそくを立てた",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-011"
+    },
+    {
+      "number": "P13",
+      "claim": "恐怖で気絶",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-012"
+    },
+    {
+      "number": "P13",
+      "claim": "髪が火に触れ焼ける",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-013"
+    },
+    {
+      "number": "P13",
+      "claim": "クイズ正答は稲を育てる水",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-014"
+    },
+    {
+      "number": "P13",
+      "claim": "森から大蛇が来る",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L154–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-015"
+    },
+    {
+      "number": "P13",
+      "claim": "焼けた髪のにおいを追う",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L154–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-016"
+    },
+    {
+      "number": "P13",
+      "claim": "橋の反対側から大蛇が来た",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L154–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-017"
+    },
+    {
+      "number": "P13",
+      "claim": "大蛙と大蛇が争った",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L154–157",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-018"
+    },
+    {
+      "number": "P13",
+      "claim": "夜明けに二匹が池で死んでいた",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L158–159",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-019"
+    },
+    {
+      "number": "P13",
+      "claim": "娘も橋の上で死亡",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L158–159",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-020"
+    },
+    {
+      "number": "P13",
+      "claim": "村人は橋の両側に塚を作る",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L158–159",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-021"
+    },
+    {
+      "number": "P13",
+      "claim": "二匹を供養した",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L158–159",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-022"
+    },
+    {
+      "number": "P13",
+      "claim": "水は元のように流れた",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L158–159",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-023"
+    },
+    {
+      "number": "P13",
+      "claim": "村の墓地の入口に小さな墓",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L158–159",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-024"
+    },
+    {
+      "number": "P13",
+      "claim": "娘の墓と伝えられる",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L158–159",
+      "status": "supported",
+      "note": "掲載本文に対応。伝承としての照合。",
+      "id": "P13-025"
+    },
+    {
+      "number": "P13",
+      "claim": "水を握る大蛙という導入",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P13-026"
+    },
+    {
+      "number": "P13",
+      "claim": "理科・社会から田の水の意味を考える課題",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "L151–153",
+      "status": "editorial",
+      "note": "編集上の問い・解釈・語釈。伝承事実に加算しない。",
+      "id": "P13-027"
+    },
+    {
+      "number": "P13",
+      "claim": "国安が西条の舞台",
+      "sourceId": "source-saijo-hyotan-1",
+      "locator": "市民話掲載ページの舞台及び一覧 L154",
+      "status": "supported",
+      "note": "市域の補強。西条市の民話とゆかりの地名 https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/minnwa-index.html",
+      "id": "P13-028"
+    },
+    {
+      "number": "P14",
+      "claim": "赤蔵ヶ池は久万高原町の山中にある",
+      "sourceId": "source-kumakogen-nue-reading-rc28",
+      "locator": "赤蔵ヶ池について L31,40,43",
+      "status": "supported",
+      "note": "",
+      "id": "P14-001"
+    },
+    {
+      "number": "P14",
+      "claim": "池の伝説の鵺の読みはぬえ",
+      "sourceId": "source-kumakogen-nue-reading-rc28",
+      "locator": "赤蔵ヶ池について L31,40,43",
+      "status": "supported",
+      "note": "",
+      "id": "P14-002"
+    },
+    {
+      "number": "P14",
+      "claim": "池は湧水でできた",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-003"
+    },
+    {
+      "number": "P14",
+      "claim": "農業用水として利用",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-004"
+    },
+    {
+      "number": "P14",
+      "claim": "鵺のすみかは赤蔵ヶ池（クイズ正答）",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-005"
+    },
+    {
+      "number": "P14",
+      "claim": "顔は猿",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-006"
+    },
+    {
+      "number": "P14",
+      "claim": "体は狸",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-007"
+    },
+    {
+      "number": "P14",
+      "claim": "手足は虎",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-008"
+    },
+    {
+      "number": "P14",
+      "claim": "尾は蛇",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-009"
+    },
+    {
+      "number": "P14",
+      "claim": "鵺の移動は毎晩",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-010"
+    },
+    {
+      "number": "P14",
+      "claim": "雲に乗って京都へ行く",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-011"
+    },
+    {
+      "number": "P14",
+      "claim": "天皇を悩ませる",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-012"
+    },
+    {
+      "number": "P14",
+      "claim": "源頼政が退治する",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-013"
+    },
+    {
+      "number": "P14",
+      "claim": "用いた矢は竹製",
+      "sourceId": "source-kumakogen-nue-1",
+      "locator": "赤蔵ヶ池・概要 L47–48",
+      "status": "supported",
+      "note": "この地域の伝説と観光サイトによる解説。矢の材は矢竹。",
+      "id": "P14-014"
+    },
+    {
+      "number": "P14",
+      "claim": "都の話を山の池から読み直す視点",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P14-015"
+    },
+    {
+      "number": "P14",
+      "claim": "四種の特徴を図にし全国版と比較する課題",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P14-016"
+    },
+    {
+      "number": "P15",
+      "claim": "大森彦七は伊予の武将",
+      "sourceId": "source-tobe-omori-oni-1",
+      "locator": "三 大森彦七 L19",
+      "status": "supported",
+      "note": "歴史と作品内容を分離。楠は県史の表記。",
+      "id": "P15-001"
+    },
+    {
+      "number": "P15",
+      "claim": "楠正成の軍と戦った",
+      "sourceId": "source-tobe-omori-oni-1",
+      "locator": "三 大森彦七 L19",
+      "status": "supported",
+      "note": "歴史と作品内容を分離。楠は県史の表記。",
+      "id": "P15-002"
+    },
+    {
+      "number": "P15",
+      "claim": "太平記巻23で鬼となった正成が彦七を苦しめる",
+      "sourceId": "source-tobe-omori-oni-1",
+      "locator": "三 大森彦七 L19",
+      "status": "supported",
+      "note": "歴史と作品内容を分離。楠は県史の表記。",
+      "id": "P15-003"
+    },
+    {
+      "number": "P15",
+      "claim": "大森彦七はおおもりひこしちと読む",
+      "sourceId": "source-tobe-omori-oni-1",
+      "locator": "三 大森彦七 L19・補助辞書見出し",
+      "status": "supported",
+      "note": "読みの補助 https://kotobank.jp/word/%E5%A4%A7%E6%A3%AE%E5%BD%A6%E4%B8%83-450987",
+      "id": "P15-004"
+    },
+    {
+      "number": "P15",
+      "claim": "楠正成はくすのきまさしげと読む",
+      "sourceId": "source-tobe-omori-oni-1",
+      "locator": "三 大森彦七 L19・補助辞書見出し",
+      "status": "supported",
+      "note": "読みの補助 https://kotobank.jp/word/%E6%A5%A0%E6%9C%A8%E6%AD%A3%E6%88%90-55359 楠木表記",
+      "id": "P15-005"
+    },
+    {
+      "number": "P15",
+      "claim": "彦七が道で女性に出会う",
+      "sourceId": "source-omori-taiheiki-wikisource",
+      "locator": "巻第二十三 203 大森彦七事 L101",
+      "status": "supported",
+      "note": "公開翻刻に照合。底本の画像照合はしていない。",
+      "id": "P15-006"
+    },
+    {
+      "number": "P15",
+      "claim": "歩きにくそうな女性を背負う",
+      "sourceId": "source-omori-taiheiki-wikisource",
+      "locator": "巻第二十三 203 大森彦七事 L101",
+      "status": "supported",
+      "note": "公開翻刻に照合。底本の画像照合はしていない。",
+      "id": "P15-007"
+    },
+    {
+      "number": "P15",
+      "claim": "背負った女性が鬼になる",
+      "sourceId": "source-omori-taiheiki-wikisource",
+      "locator": "巻第二十三 203 大森彦七事 L101",
+      "status": "supported",
+      "note": "公開翻刻に照合。底本の画像照合はしていない。",
+      "id": "P15-008"
+    },
+    {
+      "number": "P15",
+      "claim": "太平記の鬼女伝説をもとにした能が大森彦七",
+      "sourceId": "source-tobe-omori-oni-1",
+      "locator": "三 大森彦七・謡曲 L21",
+      "status": "supported",
+      "note": "刀の結末は能に限定。",
+      "id": "P15-009"
+    },
+    {
+      "number": "P15",
+      "claim": "初めは女として登場",
+      "sourceId": "source-tobe-omori-oni-1",
+      "locator": "三 大森彦七・謡曲 L21",
+      "status": "supported",
+      "note": "刀の結末は能に限定。",
+      "id": "P15-010"
+    },
+    {
+      "number": "P15",
+      "claim": "後に正成の霊鬼が現れる",
+      "sourceId": "source-tobe-omori-oni-1",
+      "locator": "三 大森彦七・謡曲 L21",
+      "status": "supported",
+      "note": "刀の結末は能に限定。",
+      "id": "P15-011"
+    },
+    {
+      "number": "P15",
+      "claim": "名刀の力で霊鬼が退散（クイズ正答）",
+      "sourceId": "source-tobe-omori-oni-1",
+      "locator": "三 大森彦七・謡曲 L21",
+      "status": "supported",
+      "note": "刀の結末は能に限定。",
+      "id": "P15-012"
+    },
+    {
+      "number": "P15",
+      "claim": "魔住ヶ窪は砥部町重光にある",
+      "sourceId": "source-tobe-omori-oni-town-rc28",
+      "locator": "陶街道五十三次 四 L125,129",
+      "status": "supported",
+      "note": "物語の実際の発生場所とは認定しない。",
+      "id": "P15-013"
+    },
+    {
+      "number": "P15",
+      "claim": "読みはますみがくぼ",
+      "sourceId": "source-tobe-omori-oni-town-rc28",
+      "locator": "陶街道五十三次 四 L125,129",
+      "status": "supported",
+      "note": "物語の実際の発生場所とは認定しない。",
+      "id": "P15-014"
+    },
+    {
+      "number": "P15",
+      "claim": "町が彦七の伝説地として紹介",
+      "sourceId": "source-tobe-omori-oni-town-rc28",
+      "locator": "陶街道五十三次 四 L125,129",
+      "status": "supported",
+      "note": "物語の実際の発生場所とは認定しない。",
+      "id": "P15-015"
+    },
+    {
+      "number": "P15",
+      "claim": "土地と舞台を二つの入口と見る",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P15-016"
+    },
+    {
+      "number": "P15",
+      "claim": "武将・軍記・伝説地の三欄で比較する課題",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P15-017"
+    },
+    {
+      "number": "P16",
+      "claim": "春賀に祖母井城があった",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 大洲市春賀",
+      "status": "supported",
+      "note": "現在も続く慣行かは未確認。",
+      "id": "P16-001"
+    },
+    {
+      "number": "P16",
+      "claim": "城主と愛馬が戦死と伝承",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 大洲市春賀",
+      "status": "supported",
+      "note": "現在も続く慣行かは未確認。",
+      "id": "P16-002"
+    },
+    {
+      "number": "P16",
+      "claim": "以後旧暦七月七日の早朝に馬が走る",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 大洲市春賀",
+      "status": "supported",
+      "note": "現在も続く慣行かは未確認。",
+      "id": "P16-003"
+    },
+    {
+      "number": "P16",
+      "claim": "走るのは首なし馬",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 大洲市春賀",
+      "status": "supported",
+      "note": "現在も続く慣行かは未確認。",
+      "id": "P16-004"
+    },
+    {
+      "number": "P16",
+      "claim": "出発地は和田",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 大洲市春賀",
+      "status": "supported",
+      "note": "現在も続く慣行かは未確認。",
+      "id": "P16-005"
+    },
+    {
+      "number": "P16",
+      "claim": "行き先は春賀の東門寺（クイズ正答）",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 大洲市春賀",
+      "status": "supported",
+      "note": "現在も続く慣行かは未確認。",
+      "id": "P16-006"
+    },
+    {
+      "number": "P16",
+      "claim": "本堂の扉をわずかに開ける",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 大洲市春賀",
+      "status": "supported",
+      "note": "現在も続く慣行かは未確認。",
+      "id": "P16-007"
+    },
+    {
+      "number": "P16",
+      "claim": "前の晩から開けておく",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 大洲市春賀",
+      "status": "supported",
+      "note": "現在も続く慣行かは未確認。",
+      "id": "P16-008"
+    },
+    {
+      "number": "P16",
+      "claim": "北梅本にも首なし馬の話",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 松山市北梅本",
+      "status": "supported",
+      "note": "有田児山城と津吉の城の台。",
+      "id": "P16-009"
+    },
+    {
+      "number": "P16",
+      "claim": "敗れた城側の人々が霊となって乗る",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 松山市北梅本",
+      "status": "supported",
+      "note": "有田児山城と津吉の城の台。",
+      "id": "P16-010"
+    },
+    {
+      "number": "P16",
+      "claim": "通路は二城間の道",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 松山市北梅本",
+      "status": "supported",
+      "note": "有田児山城と津吉の城の台。",
+      "id": "P16-011"
+    },
+    {
+      "number": "P16",
+      "claim": "祖母井城から延尾城へ走る異説",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 末尾の異説",
+      "status": "supported",
+      "note": "異説の出現日は毎月一、十五、二十八日。",
+      "id": "P16-012"
+    },
+    {
+      "number": "P16",
+      "claim": "寺へ行く話とは日が異なり、毎月一、十五、二十八日",
+      "sourceId": "source-ehime-headless-horse-1",
+      "locator": "首なし馬 L72 末尾の異説",
+      "status": "supported",
+      "note": "異説の出現日は毎月一、十五、二十八日。",
+      "id": "P16-013"
+    },
+    {
+      "number": "P16",
+      "claim": "馬を待つ場所という読者視点",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P16-014"
+    },
+    {
+      "number": "P16",
+      "claim": "松山と大洲を登場者や場所で比較する課題",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P16-015"
+    },
+    {
+      "number": "P17",
+      "claim": "旧野村町は現西予市域",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L27",
+      "status": "supported",
+      "note": "西予市 https://www.city.seiyo.ehime.jp/shisei/gaiyo/19482.html 。県史は冨。現行の富野川表記は国土交通省 https://www1.river.go.jp/cgi-bin/SiteInfoDetail.exe?ID=108021288807002 所在地欄。観測所を伝承地にしない。",
+      "id": "P17-001"
+    },
+    {
+      "number": "P17",
+      "claim": "県史は冨野川、現在の住所表記は西予市野村町富野川",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L27",
+      "status": "supported",
+      "note": "西予市 https://www.city.seiyo.ehime.jp/shisei/gaiyo/19482.html 。県史は冨。現行の富野川表記は国土交通省 https://www1.river.go.jp/cgi-bin/SiteInfoDetail.exe?ID=108021288807002 所在地欄。観測所を伝承地にしない。",
+      "id": "P17-002"
+    },
+    {
+      "number": "P17",
+      "claim": "夜、徳善院が駄場川の飛び石を渡ろうとする",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L27 駄場川",
+      "status": "supported",
+      "note": "重さの比喩を石への変化とはしない。",
+      "id": "P17-003"
+    },
+    {
+      "number": "P17",
+      "claim": "女は洗濯中",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L27 駄場川",
+      "status": "supported",
+      "note": "重さの比喩を石への変化とはしない。",
+      "id": "P17-004"
+    },
+    {
+      "number": "P17",
+      "claim": "短い間赤子を預けられる（クイズ前半）",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L27 駄場川",
+      "status": "supported",
+      "note": "重さの比喩を石への変化とはしない。",
+      "id": "P17-005"
+    },
+    {
+      "number": "P17",
+      "claim": "抱いた赤子は石のように重い",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L27 駄場川",
+      "status": "supported",
+      "note": "重さの比喩を石への変化とはしない。",
+      "id": "P17-006"
+    },
+    {
+      "number": "P17",
+      "claim": "洗濯後に礼として力を得る",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L27 駄場川",
+      "status": "supported",
+      "note": "重さの比喩を石への変化とはしない。",
+      "id": "P17-007"
+    },
+    {
+      "number": "P17",
+      "claim": "松や竹を握り砕くほどの力",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L27 駄場川",
+      "status": "supported",
+      "note": "重さの比喩を石への変化とはしない。",
+      "id": "P17-008"
+    },
+    {
+      "number": "P17",
+      "claim": "旧城辺町桜岡は現在の愛南町域",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L30 城辺町桜岡",
+      "status": "supported",
+      "note": "町の合併は愛南町の紹介 L183 https://www.town.ainan.ehime.jp/kurashi/chosei/gaiyo/shokai/ 。桜岡は県史の表記。",
+      "id": "P17-009"
+    },
+    {
+      "number": "P17",
+      "claim": "桜岡にもヌレオナゴが出る",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L30 後半",
+      "status": "supported",
+      "note": "同じ段落の御荘町の飛脚とは区別。",
+      "id": "P17-010"
+    },
+    {
+      "number": "P17",
+      "claim": "夜道で青年が笑い返す",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L30 後半",
+      "status": "supported",
+      "note": "同じ段落の御荘町の飛脚とは区別。",
+      "id": "P17-011"
+    },
+    {
+      "number": "P17",
+      "claim": "襲われ追われる（クイズ後半）",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L30 後半",
+      "status": "supported",
+      "note": "同じ段落の御荘町の飛脚とは区別。",
+      "id": "P17-012"
+    },
+    {
+      "number": "P17",
+      "claim": "自宅へ逃げる",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L30 後半",
+      "status": "supported",
+      "note": "同じ段落の御荘町の飛脚とは区別。",
+      "id": "P17-013"
+    },
+    {
+      "number": "P17",
+      "claim": "板戸を閉めて難を逃れる",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L30 後半",
+      "status": "supported",
+      "note": "同じ段落の御荘町の飛脚とは区別。",
+      "id": "P17-014"
+    },
+    {
+      "number": "P17",
+      "claim": "吉田町白浦峠のウブメにも赤子を抱かせる話がある",
+      "sourceId": "source-ehime-nureonago-1",
+      "locator": "ヌレオナゴ L27 冒頭",
+      "status": "supported",
+      "note": "",
+      "id": "P17-015"
+    },
+    {
+      "number": "P17",
+      "claim": "名前と行動を比較軸とする",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P17-016"
+    },
+    {
+      "number": "P17",
+      "claim": "二地域のカードを作る課題",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P17-017"
+    },
+    {
+      "number": "P19",
+      "claim": "旧内海村の油袋と平碆は現在の愛南町域",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53・地名補助",
+      "status": "supported",
+      "note": "日本郵便の変更案内 https://www.post.japanpost.jp/cgi-zip/zipcode.php?city=1385011&cmp=1&pref=38",
+      "id": "P19-001"
+    },
+    {
+      "number": "P19",
+      "claim": "平碆はひらばえと読む",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53・由良半島の概要 L19",
+      "status": "supported",
+      "note": "地名と暮らしの補助 https://www.i-manabi.jp/system/regionals/regionals/ecode%3A1/71/view/4117 。油袋の読みはゆたい。",
+      "id": "P19-002"
+    },
+    {
+      "number": "P19",
+      "claim": "油袋はゆたいと読む",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53・由良半島の概要 L19",
+      "status": "supported",
+      "note": "地名と暮らしの補助 https://www.i-manabi.jp/system/regionals/regionals/ecode%3A1/71/view/4117 。油袋の読みはゆたい。",
+      "id": "P19-003"
+    },
+    {
+      "number": "P19",
+      "claim": "夜の山道で歩けなくなる怪異をノツゴに憑かれたという",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 冒頭と油袋",
+      "status": "supported",
+      "note": "冒頭は山道の一般説明。油袋では草鞋の乳を切る方法も併記。",
+      "id": "P19-004"
+    },
+    {
+      "number": "P19",
+      "claim": "油袋では草履を求めて追いかける",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 冒頭と油袋",
+      "status": "supported",
+      "note": "冒頭は山道の一般説明。油袋では草鞋の乳を切る方法も併記。",
+      "id": "P19-005"
+    },
+    {
+      "number": "P19",
+      "claim": "足が重く歩けなくなる（クイズ前半）",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 冒頭と油袋",
+      "status": "supported",
+      "note": "冒頭は山道の一般説明。油袋では草鞋の乳を切る方法も併記。",
+      "id": "P19-006"
+    },
+    {
+      "number": "P19",
+      "claim": "鼻緒を切ると足が動く",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 冒頭と油袋",
+      "status": "supported",
+      "note": "冒頭は山道の一般説明。油袋では草鞋の乳を切る方法も併記。",
+      "id": "P19-007"
+    },
+    {
+      "number": "P19",
+      "claim": "頭がぼんやりする",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 平碆",
+      "status": "supported",
+      "note": "県史は艪・漁師・船と記す。",
+      "id": "P19-008"
+    },
+    {
+      "number": "P19",
+      "claim": "手足がしびれる",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 平碆",
+      "status": "supported",
+      "note": "県史は艪・漁師・船と記す。",
+      "id": "P19-009"
+    },
+    {
+      "number": "P19",
+      "claim": "舟をこげない（クイズ後半）",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 平碆",
+      "status": "supported",
+      "note": "県史は艪・漁師・船と記す。",
+      "id": "P19-010"
+    },
+    {
+      "number": "P19",
+      "claim": "漁師は煎った豆を舟に用意",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 平碆",
+      "status": "supported",
+      "note": "県史は艪・漁師・船と記す。",
+      "id": "P19-011"
+    },
+    {
+      "number": "P19",
+      "claim": "豆をまくまじない",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 平碆",
+      "status": "supported",
+      "note": "県史は艪・漁師・船と記す。",
+      "id": "P19-012"
+    },
+    {
+      "number": "P19",
+      "claim": "豆を煎るのは年の最後の晩",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 と大年の辞書見出し",
+      "status": "supported",
+      "note": "大年の語義補助 https://kotobank.jp/word/%E5%A4%A7%E5%B9%B4-450352",
+      "id": "P19-013"
+    },
+    {
+      "number": "P19",
+      "claim": "鼻緒は足指ではさむひも",
+      "sourceId": "source-ainan-notsugo-1",
+      "locator": "ノツゴ L53 と鼻緒の辞書見出し",
+      "status": "supported",
+      "note": "語義補助 https://kotobank.jp/word/%E9%BC%BB%E7%B7%92-115600",
+      "id": "P19-014"
+    },
+    {
+      "number": "P19",
+      "claim": "備える品から暮らしを読む",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P19-015"
+    },
+    {
+      "number": "P19",
+      "claim": "山道と舟を絵にして比較する課題",
+      "sourceId": null,
+      "locator": "学習・編集",
+      "status": "editorial",
+      "note": "本文で別途照合した内容をもとに構成。誤答肢は伝承の記述に含めない。",
+      "id": "P19-016"
+    }
+  ]
+}

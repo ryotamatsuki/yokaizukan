@@ -1,0 +1,1509 @@
+{
+  "approved": 0,
+  "method": "JSON UTF-8、キー昇順・空白なしのSHA256。旧bodyをstoryとbackground、画像説明をcaptionとaltに分割。researchを追加。画像はファイルSHA256文字列のJSONをハッシュ。",
+  "assessment": {
+    "generated": "生成画像。参照画像指定なし。サービス契約の主体、第三者類似性と配信用途の独立判断を保留。https://openai.com/policies/services-agreement/",
+    "description": "絵と本文の対応を確認。創作部分を注記。画像と一括して再審査。",
+    "metadata": "地名・名称・書誌・URL・確認位置。原資料画像やページ本文を埋め込まない。外部リンク条件は要確認。",
+    "retelling": "出典の表現を転載せず再構成。特に西条市・新居浜市の現代民話は類似性・翻案性の追加確認が必要。https://www.i-manabi.jp/ の無許可転載禁止に留意。",
+    "labelOrTask": "名称と自作設問。解答と語りの対応を確認。資料の題名・固有名称を含むため個別の公開判断は保留。"
+  },
+  "elements": [
+    {
+      "id": "P01-title",
+      "previous": "P01-title",
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "27bb017a25c9604260f5dbc699b172fb0e66240e7c820b22d4782783d74af9a1",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P01-body",
+      "previous": "P01-body",
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "9d607d0c6c49ab11ce4005667bf4352dff3b9a99cf54d540102674c73da558bb",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P01-lead",
+      "previous": "P01-lead",
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "9fa692583778a420bd8030f8268f8236842e1c5a6a9eb1cebb45e5c976bfd763",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P01-quiz",
+      "previous": "P01-quiz",
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "df92b37b9bf5166bcc933b2fd72366ef050411022e839045ebac7eceba482900",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P01-mission",
+      "previous": "P01-mission",
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "b6b886af584310a58d2712d3c7c49e72d20a46e7057f4c4bbb4d53a288968c3f",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P01-location",
+      "previous": "P01-location",
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "3834ae3f0dbbcbc2d36cc536f119f7008b411b3e87529ed6a6843d22e5af3c2c",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P01-image",
+      "previous": "P01-image",
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "aaaa9767c650d304a5ffa918a53e18bd5b187973bfe0889b679cfe7d86f453ee",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P01-image-caption",
+      "previous": "P01-image-caption",
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "2408924a454515fe674f9b3e050ef09c38391f57a74b33ec126a5c00f303fa83",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P01-background",
+      "previous": null,
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "a47ff45dcf19ddab136583f551c5d9fa02bab00cda44ec0d3c4d7b46db1c12ae",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P01-alt",
+      "previous": null,
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "5a7d871d39958412526f00a8dbfd4a417fdfa8ae123cbd929c6a7f5365f2a12e",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P01-research",
+      "previous": null,
+      "articleHash": "597093f6721ba61af1dc8dc9280b47ecade1fcf449d369d51dd3298b5b28a3d2",
+      "valueHash": "af0bae3e98957c827ab656302410932fc2ac1c9dafa5bcfb2ceb680080a23d50",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P02-title",
+      "previous": "P02-title",
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "9d8ee2d75fd0091f6534be69630ad9c0e474836d0751afc0845ac070cfd31f56",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P02-body",
+      "previous": "P02-body",
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "6df2e8bdb49785ee9755149e0a34bc774a4853899e4b8361bfc04bc0c75d4e41",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P02-lead",
+      "previous": "P02-lead",
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "abb34b5f3c3b831892dc1892354890e8b694f11142ed4aa6d6e94f46e9f0b195",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P02-quiz",
+      "previous": "P02-quiz",
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "3753f110e42d34a83fee8815b83df84265d72e1b157aec82b1e41967d4f7d232",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P02-mission",
+      "previous": "P02-mission",
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "34e52868bfd8da158a304e9e6a2bb72c40bb874359e4d8b87ec2a8236835d424",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P02-location",
+      "previous": "P02-location",
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "3cb65ac44bc3806244fb80ea8135a4818cb12d633249e4141f2d31032993535f",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P02-image",
+      "previous": "P02-image",
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "de64c9270d5e0146486132a41ea0e517ecfd30a4a799e2e94002553de4c134b7",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P02-image-caption",
+      "previous": "P02-image-caption",
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "63d44ea2d38b6e862d3c0e647ef6fcb6bcf71c7293d5670065f55b7bb11a342a",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P02-background",
+      "previous": null,
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "017f5d6de4e8608dd4a0d460ff1d7027a9090124dbc4f933f0bf603594fec6cc",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P02-alt",
+      "previous": null,
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "3ccf2a38d05faadbd269e5a19f52718bc3269a68ebf8bbe028b2f569bd1aaacd",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P02-research",
+      "previous": null,
+      "articleHash": "e11b4f7cfc023088b00ce9b69fcd2f0564f420dc2145eb6e19763c762a8c24ff",
+      "valueHash": "057e3edaf37d97489304e72c0e0637bd8e5d58245f530b8c0b882f429be77017",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P03-title",
+      "previous": "P03-title",
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "aeb9dd4757977cf62c9f7a12c74914e8572f7ccf8e3d4d3a4dda548c27a7918f",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P03-body",
+      "previous": "P03-body",
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "cb242a4af1638bc0e25bb69565f4819b38622d63fe41e957a299f12fdb93b979",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P03-lead",
+      "previous": "P03-lead",
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "25a5db62fcc1c1eba176e17c883bad6c9b1ca03f0f5c62ba389754817a7ae8f0",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P03-quiz",
+      "previous": "P03-quiz",
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "713889a2a0ac0f7dafef6329d36b357197ea07c97d66a6445c5f8877f85b7244",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P03-mission",
+      "previous": "P03-mission",
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "f56d67795be5e854bbd0a77dce5a0cfcc9550d7fd4ce0dd856a6ff9f5883a8b3",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P03-location",
+      "previous": "P03-location",
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "01ebb6f2804a4edd17fef3710290cbe46ae70c4187107a55b7af750467c3bc46",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P03-image",
+      "previous": "P03-image",
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "8adbd1751108d14754ddbe0c94b590c47e46efb2c4102625779cdeed0ec5bce1",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P03-image-caption",
+      "previous": "P03-image-caption",
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "bc33b9dbe8b25c825622d7836177e8025de5c4f6cc50f58f6799530cff2fe4ce",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P03-background",
+      "previous": null,
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "80fbd9e4bd9ca3d4974a3a9cf3b8c5a0b02b60129bff03d7dc3f84f5f49eb081",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P03-alt",
+      "previous": null,
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "a4558dbdd775d5bd0b92888c879b89e788a02c55ae759b13c091f9e0483c3574",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P03-research",
+      "previous": null,
+      "articleHash": "b29631945510fd48bf07565da24f2eafc40c3faebb695328a41f72cfea33f283",
+      "valueHash": "ecf9fdf3965a59ddae1b8652b63c8b827cfa932d8ea330263182e48299483e51",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P05-title",
+      "previous": "P05-title",
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "2b7b71ee95fbe74bc7c0adf1b58ed57938c0d3091f08614f5b5b060c45fd34d2",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P05-body",
+      "previous": "P05-body",
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "a3bdb5a3f9339f525fcc19c10df467eb06431c40ee48f3aea01fd4e07e9f082f",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P05-lead",
+      "previous": "P05-lead",
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "f040156d0a1b0308612cf8f549edc3c3d0be5e16a3ded23c7f1de38643ad7135",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P05-quiz",
+      "previous": "P05-quiz",
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "e7cbbdaae5068a906190207543a8b11fc987753a885ab2ab56f156a68b734d13",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P05-mission",
+      "previous": "P05-mission",
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "b7194327a9c249732f413cd8636104b4cb53d64914fb46d64d30c2db2fe2d177",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P05-location",
+      "previous": "P05-location",
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "fa06a9a1d42659515042ccf552faf30a945ae1ac5c5c2fa814544f429c2983c6",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P05-image",
+      "previous": "P05-image",
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "425fa0ec80eab905c6a9805ecb7a5b4e378614a68e86b102a070b52124dbbaf5",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P05-image-caption",
+      "previous": "P05-image-caption",
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "938fc3774f8eccab118325e006c030d3df21fcb4289e9d2a0df61646411be3e7",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P05-background",
+      "previous": null,
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "a5df5f2f91b71b3bf57c5da92bfd8c26df3492aa29e42e2a6235fd5f972d6a2c",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P05-alt",
+      "previous": null,
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "b301b27a1524e486f380ea723bc97211fe8e380d208330c36b5b064ace8dda73",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P05-research",
+      "previous": null,
+      "articleHash": "e2f6d2770aba350c29ef231ffcbe1b8abed183ab50a34b2c58b4522af784b165",
+      "valueHash": "10d7616ece755d88fad4a511c47d2826e7598e04ea52275a2ae040becbd86dd3",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P06-title",
+      "previous": "P06-title",
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "47e38c097b6ffc2e707e8ca2cd631b983cbcf7109822c010407a4c18ba9faf18",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P06-body",
+      "previous": "P06-body",
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "49faf570f62804f095c9405fcc3c4a0666672bcc49fea28c7aa6cc1cb6bc614c",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P06-lead",
+      "previous": "P06-lead",
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "b492691bb4f0485bc17025524215fc9a324b1d01121f0482972623dd35a50b1f",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P06-quiz",
+      "previous": "P06-quiz",
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "6226ec7603de1655026992b323257f894b207c0551fe8f0f1ebb3d402ecae193",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P06-mission",
+      "previous": "P06-mission",
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "c92a68ba21a48bbf79dd282d89130f28eff2e898d538012dc70d7e222082c464",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P06-location",
+      "previous": "P06-location",
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "8afcf8468e2f74a14bc1b1db484300a20f4488e61380098347499fe9dda77e3e",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P06-image",
+      "previous": "P06-image",
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "3ffb58fc53a9b3d9708803d0e3905bd7cc490d7f666dbca306fc829c6babb800",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P06-image-caption",
+      "previous": "P06-image-caption",
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "ff1ea7ae379e757b7c69bac9c595fef16dacf6b08f35f91ca27ac81edcd0bb2f",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P06-background",
+      "previous": null,
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "2e9ca9f7af4a6eba16758bfa96c56701a5436c92319e3fe9c3cb12ef1e1a2c18",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P06-alt",
+      "previous": null,
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "25379adbc11d450e1ca5a644d1b221e7340b29149251dbc915000b9f09e2655e",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P06-research",
+      "previous": null,
+      "articleHash": "0db88b9737b01523f62964de4128bc8211b3363211c2846dd423dd76a313862e",
+      "valueHash": "7853bfd7ea630734ae471392c9f68af436b3f97ced89b974152ea73419cc1db1",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P07-title",
+      "previous": "P07-title",
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "01c5438dcd6883eeebc2e68327d2600d185f6606a077fb8012a6421a39c7b73e",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P07-body",
+      "previous": "P07-body",
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "7dc43d65b73ced7bae2b2d808398d3e66f99b943ad5e8d7bcbade8e1b4f4caeb",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P07-lead",
+      "previous": "P07-lead",
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "8892c153723dbadd1133712ca601dde0fe334833c1b8c05cce370026c66796d7",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P07-quiz",
+      "previous": "P07-quiz",
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "24b59af389fc6dd7739e2f7b46477fd38e1be84d04b6e1cbcd789370c0e01f39",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P07-mission",
+      "previous": "P07-mission",
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "075fabdd296852c37feabfb981ae0deed5bb24222997e71e871d90ee5e2c99cb",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P07-location",
+      "previous": "P07-location",
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "1a67904e2ea4708e1f21f5881366b96b17d4047c8f4040e4c2c6536d3d0c5e5f",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P07-image",
+      "previous": "P07-image",
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "f35e8ea2aba871d41117595a019692ee76a7286b6ae6eab538d1fbb95860b24a",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P07-image-caption",
+      "previous": "P07-image-caption",
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "b298dae4fedb03c69ef5d87c8b8bd4cc5573df8ecd2be998f9a599eae1b118f8",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P07-background",
+      "previous": null,
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "45cf49c9321e11c3e189e0900907c81b181cc027ffb9e89eba90fdd65ee8923c",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P07-alt",
+      "previous": null,
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "047b604187a23c6d23e1379532d8eb611ea72bf5c7d8102be44043767376707e",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P07-research",
+      "previous": null,
+      "articleHash": "328a1df7d676591720ffb555a408090d22d624872d758ec418a2a569b1e6b83f",
+      "valueHash": "72e73ad9156b18ae0120338856bf5202637f9a8466f7505fa18c90d85175657d",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P08-title",
+      "previous": "P08-title",
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "4b105a5e75d72dc9ab5244af61ffcad34dcc70f2025a754d6d43852fa3c781f7",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P08-body",
+      "previous": "P08-body",
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "014803607c6091137682082bf14e3eda514a11db4705b0a874e90be31e8f6329",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P08-lead",
+      "previous": "P08-lead",
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "3aa239a3cd2ef170181bd8d579c97a9f30edaa80ed2c0d4a6a908a616d5e3617",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P08-quiz",
+      "previous": "P08-quiz",
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "33cc5b8d7b1facdd008c9759f9d90212a4c8ec25d020ad4708f524dda8f5ba90",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P08-mission",
+      "previous": "P08-mission",
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "1e250d943da10a83a71439cb5dd39cfa5716d4a2084d3b3512da20cf8a1e7db6",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P08-location",
+      "previous": "P08-location",
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "36092b70f4a9d189c9dcd4fa5c22ee2692bfbb32c735e2d9961acabe0f53f771",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P08-image",
+      "previous": "P08-image",
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "2f6b80211beb0c03c3bf4e4527e60349ea5ad534a9b27d6ceeb8888ed5155368",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P08-image-caption",
+      "previous": "P08-image-caption",
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "6ebca60f055ae1c8e378fdd4c0d1f88f04699e99b1a19d841cfb4f39a8fad689",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P08-background",
+      "previous": null,
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "a18238b0c457248ccbbb08be224005aec946ac8d182c0d884b68e52711b5c718",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P08-alt",
+      "previous": null,
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "c36ea688b8f03064ec83950a62e01a9949811e5f4c8e2a0d6be5edc4510f6961",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P08-research",
+      "previous": null,
+      "articleHash": "83050252d490d00c11be7df05819aa5e7e3c9ab414b61237bd0700d0dcbd0226",
+      "valueHash": "e3655783a854ae474a3c684dcc6fe718afd003ae19896c5b4878f266f2148334",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P09-title",
+      "previous": "P09-title",
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "501a3d13504dc53f2088cbeba03947b91c460489d72c59e1ff3cf21982bf59f9",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P09-body",
+      "previous": "P09-body",
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "cdb8a5114c6e895c9cebed9e871a6c2b814704dd6101f41ff223488944730e71",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P09-lead",
+      "previous": "P09-lead",
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "d71a08bc5ee9e73df6df6f4143534b40ec43d06ab0aaa79a815b4c2897d8bef7",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P09-quiz",
+      "previous": "P09-quiz",
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "cd48f1348971ac119f40119f1ef0eb70af497321cd62984fcbb9b29803ce2905",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P09-mission",
+      "previous": "P09-mission",
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "fbda17e7d706b6fc5c250ee35d5a8aac2d56e06ef65b31bce2b892a952c68f5d",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P09-location",
+      "previous": "P09-location",
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "a0b226bdbfaa3f4a1d67d348f9e6408a09e09eca52b6a55510b17502002249ef",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P09-image",
+      "previous": "P09-image",
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "597d7431bcbe8437a1f2612b09804a44488e0865e8e91fefde3c33223001b2f7",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P09-image-caption",
+      "previous": "P09-image-caption",
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "a6fbbabc021b40188fa2496b79cbf3be8e785ab323bcf3276264ecfaffab7347",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P09-background",
+      "previous": null,
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "e5d828e568ced5fabdd67d9381e08e9842820b62ac45951b712c32260d9d26b0",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P09-alt",
+      "previous": null,
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "d3ad7c9aa7449a8a9dd5ea59207fb9bb6df888d81d0addab635e11921ad0f148",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P09-research",
+      "previous": null,
+      "articleHash": "3e7c02b5fa3d02c8318f989822ca5adc0d11c224dec27f01fce9d1476c004eb4",
+      "valueHash": "2f6ed33c19f9d2ae29b279bb343ebf58f491bfe1af464d511fa1ccde0720f2e8",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P10-title",
+      "previous": "P10-title",
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "c8ee8ea83f4a00a7247b0f7ccd87b35a9f900e39c5d0894dd661018e685a06d8",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P10-body",
+      "previous": "P10-body",
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "d7185fc420b2547206ac4fe6315c47c9bcdef0c22633d25dc8aa878784b1358b",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P10-lead",
+      "previous": "P10-lead",
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "c7dd69f9dbd630a6962d691e8a78177be52d482486b4e91cc716f94baa731ef3",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P10-quiz",
+      "previous": "P10-quiz",
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "314c4821ed841094803a0cfc223cf759b7021a4e9ea0d5f8f1645ee81dbbb1eb",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P10-mission",
+      "previous": "P10-mission",
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "e73ab35413c21ee49c83464d32a3c2ade05034e1917f7b1c7e87b6bd9b8464ec",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P10-location",
+      "previous": "P10-location",
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "50150968dc4c4edf6132398c6cd8f4b76d3aed976710bc65c574aaf020a84b49",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P10-image",
+      "previous": "P10-image",
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "299b0d2795d8a8b2f18c233afaef8af8f276c23a295dc63dfe96dae86dcf6562",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P10-image-caption",
+      "previous": "P10-image-caption",
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "772b5f2cb27fcfa08e5680b09461068141ee9a5ba4ff50f157b8f3a4b0b5980e",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P10-background",
+      "previous": null,
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "f85d406c5a83f41d4e3a2878b07bd0c373fdf3c9214361fe3e8b424ef5a7da92",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P10-alt",
+      "previous": null,
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "d296543371875113a55b420a97d0568f3d640092d34892fec6c1308fa9d19e03",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P10-research",
+      "previous": null,
+      "articleHash": "2fcd731cde135005708857e223f0dd742a46e1ac7f9547cf832dc3c693d8363d",
+      "valueHash": "3be89bc443cca82dba3aeb8dfd2249a6383053e82220a74728c634692f8f8170",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P11-title",
+      "previous": "P11-title",
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "54fc18512164ec51d58477a1169d5716860aba003b87456aa6b366b175b132e5",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P11-body",
+      "previous": "P11-body",
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "923bdb8b7744d22ffab3af8756af33abb64ae659e34af3b636cd8bc451071c79",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P11-lead",
+      "previous": "P11-lead",
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "1d30ac2bef9159ee0e574baa2e816bbb80dc130ef2a45817a7547521050aabc5",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P11-quiz",
+      "previous": "P11-quiz",
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "aa3b59b5aedb2e1cebc9478455ce8cce8b2d77629735ac871c5b6d87bf15f581",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P11-mission",
+      "previous": "P11-mission",
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "c9094e298c0369d9c494716fe05e6ba972c01f5312181882264f4fbc9db9658c",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P11-location",
+      "previous": "P11-location",
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "572e407b6cb7fe3d91860c2bcf5a2b8e61a818351e83946106ebb05577b91ffa",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P11-image",
+      "previous": "P11-image",
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "c135a69747a97b381e31439766d39d5291cf1ddc2c568ca16338582945d5e114",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P11-image-caption",
+      "previous": "P11-image-caption",
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "4cc2f6b75dc82a2e64d50f50a42a9cb8543214e37c82fe94de34362d661bc6b3",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P11-background",
+      "previous": null,
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "c0fe469db8b5eb2369011e9abbaec7ec4bf2f041a2cb9482b30790f4793387d2",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P11-alt",
+      "previous": null,
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "82bad02611b9ac760e833f4900ebeb31d9011d8a79eae533c53c8b18167ae4bd",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P11-research",
+      "previous": null,
+      "articleHash": "72c00bd7851b3c8c905fe579518cb8939a5edc546234ce7bc01ba415fa29b65b",
+      "valueHash": "6f39aedaa63f9174f0fa33e30872094a40d6ade4f28afcc0577c2d69fdf3d441",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P12-title",
+      "previous": "P12-title",
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "43040c091c2460052e655c570aeec462c92b6d18478521d38c291cec1fda6634",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P12-body",
+      "previous": "P12-body",
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "5899536ab0a48410ed3d4aedfaf646f33b34cd4c51166b46dfe33b99e4c05ee5",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P12-lead",
+      "previous": "P12-lead",
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "8c424daa69f8a330e9474d131b7c1fd2febb2231b5b710420dde4e969773caad",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P12-quiz",
+      "previous": "P12-quiz",
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "4d8176fa9f22657a6cff48193386cec82d19b7c8f1b9b46e0f055207819c9423",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P12-mission",
+      "previous": "P12-mission",
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "4d04eb759f3003fa502e226cb75db809c144005d7672f3e06df4d230be397c6b",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P12-location",
+      "previous": "P12-location",
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "a2d11a4e58655673b8adabee0538dfea7f3fe4b7d335a5b6d5661b4cf98f1c09",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P12-image",
+      "previous": "P12-image",
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "053099cfbdc426960d6598246b213ce59fff3465c2f752f91fcff7cfd20717d0",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P12-image-caption",
+      "previous": "P12-image-caption",
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "8b947bac735fb8ec0fb15011e5983b3d52da7ff445bc2678bac2a9a253e7c082",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P12-background",
+      "previous": null,
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "dff77adb337076d0fe77cfa6ac776f72384cfb4838a426db7604f09893046ad9",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P12-alt",
+      "previous": null,
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "f873e47c877183ffc8e52cf0865faffcd865a70eb56cddefd6d8126c799ea6f3",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P12-research",
+      "previous": null,
+      "articleHash": "5d3d344d8fa0b74741c845212c41edcf8e8116d685fbbf0529e77d060ea4df30",
+      "valueHash": "5e91984de6d51537ae09faeab3a3c1db635bf56b9ddcea89be03b4fd2aa503e9",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P13-title",
+      "previous": "P13-title",
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "40d42667598da042869b951c2532c56989a0c3e7257248018aa2dd4c4556266f",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P13-body",
+      "previous": "P13-body",
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "bc19421265178088c4b4421e8cf1a1022453b0b9aee967a03e0da129b4352c08",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P13-lead",
+      "previous": "P13-lead",
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "72af961b7d6946baf1e392d8a34cf21874b720d354d9505014caedf9392c9b75",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P13-quiz",
+      "previous": "P13-quiz",
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "82bceefd940db24ceb6dd3b3acccf8e70cdffe3899c01bcdabedcae1223cda3a",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P13-mission",
+      "previous": "P13-mission",
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "4425c43fc3451155d7373a5149366c79532cc1a5d0338dbd2356c5176513ec39",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P13-location",
+      "previous": "P13-location",
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "2b7c7c9f6759cb5929df312e5f145441f148654bea03f264fc557c94d5764224",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P13-image",
+      "previous": "P13-image",
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "fae5a35a2dc2edeba7e21ea3596089ebe8a5511b4a6af334bdd2611ecc126c2e",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P13-image-caption",
+      "previous": "P13-image-caption",
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "6c3a45c5a3fe5c67ed9fbb55bc24098172e43ad6b307069024bc740daaa3ccaa",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P13-background",
+      "previous": null,
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "918097e99aa78c9f4b8c4fb5a8265c251fb1ba2444366b9a14a9ffbe78dc58c6",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P13-alt",
+      "previous": null,
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "40edaa6c6c6e28447330c3fdea66aa5fc4fdf575c999c480e6db9d2b77206604",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P13-research",
+      "previous": null,
+      "articleHash": "ba0ac208dcec68a24060bd214c27870211621a69912a1601eb2e08365d81d889",
+      "valueHash": "a1b90f2ad05e927bd4f12e0c2c7b1e7898bc6238e49a2250ee3728476f3831bc",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P14-title",
+      "previous": "P14-title",
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "6357dd7092f046459fb7c75532da8192413da486f7d94e1848ec69d4867285c9",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P14-body",
+      "previous": "P14-body",
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "4ce9e7efa7d19c1f924a65d4f3b30593096c73af2c4d5530bf8b057a819e3e8e",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P14-lead",
+      "previous": "P14-lead",
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "e0981b5b94d5811b74a25ec04c49f28bf25d80f3f990fa05eef3c53264124002",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P14-quiz",
+      "previous": "P14-quiz",
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "a2cce3f8dbe9a5d7c93489a6acd5fd6345ad175e6f5b7c9a251d6851e0ca296e",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P14-mission",
+      "previous": "P14-mission",
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "558cb940ba724d407dd6e953b1ec11eb5f8a07a1e384029e9d2f5f1ba92fc75a",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P14-location",
+      "previous": "P14-location",
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "03699b1ed45c1a5a4163da56f93bdcdd531820f7d92a2ec3dc55b8c1fe27baba",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P14-image",
+      "previous": "P14-image",
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "798354d721ad43d4a028f76a12632b0c3778c98ae86932c30fecc04be3ba20ca",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P14-image-caption",
+      "previous": "P14-image-caption",
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "1cc3b1e54d7f05773857f7606cd218dd8fdc7e6ea334990c2b81e10323b67c9e",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P14-background",
+      "previous": null,
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "cef1a5898c563248f8ae7fea2c44cafd425cba0689373b1baad41224dc6eacd1",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P14-alt",
+      "previous": null,
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "e7d2a26b7afd6236a91a3f91de129cffeda2dd2c66d4f3bb6da30c547619707e",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P14-research",
+      "previous": null,
+      "articleHash": "29bff52dec12a16a672da35827e5124a6aa9e37dab6027dc3eceec90aeeda00a",
+      "valueHash": "255db369b30e70ee732798a9a50828fc4d071bd1b0c6812fad740702c1c73305",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P15-title",
+      "previous": "P15-title",
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "90f1594d5a1c6dffb16ecaa44ad0746b14c05b60d4201bdf7e5cf00edcd1fd4f",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P15-body",
+      "previous": "P15-body",
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "8f0ca04e6388b7e6ab9afcf2e51d55bee22635dd3a6d675baed4e0b6d9e3657d",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P15-lead",
+      "previous": "P15-lead",
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "e38c01e5840e404a35fea822f83feb6b5a46703d6a4c8ea761b7f53092c54a6f",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P15-quiz",
+      "previous": "P15-quiz",
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "975e043c47bb45df85d4aa763d29be31219dbafce92f2d2bfc8f67ad610537c1",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P15-mission",
+      "previous": "P15-mission",
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "2e7cdb8c135df3c1807d94f66751dad3dd66f5e46f0d6247ac7e81015e84df6b",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P15-location",
+      "previous": "P15-location",
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "9ba3cfb034958a9a4b710a16b758d09ea88034a97e52b0fa6ee6d88aa2db1b3c",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P15-image",
+      "previous": "P15-image",
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "4b5bd479eb2225ab85fc427a6b9b14463ef6cd8c45827916a003a84ba8477656",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P15-image-caption",
+      "previous": "P15-image-caption",
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "c0da24d03a57c43bc5491ee863518df71ecee03566355d739875abfc2f4c5b23",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P15-background",
+      "previous": null,
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "936d5c4c11db2a92efc707896a615b067dfb9160aeae09cfa1b12869df2029bf",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P15-alt",
+      "previous": null,
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "24637078fd5e6b9f5ab7026bb39e0c41861cf5a72381548ab2c05a277d328c24",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P15-research",
+      "previous": null,
+      "articleHash": "a64fa505f6d3a2a8c0dce908ea95e5b0788dd35ab0822f10c8b99736637c911f",
+      "valueHash": "ccf11c27209097e809c367cf18d6ffe3238d170a3e97a00eab965d024f0dcc22",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P16-title",
+      "previous": "P16-title",
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "5f5913c34317847f38470d74a2d8ca7909f4c935cf9147cb063f79a33e9e0194",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P16-body",
+      "previous": "P16-body",
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "4dc284d3ab020378e54cfd89d8630b739dfafea9e013d19651e3e75a48215780",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P16-lead",
+      "previous": "P16-lead",
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "cc9d05ed51e24e70d9885f5807f5f60f60f5b405f2aee6ba711886b8cf03c0f8",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P16-quiz",
+      "previous": "P16-quiz",
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "ed712ed3bd7adf06be45c28297d049dc4cf676ebb49f7087861df02977c1d702",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P16-mission",
+      "previous": "P16-mission",
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "1a97b74d5ec005dcc4395497c0e8dbb158e839f1b5002efe7cc46ee522ba07e5",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P16-location",
+      "previous": "P16-location",
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "60ed334484ca7306e85b928e27c634c2451d4efcb044fb3baea171779bf43eae",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P16-image",
+      "previous": "P16-image",
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "cc6fcb966e2cb1f1d0eced91ff55077cc925e158a460624c2160aabd8567000f",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P16-image-caption",
+      "previous": "P16-image-caption",
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "7dd9b87bb7c339f95cda98f620ff000d2cdda990717b6b5a9922ddc2f04cf273",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P16-background",
+      "previous": null,
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "3e19149e5f1f49ba5a136016d40c10cdb0448e903874a6417acda1e5f9fb8596",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P16-alt",
+      "previous": null,
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "21b0e029f398299f952eebe283846b1c7fc15fff71a252a2cefb6486db56600d",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P16-research",
+      "previous": null,
+      "articleHash": "41f3d985af44df064f24c522e687349dd3f38fe783d8b4ee6cfe68ebd7da3554",
+      "valueHash": "a0e33299b3541db3925247f0caaa036d9d71d70a67787440496648398fdd952d",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P17-title",
+      "previous": "P17-title",
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "c2b61453c46d848fff6b41ad2277ee37e5accfdd02d37e3fba50b008cf639e93",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P17-body",
+      "previous": "P17-body",
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "62d63c0ab67514e2d70e89c6458cdf3b37a1beaf6766732066c035e8e0cb9399",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P17-lead",
+      "previous": "P17-lead",
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "c3a3b9dfcac681c85c5bad03993e67ee7480818d14f7370c7617a57397ec8d75",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P17-quiz",
+      "previous": "P17-quiz",
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "88e8ad92afd6e2a0606c4565a07fc5cce8cc0257cbe72e745054bf4c39990d07",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P17-mission",
+      "previous": "P17-mission",
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "b3aa66aaf0c8d1c9f2fb8534fa19f885a17896a7754edd55f3e554a59d9535d3",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P17-location",
+      "previous": "P17-location",
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "fa18a4e609806659d4a7298eddd1f5b95d7f08e37f3c37b18bea749d51d6a712",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P17-image",
+      "previous": "P17-image",
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "8fbe9d20d0f27f8504bab3f3d1b53c515d22bb9c1de88e5cc01036c1404d6774",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P17-image-caption",
+      "previous": "P17-image-caption",
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "db90f25f47bebe3f54adb57969f89bc09091d0ecbeaeed3f26bf85ddf47d98ef",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P17-background",
+      "previous": null,
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "d5e3ac7a8b93519936d7a54ababb83a0be7d64b5e7aeac52e23d06433399831b",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P17-alt",
+      "previous": null,
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "80dbed71e64ca41b2f9da163a9be8ab1aaaa8cb0f5b3a0ae953529bab4d3b030",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P17-research",
+      "previous": null,
+      "articleHash": "b19fc7a3229aff740e6b7e7568686609c380cf7dcb4a9a8a3595446b9803c9ee",
+      "valueHash": "0133babc46d04b85666dd097c3589f1c3bdfd7e36d6c08deae3feb68938b2e3b",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P19-title",
+      "previous": "P19-title",
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "4a8892afad027b5827c5d8c3668fb6e17467310a3e4f747411b49134a0b0ccc7",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P19-body",
+      "previous": "P19-body",
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "29fbaec7f53959324fbb34669b9da4d2e4dc245163217f548893fae2e7d15b56",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P19-lead",
+      "previous": "P19-lead",
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "4ace70743a59b087fb42e516d99bbfaef680e8d20e24a997379141eaa4eccba0",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P19-quiz",
+      "previous": "P19-quiz",
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "8123583e74636f1435033464b0065f160d41ecd882bdf7a5a6352cb2287865ab",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P19-mission",
+      "previous": "P19-mission",
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "2a1babcc98c66854cf78489afb77cf0efa85b177b1ca78d11faf00251d9f3904",
+      "review": "labelOrTask",
+      "approved": false
+    },
+    {
+      "id": "P19-location",
+      "previous": "P19-location",
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "afaf247064c417d7d0bf32c7fa8404b47fe82dc3d39c2db6a16eaf4cd49db3ed",
+      "review": "metadata",
+      "approved": false
+    },
+    {
+      "id": "P19-image",
+      "previous": "P19-image",
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "f79a2763ecbeb3c3babb35f678f5081a74b873a2b38ba9a4888d158f67532876",
+      "review": "generated",
+      "approved": false
+    },
+    {
+      "id": "P19-image-caption",
+      "previous": "P19-image-caption",
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "40c7f723df9c13a9e00dcd8bd847ecf61002176c7a67d7f4e23e0b7b6ef6dfbe",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P19-background",
+      "previous": null,
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "95af777e8ce90021935377a298ca2535913556615a635e012964469ce3b82297",
+      "review": "retelling",
+      "approved": false
+    },
+    {
+      "id": "P19-alt",
+      "previous": null,
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "7aaaa6969b18ea593a4a29d9dceda5445ac7bbf2a6af5d23af585d1c37ff0e0c",
+      "review": "description",
+      "approved": false
+    },
+    {
+      "id": "P19-research",
+      "previous": null,
+      "articleHash": "04b273a218c1c66461ee53eb44bfe2fbc66adff8576770e7c07bd159b7b22557",
+      "valueHash": "bc46a72cb969907dd2b712165a748a3edf03c5c088035ebc91af0ec74248d630",
+      "review": "metadata",
+      "approved": false
+    }
+  ]
+}
